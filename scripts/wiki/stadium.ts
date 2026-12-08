@@ -26,6 +26,12 @@ function displayName(raw: string): string {
   return cleanMarkup(raw).replace(/\s*\((Power|Item)\)$/, "");
 }
 
+/** File name behind a Special:FilePath URL written by imageUrl, or null. */
+export function fileOfImageUrl(url: string | undefined): string | null {
+  return url?.startsWith(FILE_PATH) ? decodeURIComponent(url.slice(FILE_PATH.length)) : null;
+}
+
+/** Special:FilePath URL of a wiki file; data-update swaps it for the CDN URL (fetchImageUrls). */
 function imageUrl(file: string | undefined): string | undefined {
   if (!file || !/\.(png|jpe?g|gif|webp)$/i.test(file)) return undefined;
   return FILE_PATH + encodeURIComponent(file.replace(/ /g, "_"));

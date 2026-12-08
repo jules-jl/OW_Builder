@@ -114,3 +114,4 @@ Chaque étape se termine par quelque chose de vérifiable et un commit.
 ## Points ouverts
 
 - Les valeurs de `rules.json` sont à confirmer en jeu.
+- Icônes : le CDN d'images du wiki (static.wikia.nocookie.net) refuse les requêtes venant d'autres sites (protection Cloudflare). L'interface affiche un badge (rareté + catégorie) ; les URL des icônes restent dans les données si on trouve un moyen propre de les récupérer.

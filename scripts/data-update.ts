@@ -29,8 +29,9 @@ import { applyAllOverrides, loadOverrides, overrideRefs } from "./overrides";
 import { fetchMonth, monthRange, monthUrl } from "./patchnotes/client";
 import { type PatchNote, parsePatchNotes } from "./patchnotes/parse";
 import { analyzeStaleness, renderStaleReport } from "./patchnotes/stale";
-import { type CachedPage, fetchPage, listCategory, listEmbeddedIn } from "./wiki/client";
+import { type CachedPage, fetchImageUrls, fetchPage, listCategory, listEmbeddedIn } from "./wiki/client";
 import {
+  fileOfImageUrl,
   lastPatchDate,
   parseAbilityPage,
   parseExampleBuilds,
@@ -137,8 +138,8 @@ async function main(): Promise<void> {
 
   const overrides = await loadOverrides();
   const final = applyAllOverrides(overrides, { items, powers });
-  const finalItems = final.items;
-  const finalPowers = final.powers;
+  let finalItems = final.items;
+  let finalPowers = final.powers;
   warnings.push(...final.warnings, ...priceWarnings(finalItems));
 
   // Official patch notes, from the month of the oldest wiki update to now.
@@ -169,6 +170,21 @@ async function main(): Promise<void> {
     revisions: Object.fromEntries(pages.map((p) => [p.title, p.revid])),
     patch: { wiki: wikiDates.at(-1) ?? null, official: report.latestPatch },
   };
+
+  // Icons: the CDN URL of each wiki file; entries whose file does not exist lose their icon.
+  const files = [...finalItems, ...finalPowers].map((e) => fileOfImageUrl(e.image)).filter((f): f is string => f !== null);
+  const cdn = await fetchImageUrls(files, opts);
+  const withIcon = <T extends { image?: string }>(e: T): T => {
+    const file = fileOfImageUrl(e.image);
+    if (file === null) return e;
+    const { image: _old, ...rest } = e;
+    const url = cdn.get(file);
+    return (url ? { ...rest, image: url } : rest) as T;
+  };
+  finalItems = finalItems.map(withIcon);
+  finalPowers = finalPowers.map(withIcon);
+  const missingIcons = files.filter((f) => !cdn.has(f)).length;
+  if (missingIcons) warnings.push(`${missingIcons} icons not found on the wiki`);
 
   const finalIds = new Set([...finalItems, ...finalPowers].map((e) => e.id));
   await mkdir(OUT_DIR, { recursive: true });
