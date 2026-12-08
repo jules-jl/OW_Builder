@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T21:36:24.466Z",
+    "generatedAt": "2026-12-08T21:59:09.461Z",
     "source": "https://overwatch.fandom.com/wiki/Stadium",
     "license": "CC BY-SA 3.0 — Overwatch Wiki contributors (overwatch.fandom.com)",
     "revisions": {
@@ -25,6 +25,7 @@
       "Moira/Stadium": 379527,
       "Orisa/Stadium": 379104,
       "Pharah/Stadium": 379510,
+      "Ramattra/Stadium": 380049,
       "Reaper/Stadium": 379511,
       "Reinhardt/Stadium": 379521,
       "Sigma/Stadium": 379520,
@@ -668,8 +669,7 @@
           "powers": [
             "d-va-meka-punch",
             "d-va-tokki-slam",
-            "d-va-ignition-burst",
-            "d-va-express-detonation"
+            "d-va-ignition-burst"
           ],
           "early": [
             "compensator",
@@ -745,7 +745,7 @@
           ]
         }
       ],
-      "staleSince": "2026-08-11"
+      "staleSince": null
     },
     {
       "id": "doomfist",
@@ -2697,6 +2697,70 @@
           ]
         }
       ],
+      "staleSince": null
+    },
+    {
+      "id": "ramattra",
+      "name": "Ramattra",
+      "wikiPage": "Ramattra/Stadium",
+      "lastPatchDate": "2026-06-16",
+      "statInteractions": [
+        {
+          "ability": "Void Accelerator",
+          "stats": [
+            "weaponPower",
+            "weaponLifesteal",
+            "attackSpeed",
+            "maxAmmo",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Void Barrier",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Pummel",
+          "stats": [
+            "weaponPower",
+            "weaponLifesteal",
+            "attackSpeed",
+            "meleeDamage"
+          ]
+        },
+        {
+          "ability": "Block",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Nemesis Form",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Ravenous Vortex",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Annihilation",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [],
       "staleSince": null
     },
     {

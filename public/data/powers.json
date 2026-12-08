@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T21:36:24.466Z",
+    "generatedAt": "2026-12-08T21:59:09.461Z",
     "source": "https://overwatch.fandom.com/wiki/Stadium",
     "license": "CC BY-SA 3.0 — Overwatch Wiki contributors (overwatch.fandom.com)",
     "revisions": {
@@ -25,6 +25,7 @@
       "Moira/Stadium": 379527,
       "Orisa/Stadium": 379104,
       "Pharah/Stadium": 379510,
+      "Ramattra/Stadium": 380049,
       "Reaper/Stadium": 379511,
       "Reinhardt/Stadium": 379521,
       "Sigma/Stadium": 379520,
@@ -455,7 +456,7 @@
       "id": "d-va-focused-fusion",
       "name": "Focused Fusion",
       "hero": "d-va",
-      "description": "[Fusion Cannon]'s spread is reduced by 50% and damage falloff range is 20m farther.",
+      "description": "[Fusion Cannon]'s spread is reduced by 50% and damage falloff range is 20m farther. When dealing Weapon damage to enemies beyond 8m, [Defense Matrix] recovers 33% faster.",
       "affectedAbility": "Fusion Cannons",
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_D.Va_Focused_Fusion.png"
     },
@@ -495,7 +496,7 @@
       "id": "d-va-facetanking",
       "name": "Facetanking",
       "hero": "d-va",
-      "description": "[Defense Matrix] heals you for 30% of the damage it blocks.",
+      "description": "When you mitigate 150 damage with [Defense Matrix], heal yourself for 10% of that damage and all other allies within 6m for 25% of that damage.",
       "affectedAbility": "Defense Matrix",
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_D.Va_Facetanking.png"
     },
@@ -503,7 +504,7 @@
       "id": "d-va-ignition-burst",
       "name": "Ignition Burst",
       "hero": "d-va",
-      "description": "[Boosters] knockback Burns enemies for 60 damage over 3s.",
+      "description": "[Boosters] knockback Burns enemies for 30 damage over 2s.",
       "affectedAbility": "Boosters",
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_D.Va_Ignition_Burst.png"
     },
@@ -519,7 +520,7 @@
       "id": "d-va-stat-boost",
       "name": "Stat Boost",
       "hero": "d-va",
-      "description": "During the first 2s of [Boosters], [Defense Matrix] recovers 125% faster.",
+      "description": "[Boosters] damage grants 0.5s [Boosters] Duration and restores 5% [Defense Matrix] Resource and heals 5% Max Life.",
       "affectedAbility": "Boosters",
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_D.Va_Stat_Boost.png"
     },
@@ -527,26 +528,10 @@
       "id": "d-va-tokki-slam",
       "name": "Tokki Slam",
       "hero": "d-va",
-      "description": "During [Boosters], use [Crouch] to slam the ground, dealing damage equal to 25% of your max Armor and Shield and knocking up enemies hit.",
+      "description": "During [Boosters], use [Crouch] to slam the ground, dealing damage equal to 15% of your Max Life and knocking up enemies hit. Counts as [Boosters] damage.",
       "details": "* Acts as Ability Damage.",
       "affectedAbility": "Boosters",
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_D.Va_Tokki_Slam.png"
-    },
-    {
-      "id": "d-va-express-detonation",
-      "name": "Express Detonation",
-      "hero": "d-va",
-      "description": "+50% [Call Mech] Radius\n[Self-Destruct] explodes 15% faster.",
-      "affectedAbility": "Self-Destruct",
-      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_D.Va_Express_Detonation.png"
-    },
-    {
-      "id": "d-va-nano-cola-nitrous",
-      "name": "Nano Cola™ Nitrous",
-      "hero": "d-va",
-      "description": "While you ejected from your [Mech], gain 40% bonus Max Life and 30% Move Speed.",
-      "affectedAbility": "Light Gun",
-      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_D.Va_Party_Protector.png"
     },
     {
       "id": "doomfist-jab-cross",
@@ -2046,6 +2031,107 @@
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_Pharah_Speed_Kills.png"
     },
     {
+      "id": "ramattra-void-blight",
+      "name": "Void Blight",
+      "hero": "ramattra",
+      "description": "[Void Accelerator] infects enemies with nanites which explode for 30 damage after dealing 100 damage.",
+      "details": "* Only applies to Void Accelerator damage.",
+      "affectedAbility": "Void Accelerator",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_Ramattra_Void_Blight.png"
+    },
+    {
+      "id": "ramattra-void-surge",
+      "name": "Void Surge",
+      "hero": "ramattra",
+      "description": "[Void Accelerator] periodically releases a burst of 6 additional projectiles during continuous fire.",
+      "affectedAbility": "Void Accelerator",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_Ramattra_Void_Surge.png"
+    },
+    {
+      "id": "ramattra-ramparts",
+      "name": "Ramparts",
+      "hero": "ramattra",
+      "description": "[Void Barrier] gains an additional charge.",
+      "details": "* Allows Ramattra to have up to 4 active Void Barriers.",
+      "affectedAbility": "Void Barrier",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_Ramattra_Ramparts.png"
+    },
+    {
+      "id": "ramattra-recursion-relay",
+      "name": "Recursion Relay",
+      "hero": "ramattra",
+      "description": "+25% [Void Barrier] size. [Void Accelerator] projectile and [Pummel] that passes through the [Void Barrier] gain 15% increased damage.",
+      "affectedAbility": "Void Barrier",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_Ramattra_Recursion_Relay.png"
+    },
+    {
+      "id": "ramattra-final-form",
+      "name": "Final Form",
+      "hero": "ramattra",
+      "description": "While [Nemesis Form] is active, Ramattra is healed for 50 per second while within [Ravenous Vortex].",
+      "affectedAbility": "Nemesis Form",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_Ramattra_Final_Form.png"
+    },
+    {
+      "id": "ramattra-second-phase",
+      "name": "Second Phase",
+      "hero": "ramattra",
+      "description": "When [Nemesis Form] is activated, reduce the cooldown of [Ravenous Vortex] by 75%.",
+      "details": "* Activating Annihilation reduces cooldown as well, even while Nemesis Form is active.",
+      "affectedAbility": "Nemesis Form",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_Ramattra_Second_Phase.png"
+    },
+    {
+      "id": "ramattra-breakout",
+      "name": "Breakout",
+      "hero": "ramattra",
+      "description": "While blocking in [Nemesis Form], use [Pummel] to perform a dashing punch.\n(4s Cooldown)",
+      "details": "* Does not trigger items and powers that trigger on ability use.\n* Does not benefit from Cooldown Reduction, Vitality Amplifier, or Refresher.",
+      "affectedAbility": "Pummel",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_Ramattra_Breakout.png"
+    },
+    {
+      "id": "ramattra-conversion-protocol",
+      "name": "Conversion Protocol",
+      "hero": "ramattra",
+      "description": "[Block] heals Ramattra for 25% of damage mitigated over 3s.",
+      "affectedAbility": "Block",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_Ramattra_Conversion_Protocol.png"
+    },
+    {
+      "id": "ramattra-retaliation",
+      "name": "Retaliation",
+      "hero": "ramattra",
+      "description": "Releasing [Block] deals damage equal to 100% of the amount mitigated, up to 150 to enemies within 6m.",
+      "affectedAbility": "Block",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_Ramattra_Retaliation.png"
+    },
+    {
+      "id": "ramattra-insatiable-spiral",
+      "name": "Insatiable Spiral",
+      "hero": "ramattra",
+      "description": "+50% [Ravenous Vortex] Radius, +15% [Ravenous Vortex] Damage",
+      "affectedAbility": "Ravenous Vortex",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_Ramattra_Insatiable_Spiral.png"
+    },
+    {
+      "id": "ramattra-ravaging-vortex",
+      "name": "Vengeful Vortex",
+      "hero": "ramattra",
+      "description": "When [Ravenous Vortex] is detonated, deal 25 damage and gain 2% Ultimate Charge per enemy hit.",
+      "details": "* Bonus damage does not benefit from Insatiable Spiral.",
+      "affectedAbility": "Ravenous Vortex",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_Ramattra_Ravaging_Vortex.png"
+    },
+    {
+      "id": "ramattra-dreadknight",
+      "name": "Dreadknight",
+      "hero": "ramattra",
+      "description": "+50% [Annihilation] Damage, +1s [Annihilation] Duration",
+      "affectedAbility": "Annihilation",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Power_Ramattra_Dreadknight.png"
+    },
+    {
       "id": "reaper-harvest-fest",
       "name": "Harvest Fest",
       "hero": "reaper",
@@ -3240,6 +3326,20 @@
       "name": "OR-15 Escalator",
       "hero": "orisa",
       "description": "Gain increased Weapon Damage based on your [Heat], up to 30%."
+    },
+    {
+      "id": "d-va-meka-evac-shield",
+      "name": "MEKA Evac Shield",
+      "hero": "d-va",
+      "description": "+50% [Call Mech] Radius. When ejecting or re-entering your [Mech], grant Overhealth equal to 20% of Max Life for 5s.",
+      "affectedAbility": "Call Mech"
+    },
+    {
+      "id": "d-va-meka-ejector",
+      "name": "MEKA Ejector",
+      "hero": "d-va",
+      "description": "[Self-Destruct] explodes 25% faster and costs 60% less Ultimate Charge but deals 75% reduced damage and only grants 75% Ultimate Charge after detonation.",
+      "affectedAbility": "Self-Destruct"
     }
   ]
 }

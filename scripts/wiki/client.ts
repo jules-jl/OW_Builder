@@ -66,6 +66,28 @@ export function listCategory(category: string, opts: ClientOptions): Promise<str
   });
 }
 
+/** Titles of the main-namespace pages that use a template. */
+export function listEmbeddedIn(template: string, opts: ClientOptions): Promise<string[]> {
+  return cached(`embeddedin_${template}`, opts, async () => {
+    const titles: string[] = [];
+    let cont: Record<string, string> = {};
+    for (;;) {
+      const json = (await apiGet({
+        action: "query",
+        list: "embeddedin",
+        eititle: `Template:${template}`,
+        einamespace: "0",
+        eilimit: "500",
+        ...cont,
+      })) as { query: { embeddedin: { title: string }[] }; continue?: Record<string, string> };
+      titles.push(...json.query.embeddedin.map((m) => m.title));
+      if (!json.continue) break;
+      cont = json.continue;
+    }
+    return titles.sort();
+  });
+}
+
 /** Wikitext of a page, from the cache when available. */
 export function fetchPage(title: string, opts: ClientOptions): Promise<CachedPage> {
   return cached(`page_${title}`, opts, async () => {

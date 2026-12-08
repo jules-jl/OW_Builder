@@ -1,0 +1,14 @@
+{
+  "powers": {
+    "d-va-ignition-burst": {
+      "reason": "Burn damage reduced to 30 (Down from 40).",
+      "patch": "2026-12-08",
+      "description": "[Boosters] knockback Burns enemies for 30 damage over 2s."
+    },
+    "d-va-facetanking": {
+      "reason": "Self healing scalar reduced to 10% (Down from 15%).",
+      "patch": "2026-12-08",
+      "description": "When you mitigate 150 damage with [Defense Matrix], heal yourself for 10% of that damage and all other allies within 6m for 25% of that damage."
+    }
+  }
+}

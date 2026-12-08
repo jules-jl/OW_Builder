@@ -154,6 +154,14 @@ describe("parseBuffs", () => {
     expect(parseBuffs(undefined)).toEqual([]);
   });
 
+  it("accepts the value-first form used on some pages", () => {
+    // Ramattra/Stadium, Merged Munitions
+    expect(parseBuffs("Weapon Power;;10%::50% [Void Accelerator] Projectile Size")).toEqual([
+      { stat: "weaponPower", label: "Weapon Power", value: 10, unit: "percent" },
+      { stat: "projectileSize", label: "Projectile Size", ability: "Void Accelerator", value: 50, unit: "percent" },
+    ]);
+  });
+
   it("rejects values it cannot read", () => {
     expect(() => parseBuffs("Health;;lots")).toThrow(/Unreadable buff/);
   });

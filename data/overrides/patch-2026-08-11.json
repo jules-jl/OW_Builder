@@ -116,6 +116,61 @@
       "removed": true
     }
   },
+  "powers": {
+    "orisa-core-cooling": {
+      "reason": "Reworked to Item (see newItems).",
+      "patch": "2026-08-11",
+      "removed": true
+    },
+    "d-va-express-detonation": {
+      "reason": "Reworked into MEKA Ejector (see newPowers).",
+      "patch": "2026-08-11",
+      "removed": true
+    },
+    "d-va-nano-cola-nitrous": {
+      "reason": "Nano Cola™ Nitrous is an item again since this patch (see newItems); MEKA Evac Shield takes its power slot.",
+      "patch": "2026-08-11",
+      "removed": true,
+      "verify": "la patchnote ne dit pas explicitement que le pouvoir disparaît (déduit : l'objet revient et D.Va garde 12 pouvoirs)"
+    },
+    "d-va-facetanking": {
+      "reason": "Reworked.",
+      "patch": "2026-08-11",
+      "description": "When you mitigate 150 damage with [Defense Matrix], heal yourself for 15% of that damage and all other allies within 6m for 25% of that damage."
+    },
+    "d-va-focused-fusion": {
+      "reason": "Added the Defense Matrix recovery effect.",
+      "patch": "2026-08-11",
+      "description": "[Fusion Cannon]'s spread is reduced by 50% and damage falloff range is 20m farther. When dealing Weapon damage to enemies beyond 8m, [Defense Matrix] recovers 33% faster."
+    },
+    "d-va-ignition-burst": {
+      "reason": "Damage reduced to 40 (Down from 60), duration reduced to 2s (Down from 3s).",
+      "patch": "2026-08-11",
+      "description": "[Boosters] knockback Burns enemies for 40 damage over 2s."
+    },
+    "d-va-stat-boost": {
+      "reason": "Reworked.",
+      "patch": "2026-08-11",
+      "description": "[Boosters] damage grants 0.5s [Boosters] Duration and restores 5% [Defense Matrix] Resource and heals 5% Max Life."
+    },
+    "d-va-tokki-slam": {
+      "reason": "Scales from Max Life (15%, down from 25% of Armor and Shields) and counts as Boosters damage.",
+      "patch": "2026-08-11",
+      "description": "During [Boosters], use [Crouch] to slam the ground, dealing damage equal to 15% of your Max Life and knocking up enemies hit. Counts as [Boosters] damage."
+    },
+    "ramattra-ravaging-vortex": {
+      "reason": "Detonation bonus damage reduced to 25 (Down from 50). The patch notes call it Vengeful Vortex.",
+      "patch": "2026-08-11",
+      "verify": "nom en jeu : « Ravaging Vortex » (wiki) ou « Vengeful Vortex » (patchnote)",
+      "name": "Vengeful Vortex",
+      "description": "When [Ravenous Vortex] is detonated, deal 25 damage and gain 2% Ultimate Charge per enemy hit."
+    },
+    "ramattra-insatiable-spiral": {
+      "reason": "Ravenous Vortex bonus damage reduced to 15% (Down from 30%).",
+      "patch": "2026-08-11",
+      "description": "+50% [Ravenous Vortex] Radius, +15% [Ravenous Vortex] Damage"
+    }
+  },
   "newItems": {
     "d-va-nano-cola-nitrous": {
       "reason": "Nano Cola™ Nitrous is an item again (it was a power since 2026-06-16).",
@@ -290,13 +345,6 @@
       "affectedAbility": "Fortify"
     }
   },
-  "powers": {
-    "orisa-core-cooling": {
-      "reason": "Reworked to Item (see newItems).",
-      "patch": "2026-08-11",
-      "removed": true
-    }
-  },
   "newPowers": {
     "orisa-or-15-escalator": {
       "reason": "Reworked to Power from the OR-15 Escalator item.",
@@ -304,6 +352,22 @@
       "name": "OR-15 Escalator",
       "hero": "orisa",
       "description": "Gain increased Weapon Damage based on your [Heat], up to 30%."
+    },
+    "d-va-meka-evac-shield": {
+      "reason": "New power.",
+      "patch": "2026-08-11",
+      "name": "MEKA Evac Shield",
+      "hero": "d-va",
+      "affectedAbility": "Call Mech",
+      "description": "+50% [Call Mech] Radius. When ejecting or re-entering your [Mech], grant Overhealth equal to 20% of Max Life for 5s."
+    },
+    "d-va-meka-ejector": {
+      "reason": "Reworked from Express Detonation.",
+      "patch": "2026-08-11",
+      "name": "MEKA Ejector",
+      "hero": "d-va",
+      "affectedAbility": "Self-Destruct",
+      "description": "[Self-Destruct] explodes 25% faster and costs 50% less Ultimate Charge but deals 75% reduced damage and only grants 75% Ultimate Charge after detonation."
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T21:36:24.466Z",
+    "generatedAt": "2026-12-08T21:59:09.461Z",
     "source": "https://overwatch.fandom.com/wiki/Stadium",
     "license": "CC BY-SA 3.0 — Overwatch Wiki contributors (overwatch.fandom.com)",
     "revisions": {
@@ -25,6 +25,7 @@
       "Moira/Stadium": 379527,
       "Orisa/Stadium": 379104,
       "Pharah/Stadium": 379510,
+      "Ramattra/Stadium": 380049,
       "Reaper/Stadium": 379511,
       "Reinhardt/Stadium": 379521,
       "Sigma/Stadium": 379520,
@@ -6601,6 +6602,373 @@
       ],
       "description": "When you use [Barrage], gain 25% of your Max Life as Overhealth for 3s.",
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Pharah_Forward_Shielding.png"
+    },
+    {
+      "id": "ramattra-fusion-core",
+      "name": "Fusion Core",
+      "hero": "ramattra",
+      "category": "weapon",
+      "rarity": "rare",
+      "cost": 4000,
+      "buffs": [
+        {
+          "stat": "attackSpeed",
+          "label": "Attack Speed",
+          "value": 5,
+          "unit": "percent"
+        }
+      ],
+      "description": "When [Block] mititgates damage, gain 15% Attack Speed for 3s.",
+      "affectedAbility": "Block",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Ramattra_Fusion_Core.png"
+    },
+    {
+      "id": "ramattra-merged-munitions",
+      "name": "Merged Munitions",
+      "hero": "ramattra",
+      "category": "weapon",
+      "rarity": "rare",
+      "cost": 4500,
+      "buffs": [
+        {
+          "stat": "weaponPower",
+          "label": "Weapon Power",
+          "value": 10,
+          "unit": "percent"
+        },
+        {
+          "stat": "projectileSize",
+          "label": "Projectile Size",
+          "ability": "Void Accelerator",
+          "value": 50,
+          "unit": "percent"
+        }
+      ],
+      "description": "",
+      "affectedAbility": "Void Accelerator",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Ramattra_Merged_Munitions.png"
+    },
+    {
+      "id": "ramattra-omnium-augment",
+      "name": "Omnium Augment",
+      "hero": "ramattra",
+      "category": "weapon",
+      "rarity": "rare",
+      "cost": 5000,
+      "buffs": [
+        {
+          "stat": "weaponPower",
+          "label": "Weapon Power",
+          "value": 10,
+          "unit": "percent"
+        },
+        {
+          "stat": "range",
+          "label": "Range",
+          "ability": "Pummel",
+          "value": 25,
+          "unit": "percent"
+        }
+      ],
+      "description": "",
+      "affectedAbility": "Pummel",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Ramattra_Omnium_Augment.png"
+    },
+    {
+      "id": "ramattra-r-7000-powercell",
+      "name": "R-7000 Powercell",
+      "hero": "ramattra",
+      "category": "weapon",
+      "rarity": "epic",
+      "cost": 10000,
+      "buffs": [
+        {
+          "stat": "weaponPower",
+          "label": "Weapon Power",
+          "value": 5,
+          "unit": "percent"
+        },
+        {
+          "stat": "projectileSpeed",
+          "label": "Projectile Speed",
+          "ability": "Void Accelerator",
+          "value": 50,
+          "unit": "percent"
+        }
+      ],
+      "description": "While continuously shooting [Void Accelerator], gain up to 20% Weapon Power over 3s.",
+      "affectedAbility": "Void Accelerator",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Ramattra_R-7000_Powercell.png"
+    },
+    {
+      "id": "ramattra-anima-of-anubis",
+      "name": "Anima of Anubis",
+      "hero": "ramattra",
+      "category": "weapon",
+      "rarity": "epic",
+      "cost": 13000,
+      "buffs": [
+        {
+          "stat": "abilityPower",
+          "label": "Ability Power",
+          "value": 10,
+          "unit": "percent"
+        },
+        {
+          "stat": "attackSpeed",
+          "label": "Attack Speed",
+          "value": 10,
+          "unit": "percent"
+        }
+      ],
+      "description": "[Pummel] damage is also increased by Ability Power.",
+      "details": "* Damage does not act as Ability Damage.",
+      "affectedAbility": "Pummel",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Ramattra_Anima_of_Anubis.png"
+    },
+    {
+      "id": "ramattra-voracious-maelstrom",
+      "name": "Voracious Maelstrom",
+      "hero": "ramattra",
+      "category": "ability",
+      "rarity": "rare",
+      "cost": 4000,
+      "buffs": [
+        {
+          "stat": "cooldownReduction",
+          "label": "Cooldown Reduction",
+          "value": 5,
+          "unit": "percent"
+        }
+      ],
+      "description": "For each enemy hit by [Ravenous Vortex], reduce [Nemesis Form]'s cooldown by 0.5s.",
+      "affectedAbility": "Nemesis Form",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Ramattra_Voracious_Maelstrom.png"
+    },
+    {
+      "id": "ramattra-null-vector",
+      "name": "Null Vector",
+      "hero": "ramattra",
+      "category": "ability",
+      "rarity": "rare",
+      "cost": 4000,
+      "buffs": [
+        {
+          "stat": "cooldownReduction",
+          "label": "Cooldown Reduction",
+          "value": 5,
+          "unit": "percent"
+        },
+        {
+          "stat": "height",
+          "label": "Height",
+          "ability": "Ravenous Vortex",
+          "value": 100,
+          "unit": "percent"
+        }
+      ],
+      "description": "",
+      "affectedAbility": "Ravenous Vortex",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Ramattra_Null_Vector.png"
+    },
+    {
+      "id": "ramattra-abyssal-extender",
+      "name": "Abyssal Extender",
+      "hero": "ramattra",
+      "category": "ability",
+      "rarity": "epic",
+      "cost": 10000,
+      "buffs": [
+        {
+          "stat": "shields",
+          "label": "Shields",
+          "value": 25,
+          "unit": "flat"
+        },
+        {
+          "stat": "cooldownReduction",
+          "label": "Cooldown Reduction",
+          "value": 10,
+          "unit": "percent"
+        },
+        {
+          "stat": "duration",
+          "label": "Duration",
+          "ability": "Void Barrier",
+          "value": 50,
+          "unit": "percent"
+        }
+      ],
+      "description": "",
+      "affectedAbility": "Void Barrier",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Ramattra_Abyssal_Extender.png"
+    },
+    {
+      "id": "ramattra-swirling-ward",
+      "name": "Swirling Ward",
+      "hero": "ramattra",
+      "category": "ability",
+      "rarity": "epic",
+      "cost": 10000,
+      "buffs": [
+        {
+          "stat": "abilityPower",
+          "label": "Ability Power",
+          "value": 15,
+          "unit": "percent"
+        },
+        {
+          "stat": "cooldownReduction",
+          "label": "Cooldown Reduction",
+          "value": 10,
+          "unit": "percent"
+        }
+      ],
+      "description": "While within [Ravenous Vortex], gain 300% increased jump height.\nAll allies within [Ravenous Vortex] gain 25% increased Movement Speed.",
+      "affectedAbility": "Ravenous Vortex",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Ramattra_Swirling_Ward.png"
+    },
+    {
+      "id": "ramattra-ultimatum-axis",
+      "name": "Ultimatum Axis",
+      "hero": "ramattra",
+      "category": "ability",
+      "rarity": "epic",
+      "cost": 9000,
+      "buffs": [
+        {
+          "stat": "startingUltimateCharge",
+          "label": "Starting Ultimate Charge",
+          "value": 15,
+          "unit": "percent"
+        },
+        {
+          "stat": "range",
+          "label": "Range",
+          "ability": "Annihilation",
+          "value": 50,
+          "unit": "percent"
+        }
+      ],
+      "description": "Activating [Annihilation] pulls in enemies within 6m.",
+      "affectedAbility": "Annihilation",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Ramattra_Ultimatum_Axis.png"
+    },
+    {
+      "id": "ramattra-shambali-shielding",
+      "name": "Shambali Shielding",
+      "hero": "ramattra",
+      "category": "survival",
+      "rarity": "rare",
+      "cost": 4500,
+      "buffs": [
+        {
+          "stat": "shields",
+          "label": "Shields",
+          "value": 25,
+          "unit": "flat"
+        }
+      ],
+      "description": "Receive 5% more Healing while in [Block].\nRemoved [Block] movement speed penalty.",
+      "affectedAbility": "Block",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Ramattra_Shambali_Shielding.png"
+    },
+    {
+      "id": "ramattra-zenyatta-s-aura",
+      "name": "Zenyatta's Aura",
+      "hero": "ramattra",
+      "category": "survival",
+      "rarity": "rare",
+      "cost": 4000,
+      "buffs": [
+        {
+          "stat": "health",
+          "label": "Health",
+          "value": 25,
+          "unit": "flat"
+        }
+      ],
+      "description": "Gain 100 Overhealth after coming out of [Nemesis Form].",
+      "details": "* Overhealth does not expire.\n* Overhealth does not stack. Additional activations only refresh the amount.",
+      "affectedAbility": "Nemesis Form",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Ramattra_Zenyatta's_Aura.png"
+    },
+    {
+      "id": "ramattra-colossal-construct",
+      "name": "Colossal Construct",
+      "hero": "ramattra",
+      "category": "survival",
+      "rarity": "rare",
+      "cost": 5000,
+      "buffs": [
+        {
+          "stat": "armor",
+          "label": "Armor",
+          "value": 25,
+          "unit": "flat"
+        }
+      ],
+      "description": "Gain 20% of [Annihilation] damage as Overhealth.",
+      "details": "* Overhealth does not expire.",
+      "affectedAbility": "Annihilation",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Ramattra_Colossal_Construct.png"
+    },
+    {
+      "id": "ramattra-nano-mender",
+      "name": "Nano-Mender",
+      "hero": "ramattra",
+      "category": "survival",
+      "rarity": "epic",
+      "cost": 9000,
+      "buffs": [
+        {
+          "stat": "shields",
+          "label": "Shields",
+          "value": 25,
+          "unit": "flat"
+        },
+        {
+          "stat": "health",
+          "label": "Health",
+          "ability": "Void Barrier",
+          "value": 35,
+          "unit": "percent"
+        }
+      ],
+      "description": "[Void Barrier] heals allies within 6m by 70 on spawn.",
+      "affectedAbility": "Void Barrier",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Ramattra_Nano-Mender.png"
+    },
+    {
+      "id": "ramattra-caustic-exo-armor",
+      "name": "Caustic Exo-Armor",
+      "hero": "ramattra",
+      "category": "survival",
+      "rarity": "epic",
+      "cost": 9000,
+      "buffs": [
+        {
+          "stat": "health",
+          "label": "Health",
+          "value": 50,
+          "unit": "flat"
+        },
+        {
+          "stat": "weaponLifesteal",
+          "label": "Weapon Lifesteal",
+          "value": 10,
+          "unit": "percent"
+        },
+        {
+          "stat": "abilityLifesteal",
+          "label": "Ability Lifesteal",
+          "value": 10,
+          "unit": "percent"
+        }
+      ],
+      "description": "+15% Lifesteal while in [Nemesis Form]",
+      "affectedAbility": "Nemesis Form",
+      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Ramattra_Caustic_Exo-Armor.png"
     },
     {
       "id": "reaper-nightcreeper",

@@ -22,7 +22,7 @@ import { applyAllOverrides, loadOverrides, overrideRefs } from "./overrides";
 import { fetchMonth, monthRange, monthUrl } from "./patchnotes/client";
 import { type PatchNote, parsePatchNotes } from "./patchnotes/parse";
 import { analyzeStaleness, renderStaleReport } from "./patchnotes/stale";
-import { type CachedPage, fetchPage, listCategory } from "./wiki/client";
+import { type CachedPage, fetchPage, listCategory, listEmbeddedIn } from "./wiki/client";
 import {
   lastPatchDate,
   parseAbilityPage,
@@ -35,6 +35,7 @@ const OUT_DIR = join(import.meta.dirname, "..", "public", "data");
 const REPORT_FILE = join(import.meta.dirname, "..", "data", "reports", "stale.md");
 const ITEMS_PAGE = "Stadium/Items";
 const HERO_CATEGORY = "Stadium_hero_pages";
+const HERO_TEMPLATE = "StadiumAbilityInteractions/header";
 
 /** Usual price range of each rarity; outliers are reported, they may be wiki typos. */
 const PRICE_RANGE: Record<Item["rarity"], [number, number]> = {
@@ -76,7 +77,12 @@ async function main(): Promise<void> {
   const opts = { refresh: process.argv.includes("--refresh") };
   const now = new Date();
 
-  const heroTitles = (await listCategory(HERO_CATEGORY, opts)).filter((t) => t.endsWith("/Stadium"));
+  // Some hero pages miss the category (Ramattra did), so pages using the stat table template count too.
+  const heroTitles = [
+    ...new Set([...(await listCategory(HERO_CATEGORY, opts)), ...(await listEmbeddedIn(HERO_TEMPLATE, opts))]),
+  ]
+    .filter((t) => t.endsWith("/Stadium"))
+    .sort();
   const pages: CachedPage[] = [];
   for (const title of [ITEMS_PAGE, ...heroTitles]) {
     pages.push(await fetchPage(title, opts));

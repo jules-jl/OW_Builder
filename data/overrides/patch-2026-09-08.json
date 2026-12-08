@@ -1,0 +1,9 @@
+{
+  "powers": {
+    "d-va-meka-ejector": {
+      "reason": "Ultimate Charge cost reduction increased to 60% (Up from 50%).",
+      "patch": "2026-09-08",
+      "description": "[Self-Destruct] explodes 25% faster and costs 60% less Ultimate Charge but deals 75% reduced damage and only grants 75% Ultimate Charge after detonation."
+    }
+  }
+}

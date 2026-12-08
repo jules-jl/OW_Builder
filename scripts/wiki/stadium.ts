@@ -31,7 +31,7 @@ function imageUrl(file: string | undefined): string | undefined {
   return FILE_PATH + encodeURIComponent(file.replace(/ /g, "_"));
 }
 
-/** Parses "Health;;25::Weapon Power;;5%::[Frag Launcher] Bounce Distance;;25%". */
+/** Parses "Health;;25::Weapon Power;;5%::[Frag Launcher] Bounce Distance;;25%" (value first is accepted too). */
 export function parseBuffs(raw: string | undefined): Buff[] {
   if (!raw) return [];
   return raw
@@ -39,7 +39,11 @@ export function parseBuffs(raw: string | undefined): Buff[] {
     .map((part) => part.trim())
     .filter(Boolean)
     .map((part) => {
-      const [rawLabel = "", rawValue = ""] = part.split(";;").map((s) => s.trim());
+      // Usually "Label;;25%", sometimes value first: "50% [Void Accelerator] Projectile Size".
+      const valueFirst = part.includes(";;") ? null : /^([+-]?\d+(?:\.\d+)?\s*(?:%|s)?)\s+(.+)$/.exec(part);
+      const [rawLabel = "", rawValue = ""] = valueFirst
+        ? [valueFirst[2]!.trim(), valueFirst[1]!.replace(/\s+/g, "")]
+        : part.split(";;").map((s) => s.trim());
       const value = /^([+-]?\d+(?:\.\d+)?)\s*(%|s)?$/.exec(rawValue);
       if (!value) throw new Error(`Unreadable buff value "${part}"`);
       const scoped = /^\[([^\]]+)\]\s*(.+)$/.exec(rawLabel);

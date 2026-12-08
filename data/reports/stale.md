@@ -6,19 +6,18 @@ Dernier patch officiel lu : 2026-12-08 (Overwatch Retail Patch Notes – Decembe
 
 ## Résumé
 
-- Héros en retard sur les patchnotes : 15 / 32
+- Héros en retard sur les patchnotes : 14 / 33
 - Changements d'objets généraux non repris : 4
 - Changements de règles Stadium : 1
-- Héros absents du wiki : Ramattra
+- Héros absents du wiki : aucun
 - Overrides probablement inutiles : 0
-- Valeurs à vérifier en jeu : 4
+- Valeurs à vérifier en jeu : 6
 
 | Héros | Dernière date wiki | En retard depuis | Changements |
 |---|---|---|---|
 | Ana | 2026-06-25 | 2026-08-11 | 3 |
 | Ashe | 2026-06-16 | 2026-08-11 | 1 |
 | Cassidy | 2026-07-14 | 2026-11-03 | 2 |
-| D.Va | 2026-06-16 | 2026-08-11 | 10 |
 | Freja | 2026-06-25 | 2026-12-08 | 2 |
 | Genji | 2026-06-25 | 2026-09-08 | 2 |
 | Jetpack Cat | 2026-06-16 | 2026-08-11 | 3 |
@@ -33,6 +32,8 @@ Dernier patch officiel lu : 2026-12-08 (Overwatch Retail Patch Notes – Decembe
 
 ## À vérifier en jeu
 
+- power `d-va-nano-cola-nitrous` : la patchnote ne dit pas explicitement que le pouvoir disparaît (déduit : l'objet revient et D.Va garde 12 pouvoirs)
+- power `ramattra-ravaging-vortex` : nom en jeu : « Ravaging Vortex » (wiki) ou « Vengeful Vortex » (patchnote)
 - item `d-va-matrix-empowerment` : prix absent des patchnotes, 10000 estimé
 - item `d-va-robo-bowling` : prix absent des patchnotes, 10000 estimé
 - item `d-va-d-mon-s-detonator` : stats et prix repris de Dae-Hyun's Detonator, la patchnote du rework ne les donne pas
@@ -93,58 +94,6 @@ Dernier patch officiel lu : 2026-12-08 (Overwatch Retail Patch Notes – Decembe
     - Damage increased to 50% reduced damage (Up from 60% reduced).
 - [2026-11-03](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/11/#patch-2026-11-03) **Silver Bullet** (Power) `cassidy-silver-bullet` — modifié
     - Damage increased to 60 (Up from 50).
-
-## D.Va (wiki : 2026-06-16)
-
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Facetanking** (Power) `d-va-facetanking` — modifié
-    - Reworked from "[Defense Matrix] heals you for 30% of the damage it blocks" to "When you mitigate 150 damage with [Defense Matrix], heal yourself for 15% of that damage and all other allies within 6m for 25% of that damage".
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Focused Fusion** (Power) `d-va-focused-fusion` — modifié
-    - Added "when dealing Weapon damage to enemies beyond 8m, [Defense Matrix] recovers 33% faster".
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Ignition Burst** (Power) `d-va-ignition-burst` — modifié
-    - Damage reduced to 40 (Down from 60).
-    - Duration reduced to 2s (Down from 3s).
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **MEKA Evac Shield** (Power) — **nouveau**
-    - New
-    - "+50% [Call Mech] Radius. When ejecting or re-entering your [Mech], grant Overhealth equal to 20% of Max Life for 5s".
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **MEKA Ejector** (Power) — **nouveau**
-    - Reworked from Express Detonation.
-    - Changed from "+50% [Call Mech] Radius. [Self-Destruct] explodes 15% faster" to "[Self-Destruct] explodes 25% faster and costs 50% less Ultimate Charge but deals 75% reduced damage and only grants 75% Ultimate Charge after detonation".
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Stat Boost** (Power) `d-va-stat-boost` — modifié
-    - Changed from "During the first 2s of [Boosters], [Defense Matrix] recovers 125% faster" to "[Boosters] damage grants 0.5s [Booster] Duration and restores 5% [Defense Matrix] Resource and heals 5% Max Life".
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Tokki Slam** (Power) `d-va-tokki-slam` — modifié
-    - Now scales from Max Life instead of Max Shields and Armor.
-    - Scaling reduced to 15% (Down from 25%).
-    - Now counts as [Boosters] damage.
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Nano Cola™ Nitrous** (Rare Weapon Hero Item) `d-va-nano-cola-nitrous` — ✔ override
-    - 25 Health.
-    - 5% Weapon Power.
-    - "While ejected from your [Mech], gain 20% Move Speed, 10% Attack Speed, and 50% Max Ammo".
-    - 5000 Cost.
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Matrix Empowerment** (Epic Weapon Hero Item) `d-va-matrix-empowerment` — ✔ override
-    - New
-    - 10% Attack Speed
-    - "When you mitigate 150 damage with [Defense Matrix], deal 20% increased Weapon Damage for 3s".
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Vesuvius Protocol** (Rare Ability Hero Item) `d-va-vesuvius-protocol` — ✔ override
-    - Removed.
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **D.Mon's Detonator** (Epic Ability Hero Item) `d-va-d-mon-s-detonator` — ✔ override
-    - Reworked from Dae-Hyun's Detonator.
-    - Changed from "If your [Mech] detonates while mid-air, increase [Self-Destruct] explosion damage and range by 100%" to "During [Self-Destruct], if your [Mech] detonates while mid-air or deals [Boosters] damage, [Self-Destruct] explodes 100% larger and causes enemies to take 50% more damage for 5s".
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Robo-Bowling** (Epic Ability Hero Item) `d-va-robo-bowling` — ✔ override
-    - New
-    - 25 Armor.
-    - 15% Ability Power.
-    - During [Self-Destruct], [Boosters] move 50% faster, deal 300% bonus damage, and knock up enemies.
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Solo Spec** (Rare Survival Hero Item) `d-va-solo-spec` — ✔ override
-    - Removed.
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **MEKA Exo Suit** (Epic Survival Hero Item) `d-va-meka-exo-suit` — ✔ override
-    - Reworked from Busan Blaster.
-    - Changed from "Ability: Use [Secondary Fire] while de-meched to fire an explosive piercing shot that deals 80 damage" to "While ejected from your [Mech], hold [Jump] to fly and hold [Secondary Fire] to fire an explosive shot that deals up to 80 damage and slows enemies by 30% for 3s".
-- [2026-09-08](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/09/#patch-2026-09-08) **MEKA Ejector** (Power) — introuvable
-    - Ultimate Charge cost reduction increased to 60% (Up from 50%).
-- [2026-12-08](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12/#patch-2026-12-08) **Ignition Burst** (Power) `d-va-ignition-burst` — modifié
-    - Burn damage reduced to 30 (Down from 40).
-- [2026-12-08](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12/#patch-2026-12-08) **Facetanking** (Power) `d-va-facetanking` — modifié
-    - Self healing scalar reduced to 10% (Down from 15%).
 
 ## Freja (wiki : 2026-06-25)
 
@@ -263,19 +212,6 @@ Dernier patch officiel lu : 2026-12-08 (Overwatch Retail Patch Notes – Decembe
     - 50 Shields.
     - "When you use [Rushing Torrent], place Passive [Restorative Stream] on yourself with 25% reduced healing".
     - 9000 Cost.
-
-## Ramattra (absent du wiki)
-
-- [2026-06-16](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/06/#patch-2026-06-16) **Omnium Augment** (Rare Hero Weapon Item) — introuvable
-    - Cost increased to 5000 (Up from 4500).
-- [2026-06-16](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/06/#patch-2026-06-16) **Nano-Mender** (Epic Hero Survival Item) — introuvable
-    - Cost reduced to 9000 (Down from 11000).
-- [2026-06-16](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/06/#patch-2026-06-16) **Swirling Ward** (Epic Hero Ability Item) — introuvable
-    - Increased Jump Height now only affects you and not your allies.
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Vengeful Vortex** — introuvable
-    - Detonation bonus damage reduced to 25 (Down from 50).
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Insatiable Spiral** — introuvable
-    - Ravenous Vortex bonus damage reduced to 15% (Down from 30%).
 
 ## Corrections de bugs (pour info)
 
