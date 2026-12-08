@@ -1,0 +1,40 @@
+{
+  "hero": "soldier-76",
+  "notes": "Proposition à relire. Dégâts ~75 % arme (Heavy Pulse Rifle, hitscan, coups critiques) et ~20 % Helix Rockets, plus les soins de Biotic Field. La vitesse d'attaque compte presque autant que la puissance d'arme sur une arme automatique. Échelle : poids = % d'efficacité globale gagné par unité de stat.",
+  "stats": {
+    "weaponPower": 0.7,
+    "abilityPower": 0.25,
+    "attackSpeed": 0.65,
+    "cooldownReduction": 0.2,
+    "maxAmmo": 0.1,
+    "reloadSpeed": 0.15,
+    "weaponLifesteal": 0.12,
+    "abilityLifesteal": 0.03,
+    "health": 0.12,
+    "armor": 0.14,
+    "shields": 0.13,
+    "healthArmorShields": 0.35,
+    "moveSpeed": 0.12,
+    "meleeDamage": 0.02,
+    "criticalDamage": 0.25,
+    "ultimateCostReduction": 0.2,
+    "startingUltimateCharge": 0.06,
+    "gadgetCooldownReduction": 0.03,
+    "increasedDamageToBarriersAndDeployables": 0.01,
+    "abilityDamageReduction": 0.3,
+    "weaponDamageReduction": 0.3,
+    "criticalDamageReduction": 0.03,
+    "knockbackResist": 0.01,
+    "slowResist": 0.02,
+    "negativeEffectDuration": -0.02,
+    "incomingNegativeEffectDuration": -0.02,
+    "reducedHelixRocketSelfDamage": 0.005
+  },
+  "abilities": {
+    "Heavy Pulse Rifle": 0.7,
+    "Helix Rockets": 0.15,
+    "Biotic Field": 0.08,
+    "Sprint": 0.05,
+    "Tactical Visor": 0.02
+  }
+}

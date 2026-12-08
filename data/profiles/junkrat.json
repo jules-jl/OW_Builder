@@ -1,0 +1,39 @@
+{
+  "hero": "junkrat",
+  "notes": "Proposition à relire. Dégâts ~55 % arme (Frag Launcher, sans coups critiques) et ~45 % capacités (Concussion Mine surtout). 250 PV de base : 25 PV ≈ +8 % de survie, la survie comptant pour environ un tiers de la valeur. Échelle : poids = % d'efficacité globale gagné par unité de stat.",
+  "stats": {
+    "weaponPower": 0.55,
+    "abilityPower": 0.45,
+    "attackSpeed": 0.45,
+    "cooldownReduction": 0.3,
+    "maxAmmo": 0.08,
+    "reloadSpeed": 0.2,
+    "weaponLifesteal": 0.08,
+    "abilityLifesteal": 0.07,
+    "health": 0.12,
+    "armor": 0.14,
+    "shields": 0.13,
+    "healthArmorShields": 0.35,
+    "moveSpeed": 0.15,
+    "meleeDamage": 0.02,
+    "criticalDamage": 0,
+    "ultimateCostReduction": 0.15,
+    "startingUltimateCharge": 0.05,
+    "gadgetCooldownReduction": 0.03,
+    "increasedDamageToBarriersAndDeployables": 0.01,
+    "abilityDamageReduction": 0.3,
+    "weaponDamageReduction": 0.3,
+    "criticalDamageReduction": 0.03,
+    "knockbackResist": 0.01,
+    "slowResist": 0.02,
+    "negativeEffectDuration": -0.02,
+    "incomingNegativeEffectDuration": -0.02
+  },
+  "abilities": {
+    "Frag Launcher": 0.55,
+    "Concussion Mine": 0.2,
+    "Steel Trap": 0.1,
+    "RIP-Tire": 0.08,
+    "Total Mayhem": 0.07
+  }
+}

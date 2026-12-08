@@ -1,0 +1,17 @@
+{
+  "healer": {"antiHeal": 1},
+  "selfSustain": {"antiHeal": 0.5},
+  "overhealth": {"antiOverhealth": 1},
+  "armor": {"antiArmor": 1},
+  "shields": {"antiShield": 1},
+  "barrier": {"antiBarrier": 1},
+  "deployables": {"antiBarrier": 0.5},
+  "flying": {"antiAir": 1},
+  "dive": {"antiDive": 1, "crowdControl": 0.5},
+  "mobile": {"crowdControl": 0.5},
+  "melee": {"antiDive": 0.5},
+  "cc": {"antiCC": 1},
+  "burst": {"antiBurst": 1},
+  "crit": {"antiCrit": 1, "antiBurst": 0.3},
+  "tank": {"antiTank": 1}
+}

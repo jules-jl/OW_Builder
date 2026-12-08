@@ -1,0 +1,952 @@
+{
+  "items": {
+    "compensator": [],
+    "plasma-converter": [],
+    "weapon-grease": [],
+    "ammo-reserves": [],
+    "frenzy-amplifier": [],
+    "stratosphere-beacon": [
+      "antiAir",
+      "crowdControl"
+    ],
+    "aftermarket-firing-pin": [],
+    "advanced-nanobiotics": [
+      "requiresHealing"
+    ],
+    "emergency-chip": [],
+    "shieldbuster": [
+      "antiArmor",
+      "antiShield"
+    ],
+    "stockpile": [],
+    "technoleech": [],
+    "icy-coolant": [],
+    "talon-modification-module": [],
+    "aerial-distresser": [
+      "antiAir"
+    ],
+    "salvaged-slugs": [
+      "antiBarrier"
+    ],
+    "volskaya-ordnance": [
+      "antiTank"
+    ],
+    "codebreaker": [
+      "antiArmor"
+    ],
+    "commander-s-clip": [],
+    "weapon-jammer": [],
+    "amari-s-antidote": [
+      "requiresHealing"
+    ],
+    "booster-jets": [],
+    "el-sa-ka-suppressor": [
+      "antiHeal"
+    ],
+    "hardlight-accelerator": [],
+    "the-closer": [],
+    "eye-of-the-spider": [],
+    "charged-plating": [],
+    "power-playbook": [],
+    "shady-spectacles": [],
+    "winning-attitude": [],
+    "custom-stock": [],
+    "energized-bracers": [],
+    "junker-whatchamajig": [],
+    "skyline-nanites": [
+      "antiAir"
+    ],
+    "wrist-wraps": [],
+    "multi-tool": [],
+    "vitality-amplifier": [],
+    "nano-cola": [],
+    "sonic-recharger": [],
+    "gadget-maximizer": [],
+    "catalytic-crystal": [],
+    "superflexor": [],
+    "three-tap-tommygun": [
+      "antiTank"
+    ],
+    "cybervenom": [
+      "antiHeal"
+    ],
+    "liquid-nitrogen": [
+      "crowdControl"
+    ],
+    "lumerico-fusion-drive": [],
+    "mark-of-the-kitsune": [],
+    "iridescent-iris": [],
+    "champion-s-kit": [],
+    "electrolytes": [],
+    "field-rations": [],
+    "adrenaline-shot": [],
+    "armored-vest": [],
+    "exo-springs": [],
+    "first-aid-kit": [],
+    "reflex-coating": [
+      "antiCC"
+    ],
+    "siphon-gloves": [],
+    "ballistic-buffer": [
+      "antiAir"
+    ],
+    "cushioned-padding": [
+      "antiCC"
+    ],
+    "iron-eyes": [
+      "antiBurst",
+      "antiCrit"
+    ],
+    "vishkar-condensor": [],
+    "bloodbound": [],
+    "ironclad-exhaust-ports": [],
+    "repulsion-greaves": [
+      "antiDive"
+    ],
+    "vital-e-tee": [],
+    "meka-z-series": [],
+    "divine-intervention": [
+      "antiCC",
+      "antiBurst"
+    ],
+    "sundering-vial": [
+      "antiOverhealth"
+    ],
+    "overdrive-core": [
+      "antiBurst"
+    ],
+    "reinforced-titanium": [
+      "antiBurst"
+    ],
+    "gloomgauntlet": [],
+    "martian-mender": [],
+    "phantasmic-flux": [],
+    "rustung-von-wilhelm": [
+      "antiBurst"
+    ],
+    "ogundimu-reduction-field": [
+      "antiBurst"
+    ],
+    "crusader-hydraulics": [
+      "antiBurst"
+    ],
+    "nebula-conduit": [
+      "antiBurst"
+    ],
+    "vanadium-injection": [],
+    "aura-repellant": [
+      "antiDive"
+    ],
+    "barrier-snippet": [],
+    "feathered-soles": [],
+    "med-kit": [],
+    "dashing-skates": [],
+    "field-support": [],
+    "siphon-snippet": [
+      "antiHeal",
+      "antiDive"
+    ],
+    "necrotic-repellant": [
+      "crowdControl",
+      "antiDive"
+    ],
+    "vortex-vial": [
+      "crowdControl",
+      "antiAir"
+    ],
+    "kitsune-charm": [
+      "antiCC"
+    ],
+    "colossus-core": [
+      "antiCC",
+      "antiBurst"
+    ],
+    "jet-skates": [],
+    "super-serum": [],
+    "refresher": [],
+    "ana-potent-projectiles": [],
+    "ana-quick-scope": [
+      "antiAir"
+    ],
+    "ana-tactical-rifle": [],
+    "ana-unscoped-resources": [],
+    "ana-target-tracker": [],
+    "ana-eye-of-horus": [],
+    "ana-perfected-formula": [],
+    "ana-cluster-core": [],
+    "ana-i-v-drip": [],
+    "ana-force-grenade": [
+      "antiDive"
+    ],
+    "ana-sleep-regimen": [],
+    "ana-dash-boots": [],
+    "ashe-greased-loader": [],
+    "ashe-aero-dynam-ite": [],
+    "ashe-maxed-mag": [],
+    "ashe-build-a-blast-buckshot": [],
+    "ashe-silver-lighter": [],
+    "ashe-furnace-fuel": [],
+    "ashe-b-o-b-wire-defense": [],
+    "ashe-incendiary-blastpaper": [],
+    "ashe-infrared-lenses": [],
+    "ashe-silver-spurs": [],
+    "ashe-firestarter": [],
+    "brigitte-omni-boots": [],
+    "brigitte-nullifier-neuroworks": [],
+    "brigitte-haste-paste": [],
+    "brigitte-mitzi-s-medicine": [],
+    "brigitte-chain-extender": [],
+    "brigitte-scavenged-steel": [],
+    "brigitte-squire-s-satchel": [
+      "antiBurst"
+    ],
+    "brigitte-valkyrian-core": [],
+    "brigitte-dragons-incinerator": [],
+    "brigitte-hardlight-weave": [],
+    "cassidy-competitive-analysis": [],
+    "cassidy-quickload-chamber": [],
+    "cassidy-streamlined-poncho": [],
+    "cassidy-blackwatch-tech": [],
+    "cassidy-improvised-dynamite": [],
+    "cassidy-snake-bite": [
+      "crowdControl"
+    ],
+    "cassidy-wanted-poster": [
+      "antiAir"
+    ],
+    "cassidy-duck-and-roll": [],
+    "cassidy-eagle-eye": [],
+    "cassidy-frankie-s-fixer": [],
+    "d-va-mastermind-s-mitigator": [],
+    "d-va-onslaught-ordinance": [],
+    "d-va-refraction-armor": [],
+    "d-va-plot-armor": [],
+    "d-va-galvanized-core": [],
+    "d-va-chip-damage-diverter": [
+      "antiBarrier"
+    ],
+    "d-va-singijeon-s-pulse-plating": [],
+    "d-va-apm-amp": [],
+    "doomfist-loaded-knuckles": [],
+    "doomfist-second-wind": [],
+    "doomfist-power-bank": [
+      "antiCC"
+    ],
+    "doomfist-friendly-fissure": [],
+    "doomfist-chasm-crusher": [],
+    "doomfist-quickcharger": [],
+    "doomfist-dual-layer-dampener": [],
+    "doomfist-zoomfist": [],
+    "doomfist-power-matrix": [],
+    "freja-tracker-tag": [],
+    "freja-slipstream-scarf": [],
+    "freja-portable-zipline": [],
+    "freja-windwalker-boots": [],
+    "freja-aeroweave-cloak": [],
+    "freja-tourniquet": [],
+    "freja-hunter-s-mark": [],
+    "freja-toxin-tips": [
+      "crowdControl"
+    ],
+    "genji-spiked-grip": [],
+    "genji-swift-loader": [],
+    "genji-ambusher-optics": [],
+    "genji-enduring-edge": [],
+    "genji-traversal-kinetics": [],
+    "genji-ninja-soles": [],
+    "genji-dragon-strike": [],
+    "genji-clean-sweep": [],
+    "genji-sparrowhawk-feather": [],
+    "genji-equilibrium-gear": [],
+    "genji-anti-beam-coating": [],
+    "genji-transference-delta": [],
+    "hazard-calcium-efficiency": [],
+    "hazard-sharpsurge": [],
+    "hazard-birdseye-blade": [
+      "antiAir"
+    ],
+    "hazard-touch-up-s-touch-up": [],
+    "hazard-phreak-foil": [],
+    "hazard-home-turf": [],
+    "hazard-blood-needle": [],
+    "hazard-spine-protector": [],
+    "hazard-susannah-s-support": [],
+    "jetpack-cat-toxoplasmosis": [
+      "crowdControl"
+    ],
+    "jetpack-cat-recycling-rounds": [],
+    "jetpack-cat-tether-speed": [],
+    "jetpack-cat-purr-imeter-expander": [],
+    "jetpack-cat-big-boop": [
+      "crowdControl"
+    ],
+    "jetpack-cat-tether-toughness": [],
+    "jetpack-cat-fuel-pod": [],
+    "junker-queen-gutpunch-gauntlet": [],
+    "junker-queen-monarch-s-decree": [],
+    "junker-queen-shred-and-lead": [],
+    "junker-queen-bloodhound-mask": [],
+    "junker-queen-booming-voice": [],
+    "junker-queen-tinker-tracksuit": [],
+    "junker-queen-dez-z-damage-dampeners": [],
+    "junker-queen-rebellious-spirit": [],
+    "junker-queen-slicing-spree": [],
+    "junker-queen-thick-skull": [
+      "antiBurst"
+    ],
+    "junker-queen-scav-scraps": [],
+    "junker-queen-undying-loyalty": [],
+    "junkrat-spiked-gloves": [
+      "antiAir"
+    ],
+    "junkrat-springier-spring": [],
+    "junkrat-gachabomb": [],
+    "junkrat-rat-pack": [],
+    "junkrat-lithium-alloy": [],
+    "junkrat-fawkes-funny-fuel": [],
+    "junkrat-charged-chompas": [],
+    "junkrat-thermal-traps": [],
+    "junkrat-refreshing-radiation": [],
+    "juno-vantage-shot": [],
+    "juno-long-range-blaster": [],
+    "juno-pulse-spike": [],
+    "juno-boost-kick": [],
+    "juno-lux-loop": [],
+    "juno-red-promise-regulator": [],
+    "juno-cosmic-coolant": [],
+    "juno-solar-shielding": [],
+    "juno-lock-on-shield": [],
+    "juno-boosted-rockets": [
+      "antiBurst"
+    ],
+    "juno-black-hole": [
+      "crowdControl"
+    ],
+    "juno-orbital-alignment": [
+      "crowdControl"
+    ],
+    "kiriko-asa-s-armaments": [],
+    "kiriko-farsight-focus-sash": [],
+    "kiriko-teamwork-toolkit": [],
+    "kiriko-ryota-s-reloader": [],
+    "kiriko-spirit-s-guidance": [],
+    "kiriko-cyclist-gloves": [],
+    "kiriko-eye-of-the-yokai": [],
+    "kiriko-talisman-of-velocity": [],
+    "kiriko-kitsune-kicks": [],
+    "kiriko-goddess-s-aura": [],
+    "lucio-riff-refiller": [],
+    "lucio-b-side-bop": [],
+    "lucio-lofly-beats": [],
+    "lucio-num-1-single": [],
+    "lucio-nano-boop": [],
+    "lucio-all-out-auditiva": [],
+    "lucio-airwaves": [],
+    "lucio-speed-skates": [],
+    "mei-focused-flurries": [],
+    "mei-himalayan-hat": [],
+    "mei-sturdy-snowfort": [],
+    "mei-ecopoint-cryobed": [],
+    "mei-icy-veins": [],
+    "mei-coldspot": [
+      "antiAir",
+      "crowdControl"
+    ],
+    "mei-snowboot": [],
+    "mei-meicicle": [],
+    "mei-ice-sheet": [],
+    "mercy-celestial-clip": [],
+    "mercy-caduceus-ex": [],
+    "mercy-crepuscular-circle": [],
+    "mercy-long-distance-wings": [],
+    "mercy-triage-unit": [],
+    "mercy-resurrection-rangefinder": [],
+    "mercy-aerodynamic-feathers": [],
+    "mercy-angeleisure-wear": [],
+    "mercy-flash-feedback": [],
+    "mercy-chain-evoker": [],
+    "moira-bio-needles": [],
+    "moira-high-capacity-tubing": [],
+    "moira-alternative-energy": [],
+    "moira-smart-orbs": [],
+    "moira-coalegion": [],
+    "moira-levitation-shawl": [],
+    "moira-extendrils": [],
+    "moira-abyss-boots": [],
+    "orisa-enhanced-target-sensors": [],
+    "orisa-electro-lights": [],
+    "orisa-elite-rotator-cuff": [],
+    "orisa-refraction-tiles": [],
+    "orisa-arcfinder": [],
+    "orisa-3d-printed-lance": [],
+    "orisa-efi-s-theorem": [],
+    "orisa-solar-regenergy": [],
+    "orisa-siphonic-spear": [],
+    "orisa-charged-chassis": [],
+    "orisa-hollagram-helmet": [
+      "antiCC"
+    ],
+    "pharah-blast-enhancer": [],
+    "pharah-precision-targeting": [],
+    "pharah-cairo-coolant": [],
+    "pharah-overcharged-ordnance": [],
+    "pharah-helix-inhibitor": [
+      "crowdControl"
+    ],
+    "pharah-flight-plan": [],
+    "pharah-tuned-turbines": [],
+    "pharah-rocket-propellant": [],
+    "pharah-forward-shielding": [],
+    "ramattra-fusion-core": [],
+    "ramattra-merged-munitions": [],
+    "ramattra-omnium-augment": [],
+    "ramattra-r-7000-powercell": [],
+    "ramattra-anima-of-anubis": [],
+    "ramattra-voracious-maelstrom": [],
+    "ramattra-null-vector": [],
+    "ramattra-abyssal-extender": [],
+    "ramattra-swirling-ward": [],
+    "ramattra-ultimatum-axis": [
+      "crowdControl"
+    ],
+    "ramattra-shambali-shielding": [],
+    "ramattra-zenyatta-s-aura": [],
+    "ramattra-colossal-construct": [],
+    "ramattra-nano-mender": [],
+    "ramattra-caustic-exo-armor": [],
+    "reaper-nightcreeper": [],
+    "reaper-spectral-slugs": [],
+    "reaper-crowd-control": [],
+    "reaper-wreath-of-ruin": [],
+    "reaper-crimson-cloak": [],
+    "reaper-devastation": [],
+    "reaper-pocket-mist": [],
+    "reaper-neverfrost": [
+      "antiCC"
+    ],
+    "reaper-dauntless-draught": [],
+    "reinhardt-ironclad-cleats": [
+      "antiCC"
+    ],
+    "reinhardt-plan-z": [],
+    "reinhardt-dampener-grip": [],
+    "reinhardt-boost-recycler": [],
+    "reinhardt-chimera-s-maw": [
+      "antiAir"
+    ],
+    "reinhardt-gryphon-glider": [],
+    "reinhardt-overclocked-barrier": [],
+    "reinhardt-crusader-s-cure": [
+      "antiCC"
+    ],
+    "reinhardt-wilhelmwagen": [],
+    "reinhardt-phoenix-protocol": [],
+    "sigma-velocity-vector": [],
+    "sigma-maglev-multiplier": [],
+    "sigma-antimatter": [],
+    "sigma-volatile-gravel": [],
+    "sigma-containment-field": [],
+    "sigma-the-harness": [],
+    "sigma-synced-shielding": [],
+    "sigma-beam-splitter": [],
+    "sigma-de-kuiper-s-thesis": [],
+    "sojourn-shah-mat-strategem": [],
+    "sojourn-caf-calibrator": [],
+    "sojourn-overclocked-surge": [],
+    "sojourn-liao-s-logistics-data": [],
+    "sojourn-charge-converter": [],
+    "sojourn-afterburners": [],
+    "sojourn-rocket-powered-javelin": [],
+    "soldier-76-pulse-converter": [],
+    "soldier-76-no-visor-needed": [],
+    "soldier-76-battery-pack": [],
+    "soldier-76-bomb-diffusal-boots": [],
+    "soldier-76-rapid-response-radius": [],
+    "soldier-76-endgame-equalizer": [],
+    "soldier-76-compression-fatigues": [],
+    "soldier-76-iron-lung": [],
+    "torbjorn-speedish-feetfalls": [],
+    "torbjorn-rivet-refresher": [],
+    "torbjorn-skjutsnabbt-system": [],
+    "torbjorn-ingrid-s-ingenuity": [],
+    "torbjorn-reclaimer-s-rig": [],
+    "torbjorn-forgewalker": [],
+    "torbjorn-arturretficial-intelligence": [],
+    "torbjorn-anchor-bolts": [],
+    "torbjorn-oververloader": [],
+    "torbjorn-ironblood-injectors": [],
+    "tracer-pulse-detector": [],
+    "tracer-underworld-quickloader": [],
+    "tracer-drag-reducers": [],
+    "tracer-chrono-bomb": [],
+    "tracer-emily-s-affection": [],
+    "tracer-oxton-overdrive": [],
+    "tracer-slipstream-salve": [],
+    "tracer-custom-kicks": [],
+    "vendetta-crater-creator": [],
+    "vendetta-scaled-steel": [],
+    "vendetta-chimera-cross": [],
+    "vendetta-warrior-s-shout": [],
+    "vendetta-talon-trinket": [],
+    "vendetta-onslaught-amplifier": [],
+    "vendetta-ricochet-razor": [],
+    "vendetta-colosseo-coin": [],
+    "vendetta-braced-blade": [],
+    "vendetta-chargeguard": [],
+    "vendetta-up-and-over": [],
+    "vendetta-antonio-s-lesson": [
+      "antiBurst"
+    ],
+    "vendetta-vicious-vow": [],
+    "winston-current-convertor": [],
+    "winston-deconstructor": [],
+    "winston-gibraltar-generator": [],
+    "winston-harold-s-glasses": [],
+    "winston-zero-g-suit": [],
+    "winston-horizon-expander": [],
+    "winston-unstable-prototype": [],
+    "winston-winton": [],
+    "winston-smart-armor": [],
+    "winston-s-pacearmor": [],
+    "winston-premium-peanut-butter": [
+      "antiCC"
+    ],
+    "winston-fortified-jump-pack": [],
+    "winston-simian-supplements": [],
+    "wuyang-hydrocache": [],
+    "wuyang-tidefill-basin": [],
+    "wuyang-wave-lance": [],
+    "wuyang-aquajet-amplifier": [],
+    "wuyang-tidekeeper-s-connector": [],
+    "wuyang-water-college-hat": [],
+    "wuyang-wuxing-waveriders": [],
+    "wuyang-oceanic-ointment": [],
+    "wuyang-aerial-surf": [],
+    "wuyang-waterfall-wetsuit": [],
+    "wuyang-torrential-transistor": [],
+    "zarya-hybrid-battery": [],
+    "zarya-piercing-beam": [],
+    "zarya-light-launcher": [],
+    "zarya-beyond-barrier": [],
+    "zarya-lynx-s-datadrive": [],
+    "zarya-superconductor": [],
+    "zarya-blastproof-boots": [],
+    "zarya-jumper-cables": [],
+    "zarya-protein-shake": [
+      "antiCC"
+    ],
+    "zenyatta-seeking-salvation": [],
+    "zenyatta-haste-subroutine": [],
+    "zenyatta-orb-of-perception": [],
+    "zenyatta-breezeborne-blessing": [],
+    "zenyatta-satya-s-solution": [],
+    "zenyatta-friendship-bracelet": [],
+    "zenyatta-mind-shaper": [],
+    "zenyatta-mondatta-s-mantra": [],
+    "zenyatta-hiking-hoverboots": [],
+    "zenyatta-transference-protocol": [],
+    "zenyatta-keepsake-of-chaos": [],
+    "zenyatta-golden-monk": [],
+    "zenyatta-teacher-s-totem": [],
+    "d-va-nano-cola-nitrous": [],
+    "d-va-matrix-empowerment": [],
+    "d-va-robo-bowling": [
+      "crowdControl"
+    ],
+    "d-va-d-mon-s-detonator": [],
+    "d-va-meka-exo-suit": [
+      "crowdControl"
+    ],
+    "junkrat-bingo": [],
+    "wuyang-hydration-break": [],
+    "orisa-core-cooling": [],
+    "ultimate-e-m-p": [
+      "antiHeal"
+    ]
+  },
+  "heroes": {
+    "d-va": {
+      "role": "tank",
+      "tags": {
+        "armor": 2,
+        "dive": 2,
+        "flying": 1,
+        "mobile": 2,
+        "burst": 1
+      },
+      "provides": []
+    },
+    "doomfist": {
+      "role": "tank",
+      "tags": {
+        "dive": 3,
+        "mobile": 3,
+        "cc": 2,
+        "burst": 2,
+        "overhealth": 2,
+        "melee": 2
+      },
+      "provides": []
+    },
+    "hazard": {
+      "role": "tank",
+      "tags": {
+        "dive": 2,
+        "cc": 2,
+        "melee": 2,
+        "barrier": 1,
+        "selfSustain": 1
+      },
+      "provides": []
+    },
+    "junker-queen": {
+      "role": "tank",
+      "tags": {
+        "selfSustain": 3,
+        "melee": 2,
+        "overhealth": 2,
+        "cc": 1,
+        "burst": 1
+      },
+      "provides": []
+    },
+    "orisa": {
+      "role": "tank",
+      "tags": {
+        "armor": 3,
+        "cc": 1,
+        "selfSustain": 1,
+        "overhealth": 1
+      },
+      "provides": []
+    },
+    "ramattra": {
+      "role": "tank",
+      "tags": {
+        "barrier": 2,
+        "armor": 2,
+        "melee": 2,
+        "cc": 1,
+        "selfSustain": 1
+      },
+      "provides": []
+    },
+    "reinhardt": {
+      "role": "tank",
+      "tags": {
+        "barrier": 3,
+        "armor": 3,
+        "melee": 3,
+        "cc": 2,
+        "burst": 1
+      },
+      "provides": []
+    },
+    "sigma": {
+      "role": "tank",
+      "tags": {
+        "barrier": 3,
+        "cc": 2,
+        "overhealth": 2,
+        "burst": 1
+      },
+      "provides": []
+    },
+    "winston": {
+      "role": "tank",
+      "tags": {
+        "dive": 3,
+        "barrier": 2,
+        "armor": 2,
+        "flying": 1,
+        "mobile": 2
+      },
+      "provides": []
+    },
+    "zarya": {
+      "role": "tank",
+      "tags": {
+        "shields": 3,
+        "barrier": 1,
+        "overhealth": 1,
+        "cc": 1
+      },
+      "provides": []
+    },
+    "ashe": {
+      "role": "damage",
+      "tags": {
+        "crit": 3,
+        "burst": 2,
+        "deployables": 1
+      },
+      "provides": []
+    },
+    "cassidy": {
+      "role": "damage",
+      "tags": {
+        "crit": 3,
+        "burst": 2,
+        "cc": 1
+      },
+      "provides": []
+    },
+    "freja": {
+      "role": "damage",
+      "tags": {
+        "crit": 2,
+        "burst": 2,
+        "flying": 2,
+        "mobile": 2,
+        "cc": 1
+      },
+      "provides": []
+    },
+    "genji": {
+      "role": "damage",
+      "tags": {
+        "dive": 3,
+        "mobile": 3,
+        "burst": 2,
+        "crit": 2,
+        "flying": 1
+      },
+      "provides": []
+    },
+    "junkrat": {
+      "role": "damage",
+      "tags": {
+        "burst": 2,
+        "deployables": 2,
+        "cc": 1,
+        "flying": 1
+      },
+      "provides": []
+    },
+    "mei": {
+      "role": "damage",
+      "tags": {
+        "cc": 2,
+        "barrier": 2,
+        "selfSustain": 2
+      },
+      "provides": []
+    },
+    "pharah": {
+      "role": "damage",
+      "tags": {
+        "flying": 3,
+        "burst": 2,
+        "mobile": 1
+      },
+      "provides": []
+    },
+    "reaper": {
+      "role": "damage",
+      "tags": {
+        "melee": 3,
+        "burst": 2,
+        "selfSustain": 2,
+        "dive": 1
+      },
+      "provides": []
+    },
+    "sojourn": {
+      "role": "damage",
+      "tags": {
+        "crit": 2,
+        "burst": 2,
+        "mobile": 2
+      },
+      "provides": []
+    },
+    "soldier-76": {
+      "role": "damage",
+      "tags": {
+        "crit": 1,
+        "healer": 1,
+        "selfSustain": 1,
+        "mobile": 1
+      },
+      "provides": []
+    },
+    "torbjorn": {
+      "role": "damage",
+      "tags": {
+        "deployables": 3,
+        "armor": 1
+      },
+      "provides": []
+    },
+    "tracer": {
+      "role": "damage",
+      "tags": {
+        "dive": 3,
+        "mobile": 3,
+        "burst": 2,
+        "selfSustain": 1
+      },
+      "provides": []
+    },
+    "vendetta": {
+      "role": "damage",
+      "tags": {
+        "melee": 3,
+        "dive": 2,
+        "mobile": 2,
+        "burst": 2
+      },
+      "provides": []
+    },
+    "ana": {
+      "role": "support",
+      "tags": {
+        "healer": 3,
+        "cc": 2
+      },
+      "provides": [
+        "antiHeal"
+      ]
+    },
+    "brigitte": {
+      "role": "support",
+      "tags": {
+        "healer": 2,
+        "armor": 2,
+        "overhealth": 1,
+        "barrier": 1,
+        "melee": 2,
+        "cc": 1
+      },
+      "provides": [
+        "antiDive"
+      ]
+    },
+    "jetpack-cat": {
+      "role": "support",
+      "tags": {
+        "healer": 2,
+        "flying": 3,
+        "mobile": 2
+      },
+      "provides": []
+    },
+    "juno": {
+      "role": "support",
+      "tags": {
+        "healer": 3,
+        "flying": 2,
+        "mobile": 2,
+        "overhealth": 1
+      },
+      "provides": []
+    },
+    "kiriko": {
+      "role": "support",
+      "tags": {
+        "healer": 3,
+        "mobile": 2,
+        "crit": 1
+      },
+      "provides": [
+        "antiCC"
+      ]
+    },
+    "lucio": {
+      "role": "support",
+      "tags": {
+        "healer": 2,
+        "mobile": 3,
+        "overhealth": 1,
+        "cc": 1
+      },
+      "provides": [
+        "antiDive"
+      ]
+    },
+    "mercy": {
+      "role": "support",
+      "tags": {
+        "healer": 3,
+        "flying": 2,
+        "mobile": 2
+      },
+      "provides": []
+    },
+    "moira": {
+      "role": "support",
+      "tags": {
+        "healer": 3,
+        "selfSustain": 2,
+        "mobile": 1
+      },
+      "provides": []
+    },
+    "wuyang": {
+      "role": "support",
+      "tags": {
+        "healer": 2,
+        "mobile": 2,
+        "cc": 1
+      },
+      "provides": []
+    },
+    "zenyatta": {
+      "role": "support",
+      "tags": {
+        "healer": 2,
+        "burst": 1
+      },
+      "provides": []
+    }
+  },
+  "counters": {
+    "healer": {
+      "antiHeal": 1
+    },
+    "selfSustain": {
+      "antiHeal": 0.5
+    },
+    "overhealth": {
+      "antiOverhealth": 1
+    },
+    "armor": {
+      "antiArmor": 1
+    },
+    "shields": {
+      "antiShield": 1
+    },
+    "barrier": {
+      "antiBarrier": 1
+    },
+    "deployables": {
+      "antiBarrier": 0.5
+    },
+    "flying": {
+      "antiAir": 1
+    },
+    "dive": {
+      "antiDive": 1,
+      "crowdControl": 0.5
+    },
+    "mobile": {
+      "crowdControl": 0.5
+    },
+    "melee": {
+      "antiDive": 0.5
+    },
+    "cc": {
+      "antiCC": 1
+    },
+    "burst": {
+      "antiBurst": 1
+    },
+    "crit": {
+      "antiCrit": 1,
+      "antiBurst": 0.3
+    },
+    "tank": {
+      "antiTank": 1
+    }
+  }
+}

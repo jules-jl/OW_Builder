@@ -53,10 +53,10 @@ Dockerfile, docker-compose.yml
 2. **Contexte adverse** : chaque héros adverse a des tags (soin, armure, bouclier, barrière, volant, dive, burst, contrôle…). On les cumule, et ils augmentent la valeur des objets correspondants (anti-soin, pénétration d'armure, survie…).
    **Alliés** : si un allié couvre déjà un besoin (anti-soin…), la valeur de l'objet correspondant baisse.
 3. **Rentabilité** = valeur / prix.
-4. **Pouvoirs** : on choisit le meilleur pouvoir à chaque manche à pouvoir (1, 3, 5, 7, limitées au nombre de manches), en tenant compte des synergies avec les objets.
+4. **Pouvoirs** : on choisit le meilleur pouvoir à chaque manche à pouvoir (définies dans `rules.json`), en tenant compte des synergies avec les objets.
 5. **Plan d'achat** : une recherche sur les manches (beam search) sous contraintes : budget de chaque manche, nombre d'emplacements, revente.
    - Le nombre de manches est un **maximum** : une partie rapide peut finir en 3 manches, une compétitive en 4. Chaque manche est donc pondérée par sa **probabilité d'être jouée** (le calcul part de 50/50 par manche et pourra être affiné avec mes parties). Un objet acheté tard « rapporte » moins s'il y a de fortes chances que la partie soit déjà finie.
-   - Manches à pouvoir : 1, 3, 5 en partie rapide (3 pouvoirs max) ; 1, 3, 5, 7 en compétitif (4 max). Le pouvoir de la manche 7 compte moins, car cette manche n'est jouée qu'en cas de 3-3.
+   - Manches à pouvoir (wiki, vérifié le 2026-12-08) : 1, 2, 3, 5 en partie rapide ; 1, 2, 4, 6 en compétitif, soit 4 pouvoirs dans les deux modes. Le dernier pouvoir compte moins, car sa manche n'est pas toujours jouée.
    - Conséquence : en partie rapide, l'algorithme privilégie ce qui est rentable tout de suite ; en compétitif, il peut économiser pour des objets épiques.
 6. **Ajustement personnel** : le winrate de mes parties enregistrées corrige les scores, avec un lissage bayésien pour que 3 parties ne faussent pas tout.
 7. **Explications** : chaque choix garde ses raisons principales pour les afficher.

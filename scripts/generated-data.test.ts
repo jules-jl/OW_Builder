@@ -2,7 +2,10 @@ import { describe, expect, it } from "vitest";
 import heroesJson from "../public/data/heroes.json";
 import itemsJson from "../public/data/items.json";
 import powersJson from "../public/data/powers.json";
-import { HeroesFile, ItemsFile, PowersFile } from "../src/data/schema";
+import profilesJson from "../public/data/profiles.json";
+import rulesJson from "../public/data/rules.json";
+import tagsJson from "../public/data/tags.json";
+import { HeroesFile, ItemsFile, PowersFile, ProfilesFile, Rules, TagsFile } from "../src/data/schema";
 
 /** Checks on the committed output of `npm run data:update`. */
 describe("public/data", () => {
@@ -34,5 +37,29 @@ describe("public/data", () => {
   it("has general items in every category", () => {
     const general = items.filter((i) => i.hero === null);
     expect(new Set(general.map((i) => i.category))).toEqual(new Set(["weapon", "ability", "survival", "gadget"]));
+  });
+});
+
+describe("public/data hand-written parts", () => {
+  const { heroes } = HeroesFile.parse(heroesJson);
+  const { items } = ItemsFile.parse(itemsJson);
+  const tags = TagsFile.parse(tagsJson);
+  const profiles = ProfilesFile.parse(profilesJson);
+
+  it("tags every hero and every item", () => {
+    for (const h of heroes) expect(tags.heroes[h.id], h.id).toBeDefined();
+    for (const i of items) expect(tags.items[i.id], i.id).toBeDefined();
+  });
+
+  it("has valid rules and the Junkrat and Soldier: 76 profiles", () => {
+    expect(Rules.parse(rulesJson).maxItems).toBe(6);
+    expect(Object.keys(profiles).sort()).toEqual(["junkrat", "soldier-76"]);
+  });
+
+  it("only counters with item tags that some item has", () => {
+    const used = new Set(Object.values(tags.items).flat());
+    for (const [enemyTag, itemTags] of Object.entries(tags.counters)) {
+      for (const t of Object.keys(itemTags)) expect(used.has(t as never), `${enemyTag} → ${t}`).toBe(true);
+    }
   });
 });

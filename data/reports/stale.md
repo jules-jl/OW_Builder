@@ -7,7 +7,7 @@ Dernier patch officiel lu : 2026-12-08 (Overwatch Retail Patch Notes – Decembe
 ## Résumé
 
 - Héros en retard sur les patchnotes : 14 / 33
-- Changements d'objets généraux non repris : 4
+- Changements d'objets généraux non repris : 0
 - Changements de règles Stadium : 1
 - Héros absents du wiki : aucun
 - Overrides probablement inutiles : 0
@@ -47,11 +47,11 @@ Dernier patch officiel lu : 2026-12-08 (Overwatch Retail Patch Notes – Decembe
 
 ## Objets généraux
 
-- [2026-10-06](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/#patch-2026-10-06) **El-Saka Suppressor** (Epic Weapon General Item) `el-sa-ka-suppressor` — modifié
+- [2026-10-06](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/#patch-2026-10-06) **El-Saka Suppressor** (Epic Weapon General Item) `el-sa-ka-suppressor` — ✔ override
     - Healing reduction now applies on all Weapon Damage.
     - Healing reduction increased to 40% (Up from 35%).
     - Healing reduction duration reduced to 2s (Down from 3s).
-- [2026-10-06](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/#patch-2026-10-06) **Cybervenom** (Epic Ability General Item) `cybervenom` — modifié
+- [2026-10-06](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/#patch-2026-10-06) **Cybervenom** (Epic Ability General Item) `cybervenom` — ✔ override
     - Healing reduction increased to 40% (Up from 35%).
 - [2026-10-06](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/#patch-2026-10-06) **Ultimate E.M.P** (Epic Ability General Item) `ultimate-e-m-p` — ✔ override
     - New
@@ -66,9 +66,9 @@ Dernier patch officiel lu : 2026-12-08 (Overwatch Retail Patch Notes – Decembe
     - Shields increased to 75 (Up from 50).
 - [2026-10-06](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/#patch-2026-10-06) **Nebula Conduit** (Epic Survival General Item) `nebula-conduit` — ✔ override
     - Health increased to 75 (Up from 50).
-- [2026-10-06](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/#patch-2026-10-06) **Sundering Vial** (Epic Survival General Item) `sundering-vial` — modifié
+- [2026-10-06](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/#patch-2026-10-06) **Sundering Vial** (Epic Survival General Item) `sundering-vial` — ✔ override
     - Overhealth reduction increased to 40% (Up from 35%).
-- [2026-10-06](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/#patch-2026-10-06) **Siphon Snippet** (Gadget) `siphon-snippet` — modifié
+- [2026-10-06](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/#patch-2026-10-06) **Siphon Snippet** (Gadget) `siphon-snippet` — ✔ override
     - Healing reduction increased to 40% (Up from 35%).
 
 ## Ana (wiki : 2026-06-25)

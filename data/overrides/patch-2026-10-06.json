@@ -34,6 +34,26 @@
           "unit": "percent"
         }
       ]
+    },
+    "el-sa-ka-suppressor": {
+      "reason": "Healing reduction now on all Weapon Damage, 40% (Up from 35%), 2s (Down from 3s).",
+      "patch": "2026-10-06",
+      "description": "Weapon Damage applies 40% Healing Reduction to the target for 2s."
+    },
+    "cybervenom": {
+      "reason": "Healing reduction increased to 40% (Up from 35%).",
+      "patch": "2026-10-06",
+      "description": "Dealing Ability damage applies 40% healing reduction for 2s."
+    },
+    "sundering-vial": {
+      "reason": "Overhealth reduction increased to 40% (Up from 35%).",
+      "patch": "2026-10-06",
+      "description": "Damage reduces the enemy's existing Overhealth by 40% and applies 40% Overhealth reduction for 5s. (3s Cooldown)."
+    },
+    "siphon-snippet": {
+      "reason": "Healing reduction increased to 40% (Up from 35%).",
+      "patch": "2026-10-06",
+      "description": "On Use: Knockback and apply 40% Healing Reduction for 5s to all enemies within 8m. Gain 25 Overhealth for each enemy hit."
     }
   },
   "newItems": {

@@ -1,12 +1,13 @@
 /**
  * Builds public/data/{items,powers,heroes}.json from the Overwatch Fandom wiki,
  * applies data/overrides/, and compares the wiki with the official patch notes
- * (data/reports/stale.md).
+ * (data/reports/stale.md). Also validates and copies the hand-written rules, tags
+ * and profiles (data/rules.json, data/tags/, data/profiles/).
  *
  *   npm run data:update              # uses data/raw/ cache when present
  *   npm run data:update -- --refresh # fetches every page again
  */
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import type { z } from "zod";
 import {
@@ -17,7 +18,12 @@ import {
   ItemsFile,
   type Power,
   PowersFile,
+  ProfilesFile,
+  Rules,
+  TagsFile,
 } from "../src/data/schema";
+import { checkManualData, loadManualData, resolveItemTags } from "./manual-data";
+import { loadItemTags } from "./tags/items-file";
 import { applyAllOverrides, loadOverrides, overrideRefs } from "./overrides";
 import { fetchMonth, monthRange, monthUrl } from "./patchnotes/client";
 import { type PatchNote, parsePatchNotes } from "./patchnotes/parse";
@@ -182,6 +188,27 @@ async function main(): Promise<void> {
       staleSince: report.staleSince[h.id] ?? null,
     })),
   });
+
+  // Hand-written data, checked against the generated data.
+  const manual = await loadManualData();
+  const itemTagSource = await loadItemTags();
+  const finalHeroes = HeroesFile.parse(JSON.parse(await readFile(join(OUT_DIR, "heroes.json"), "utf8"))).heroes;
+  const checks = checkManualData({
+    heroes: finalHeroes,
+    items: finalItems,
+    itemTagSource,
+    heroTags: manual.heroTags,
+    profiles: manual.profiles,
+  });
+  if (checks.errors.length) throw new Error(checks.errors.join("\n"));
+  warnings.push(...checks.warnings);
+  const itemTags = resolveItemTags(finalItems, itemTagSource);
+  if (itemTags.missing.length) {
+    warnings.push(`${itemTags.missing.length} items have no entry in data/tags/items.json (run npm run tags:suggest)`);
+  }
+  await writeJson("rules.json", Rules, manual.rules);
+  await writeJson("tags.json", TagsFile, { items: itemTags.tags, heroes: manual.heroTags, counters: manual.counters });
+  await writeJson("profiles.json", ProfilesFile, Object.fromEntries(manual.profiles.map((p) => [p.hero, p])));
 
   for (const w of warnings) console.warn(`warning: ${w}`);
   console.log(`${heroes.length} heroes, ${finalPowers.length} powers, ${finalItems.length} items written to public/data/`);

@@ -534,7 +534,7 @@
           "unit": "percent"
         }
       ],
-      "description": "Critical Hits apply 35% Healing Reduction to the target for 2s.",
+      "description": "Weapon Damage applies 40% Healing Reduction to the target for 2s.",
       "details": "* Healing reduction does not stack with Cybervenom or Siphon Snippet.\n* Applies to most ability criticals and criticals from Items and Powers, except for the following:\n** Junker Queen's Merciless Magnetism\n** Orisa's Critical Charger\n** Reinhardt's Earthshatter\n** Genji's Dragon Strike\n** Lúcio's Beat Drop\n** Moira's Coalescence critical hits from Ethereal Excision\n** Wuyang's Waveshatter",
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_General_El-Sa'ka_Suppressor.png"
     },
@@ -1015,7 +1015,7 @@
           "unit": "percent"
         }
       ],
-      "description": "Dealing Ability damage applies 35% healing reduction for 2s.",
+      "description": "Dealing Ability damage applies 40% healing reduction for 2s.",
       "details": "* Healing reduction does not stack with El-Sa'ka Suppressor or Siphon Snippet.\n* Does not apply to Weapon Power-scaling abilities that also scale with Ability Power due to Items or Powers, such as Ramattra's Anima of Anubis and Tracer's Flash Fist.",
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_General_Cybervenom.png"
     },
@@ -1525,7 +1525,7 @@
           "unit": "percent"
         }
       ],
-      "description": "Damage reduces the enemy's existing Overhealth by 35% and applies 35% Overhealth reduction for 5s. (3s Cooldown).",
+      "description": "Damage reduces the enemy's existing Overhealth by 40% and applies 40% Overhealth reduction for 5s. (3s Cooldown).",
       "details": "* Can be applied to only one enemy per cooldown.",
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_General_Sundering_Vial.png"
     },
@@ -1912,7 +1912,7 @@
           "unit": "percent"
         }
       ],
-      "description": "On Use: Knockback and apply 35% Healing Reduction for 5s to all enemies within 8m. Gain 25 Overhealth for each enemy hit.",
+      "description": "On Use: Knockback and apply 40% Healing Reduction for 5s to all enemies within 8m. Gain 25 Overhealth for each enemy hit.",
       "details": "* Healing reduction does not stack with El-Sa'ka Suppressor or Cybervenom.",
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_General_Kitsune_Snippet.png"
     },

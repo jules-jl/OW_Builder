@@ -1,0 +1,70 @@
+{
+  "startingCash": 3500,
+  "maxItems": 6,
+  "maxGadgets": 1,
+  "maxPowers": 4,
+  "sellRefund": 1,
+  "mvpBonus": 1000,
+  "bonusHealth": {
+    "cashPerHealth": {
+      "tank": 500,
+      "damage": 1000,
+      "support": 1000
+    },
+    "max": 300
+  },
+  "modes": {
+    "quickplay": {
+      "maxRounds": 5,
+      "winsNeeded": 3,
+      "powerRounds": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "roundCompletionCash": [
+        7500,
+        5000,
+        4250
+      ],
+      "estimatedPerformanceCash": 3500
+    },
+    "competitive": {
+      "maxRounds": 7,
+      "winsNeeded": 4,
+      "powerRounds": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "roundCompletionCash": [
+        5000,
+        4000,
+        3500
+      ],
+      "estimatedPerformanceCash": 2500
+    }
+  },
+  "sources": {
+    "startingCash": "Wiki Stadium, « Stadium Cash » (2026-12-08)",
+    "maxItems": "Wiki Stadium, « Items » : six objets au plus",
+    "maxGadgets": "Wiki Stadium, « Gadgets » : un seul gadget par partie",
+    "maxPowers": "Wiki Stadium, « Powers » : 4 emplacements",
+    "sellRefund": "Wiki Stadium, « Items » : revente au prix d'achat",
+    "mvpBonus": "Wiki Stadium, patch 2025-10-30 : bonus MVP 1000 (meilleur gain de chaque équipe)",
+    "bonusHealth": "Wiki Stadium : 1 PV par 250 crédits gagnés (tank) / 500 (autres), 300 max ; patch officiel 2026-10-06 : « Passive Health from Currency reduced by 50% », d'où 500 / 1000",
+    "modes.quickplay.powerRounds": "Wiki Stadium, « Stadium Quick Play » : pouvoirs aux manches 1, 2, 3 et 5",
+    "modes.competitive.powerRounds": "Wiki Stadium, patch 2026-02-10 : pouvoirs aux manches 1, 2, 4 et 6",
+    "modes.competitive.roundCompletionCash": "Wiki Stadium, patch 2025-10-30 : manche 1 5000, manche 2 4000, ensuite 3500",
+    "modes.quickplay.roundCompletionCash": "Estimation : valeurs du format « partie rapide » appliquées au compétitif le 2025-10-14 (7500 / 5000 / 4250)",
+    "estimatedPerformanceCash": "Estimation : crédits gagnés par manche via dégâts, soins, éliminations (varie selon le héros et la partie)"
+  },
+  "verify": [
+    "modes.quickplay.roundCompletionCash : bonus de fin de manche en partie rapide (le wiki dit seulement « économie accélérée »)",
+    "modes.*.estimatedPerformanceCash : crédits gagnés en jeu par manche, hors bonus de fin de manche et MVP",
+    "bonusHealth.cashPerHealth : effet exact de la baisse de 50 % du 2026-10-06",
+    "Bonus de défaite : le wiki parle d'un bonus croissant à chaque manche perdue et d'un « Cash Boost » au-delà de 3000 crédits d'écart, sans montants"
+  ]
+}

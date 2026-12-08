@@ -92,3 +92,115 @@ export type Power = z.infer<typeof Power>;
 export type ExampleBuild = z.infer<typeof ExampleBuild>;
 export type Hero = z.infer<typeof Hero>;
 export type DataMeta = z.infer<typeof DataMeta>;
+
+// ---------------------------------------------------------------------------
+// Rules, tags and profiles (hand-written in data/, copied to public/data/).
+
+const ModeRules = z.object({
+  maxRounds: z.number().int().positive(),
+  winsNeeded: z.number().int().positive(),
+  /** Rounds at which a power slot unlocks. */
+  powerRounds: z.array(z.number().int().positive()),
+  /** Cash granted at the end of round 1, 2, …; the last value repeats. */
+  roundCompletionCash: z.array(z.number().int().nonnegative()).min(1),
+  /** Estimated cash earned during a round from damage, healing and eliminations. */
+  estimatedPerformanceCash: z.number().nonnegative(),
+});
+
+export const Rules = z.object({
+  startingCash: z.number().int().nonnegative(),
+  maxItems: z.number().int().positive(),
+  maxGadgets: z.number().int().nonnegative(),
+  maxPowers: z.number().int().positive(),
+  /** Share of the price given back when selling. */
+  sellRefund: z.number().min(0).max(1),
+  mvpBonus: z.number().int().nonnegative(),
+  bonusHealth: z.object({
+    cashPerHealth: z.object({ tank: z.number().positive(), damage: z.number().positive(), support: z.number().positive() }),
+    max: z.number().nonnegative(),
+  }),
+  modes: z.object({ quickplay: ModeRules, competitive: ModeRules }),
+  /** Where each value comes from, keyed by its path. */
+  sources: z.record(z.string(), z.string()),
+  /** Values still to be checked in game. */
+  verify: z.array(z.string()),
+});
+
+/** What an item is good against (or requires). */
+export const ItemTag = z.enum([
+  "antiHeal",
+  "antiOverhealth",
+  "antiArmor",
+  "antiShield",
+  "antiBarrier",
+  "antiAir",
+  "antiDive",
+  "crowdControl",
+  "antiCC",
+  "antiBurst",
+  "antiCrit",
+  "antiTank",
+  /** Only useful to a hero that heals allies. */
+  "requiresHealing",
+]);
+
+/** What an enemy hero brings, rated 1 (a bit) to 3 (a lot). */
+export const HeroTag = z.enum([
+  "healer",
+  "selfSustain",
+  "overhealth",
+  "armor",
+  "shields",
+  "barrier",
+  "deployables",
+  "flying",
+  "dive",
+  "mobile",
+  "melee",
+  "cc",
+  "burst",
+  "crit",
+]);
+
+export const Role = z.enum(["tank", "damage", "support"]);
+
+export const HeroTags = z.object({
+  role: Role,
+  tags: z.partialRecord(HeroTag, z.number().int().min(1).max(3)),
+  /** Counters the hero's kit already provides to its team (Ana's grenade → antiHeal). */
+  provides: z.array(ItemTag),
+});
+
+export const TagsFile = z.object({
+  items: z.record(z.string(), z.array(ItemTag)),
+  heroes: z.record(z.string(), HeroTags),
+  /**
+   * How much each enemy tag (per level) or enemy role (once per hero) raises the
+   * value of items with an item tag.
+   */
+  counters: z.partialRecord(z.enum([...HeroTag.options, ...Role.options]), z.partialRecord(ItemTag, z.number().positive())),
+});
+
+/**
+ * How much a hero gains from each stat, in "% of overall effectiveness" per unit:
+ * weaponPower 0.6 means +1% Weapon Power ≈ +0.6% effectiveness.
+ */
+export const Profile = z.object({
+  hero: z.string().min(1),
+  notes: z.string(),
+  /** Weight per unit of each stat id. Negative for stats whose buffs are negative numbers (negativeEffectDuration: -40). */
+  stats: z.record(z.string(), z.number()),
+  /** Share of the hero's impact coming from each ability, for buffs scoped to one ability. */
+  abilities: z.record(z.string(), z.number().min(0).max(1)),
+});
+
+export type Rules = z.infer<typeof Rules>;
+export type ItemTag = z.infer<typeof ItemTag>;
+export type HeroTag = z.infer<typeof HeroTag>;
+export type Role = z.infer<typeof Role>;
+export type HeroTags = z.infer<typeof HeroTags>;
+export type TagsFile = z.infer<typeof TagsFile>;
+export type Profile = z.infer<typeof Profile>;
+
+/** public/data/profiles.json, keyed by hero id. */
+export const ProfilesFile = z.record(z.string(), Profile);
