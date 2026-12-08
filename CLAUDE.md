@@ -6,7 +6,7 @@ Recommandeur de builds pour le mode Stadium d'Overwatch. Le plan complet et l'or
 - Pas de backend : site statique (Vite + TS + Preact) servi par nginx dans Docker.
 - Données : wiki Fandom (API MediaWiki) + patchnotes Blizzard uniquement. Ne pas utiliser l'API de stadiumbuilds.io (privée).
 - Ne jamais éditer `public/data/` ni `data/reports/` à la main : c'est généré par `npm run data:update`. Les corrections vont dans `data/overrides/` (chaque entrée a un `reason`, un `patch: YYYY-MM-DD` quand elle vient d'une patchnote officielle, et un `verify` pour toute valeur non sourcée ; `newItems`/`newPowers` ajoutent ce que le wiki n'a pas).
-- Données écrites à la main : `data/rules.json` (chaque valeur a sa source dans `sources`, les valeurs non confirmées sont listées dans `verify`), `data/tags/`, `data/profiles/`. Les tags d'objets sont proposés par `npm run tags:suggest`, et une entrée `reviewed: true` n'est jamais réécrite.
+- Données écrites à la main : `data/rules.json` (chaque valeur a sa source dans `sources`, les valeurs non confirmées sont listées dans `verify`), `data/tags/`, `data/profiles/`. Les tags d'objets et de pouvoirs sont proposés par `npm run tags:suggest`, et une entrée `reviewed: true` n'est jamais réécrite. Les matchups des styles citent leurs sources (`sources`).
 - Le moteur (`src/engine/`) est du TypeScript pur, sans DOM, et chaque règle est couverte par un test vitest.
 - Les scripts qui interrogent le wiki mettent les réponses en cache dans `data/raw/` et attendent entre deux requêtes.
 - Une étape du plan = un commit. Lancer `npm test` avant de committer.

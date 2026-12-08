@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { explain, formatReason } from "./explain";
+import { explain, formatMatchup, formatReason } from "./explain";
 import { realData } from "./fixtures.test-helpers";
 
 const data = realData();
@@ -32,6 +32,19 @@ describe("formatReason", () => {
     expect(formatReason(data, { kind: "ability", ability: "Frag Launcher", share: 0.55, points: 1 })).toBe(
       "renforce Frag Launcher (55 % de ton impact)",
     );
+  });
+});
+
+describe("formatMatchup", () => {
+  it("says whether the style is good or weak against a tag, and how much", () => {
+    expect(formatMatchup(data, { tag: "barrier", delta: 0.08, enemies: ["reinhardt", "brigitte"] })).toBe(
+      "bon contre les barrières (Reinhardt, Brigitte) : +8 %",
+    );
+    expect(formatMatchup(data, { tag: "flying", delta: -0.04, enemies: ["juno"] })).toBe("faible contre les héros volants (Juno) : -4 %");
+  });
+
+  it("writes the style reason of a power", () => {
+    expect(formatReason(data, { kind: "style", style: "Mines", points: 4 })).toBe("pouvoir clé du style Mines");
   });
 });
 

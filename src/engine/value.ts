@@ -1,4 +1,4 @@
-import type { Buff, Item, ItemTag, Power, Profile } from "../data/schema";
+import type { Buff, Item, ItemTag, Power, Profile, Style } from "../data/schema";
 import { TUNING } from "./constants";
 import type { Needs } from "./context";
 import type { Indexed } from "./data";
@@ -10,7 +10,8 @@ export type Reason =
   | { kind: "counter"; tag: ItemTag; enemies: string[]; coveredBy: string[]; points: number }
   | { kind: "synergy"; power: string; ability: string; points: number }
   | { kind: "ability"; ability: string; share: number; points: number }
-  | { kind: "example"; build: string; points: number };
+  | { kind: "example"; build: string; points: number }
+  | { kind: "style"; style: string; points: number };
 
 export interface Valued {
   points: number;
@@ -20,7 +21,9 @@ export interface Valued {
 export interface Context {
   data: Indexed;
   hero: string;
+  /** The hero's profile, with the style played already applied. */
   profile: Profile;
+  style: Style | null;
   needs: Needs;
   /** The hero heals allies (needed by "requiresHealing" items). */
   healsAllies: boolean;

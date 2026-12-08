@@ -27,6 +27,12 @@ export const TUNING = {
   unknownAbilityShare: 0.1,
   /** Powers: bonus per wiki example build that uses the power. */
   examplePowerPoints: 2,
+  /** Powers: bonus for a power that defines the style being played. */
+  stylePowerPoints: 4,
+  /** Powers: points per unit of enemy need the power counters (like an epic item). */
+  powerCounterPoints: 1,
+  /** A style's matchup multiplier stays within this range. */
+  fitRange: [0.7, 1.3],
   /** Chance to win each round when nothing else is known. */
   roundWinChance: 0.5,
   /** Plans kept at each round of the beam search. */

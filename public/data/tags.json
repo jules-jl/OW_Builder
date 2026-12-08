@@ -564,6 +564,2149 @@
       "antiHeal"
     ]
   },
+  "powers": {
+    "ana-artsy-dartsy": {
+      "counters": [],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "ana-no-scope-needed": {
+      "counters": [],
+      "adds": {}
+    },
+    "ana-pinpoint-prescription": {
+      "counters": [],
+      "adds": {
+        "crit": 1
+      }
+    },
+    "ana-comfy-cloud": {
+      "counters": [],
+      "adds": {
+        "cc": 1,
+        "burst": 1
+      }
+    },
+    "ana-dream-field": {
+      "counters": [],
+      "adds": {
+        "healer": 1,
+        "cc": 1
+      }
+    },
+    "ana-fountain-of-soothe": {
+      "counters": [],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "ana-home-remedy": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "ana-nanonade": {
+      "counters": [],
+      "adds": {}
+    },
+    "ana-venomous": {
+      "counters": [],
+      "adds": {}
+    },
+    "ana-falconer": {
+      "counters": [],
+      "adds": {}
+    },
+    "ana-my-turn": {
+      "counters": [],
+      "adds": {}
+    },
+    "ana-our-turn": {
+      "counters": [],
+      "adds": {}
+    },
+    "ashe-fire-at-my-fingertips": {
+      "counters": [],
+      "adds": {}
+    },
+    "ashe-my-business-my-rules": {
+      "counters": [],
+      "adds": {}
+    },
+    "ashe-reload-therapy": {
+      "counters": [],
+      "adds": {}
+    },
+    "ashe-slow-burn": {
+      "counters": [],
+      "adds": {
+        "burst": 1,
+        "crit": 1
+      }
+    },
+    "ashe-calamity": {
+      "counters": [],
+      "adds": {}
+    },
+    "ashe-double-barreled": {
+      "counters": [],
+      "adds": {}
+    },
+    "ashe-what-in-tarnation": {
+      "counters": [
+        "antiAir",
+        "crowdControl"
+      ],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "ashe-controlled-boom": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "ashe-out-with-a-bang": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "ashe-stacked-sticks": {
+      "counters": [],
+      "adds": {}
+    },
+    "ashe-b-o-b-jr": {
+      "counters": [],
+      "adds": {}
+    },
+    "ashe-pinb-o-b": {
+      "counters": [],
+      "adds": {}
+    },
+    "brigitte-burst-aid": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1,
+        "mobile": 1
+      }
+    },
+    "brigitte-righteous-cleave": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "brigitte-whirlwhip": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "brigitte-optimizer": {
+      "counters": [],
+      "adds": {
+        "healer": 1,
+        "selfSustain": 1
+      }
+    },
+    "brigitte-packstacker": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "brigitte-god-ray": {
+      "counters": [],
+      "adds": {
+        "burst": 1,
+        "longRange": 1
+      }
+    },
+    "brigitte-maces-to-faces": {
+      "counters": [],
+      "adds": {}
+    },
+    "brigitte-mender-bender": {
+      "counters": [],
+      "adds": {
+        "barrier": 1
+      }
+    },
+    "brigitte-skoldkastning": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "brigitte-lindholm-wall": {
+      "counters": [],
+      "adds": {
+        "barrier": 1,
+        "cc": 1
+      }
+    },
+    "brigitte-aura-farming": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "brigitte-consecrated-ground": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "cassidy-buck-wild": {
+      "counters": [],
+      "adds": {
+        "mobile": 1
+      }
+    },
+    "cassidy-dead-man-walkin": {
+      "counters": [],
+      "adds": {
+        "crit": 1,
+        "selfSustain": 1
+      }
+    },
+    "cassidy-quick-draw": {
+      "counters": [],
+      "adds": {}
+    },
+    "cassidy-silver-bullet": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "cassidy-barrage-blastin": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "cassidy-gunslinger-grit": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1
+      }
+    },
+    "cassidy-barrel-roll": {
+      "counters": [],
+      "adds": {
+        "mobile": 1
+      }
+    },
+    "cassidy-bullseye": {
+      "counters": [],
+      "adds": {
+        "crit": 1
+      }
+    },
+    "cassidy-think-flasht": {
+      "counters": [
+        "crowdControl"
+      ],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "cassidy-easy-rider": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "cassidy-it-s-twelve-o-clock-somewhere": {
+      "counters": [],
+      "adds": {}
+    },
+    "cassidy-hot-potato": {
+      "counters": [],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "d-va-focused-fusion": {
+      "counters": [],
+      "adds": {}
+    },
+    "d-va-multi-task-mod": {
+      "counters": [],
+      "adds": {}
+    },
+    "d-va-legendary-loadout": {
+      "counters": [],
+      "adds": {}
+    },
+    "d-va-overstocked": {
+      "counters": [],
+      "adds": {}
+    },
+    "d-va-countermeasures": {
+      "counters": [],
+      "adds": {}
+    },
+    "d-va-facetanking": {
+      "counters": [],
+      "adds": {
+        "healer": 1,
+        "selfSustain": 1
+      }
+    },
+    "d-va-ignition-burst": {
+      "counters": [],
+      "adds": {}
+    },
+    "d-va-meka-punch": {
+      "counters": [],
+      "adds": {}
+    },
+    "d-va-stat-boost": {
+      "counters": [],
+      "adds": {}
+    },
+    "d-va-tokki-slam": {
+      "counters": [
+        "antiDive"
+      ],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "doomfist-jab-cross": {
+      "counters": [],
+      "adds": {}
+    },
+    "doomfist-rising-uppercut": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "doomfist-the-bestest-defense": {
+      "counters": [],
+      "adds": {
+        "crit": 1
+      }
+    },
+    "doomfist-aftershock": {
+      "counters": [],
+      "adds": {}
+    },
+    "doomfist-seismic-rally": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "doomfist-slam-wham": {
+      "counters": [
+        "antiAir"
+      ],
+      "adds": {}
+    },
+    "doomfist-boomfist": {
+      "counters": [],
+      "adds": {}
+    },
+    "doomfist-jetforce-jab": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "doomfist-overpowered": {
+      "counters": [],
+      "adds": {}
+    },
+    "doomfist-asteroid-smash": {
+      "counters": [
+        "antiAir"
+      ],
+      "adds": {
+        "flying": 1
+      }
+    },
+    "doomfist-block-party": {
+      "counters": [],
+      "adds": {
+        "healer": 1,
+        "selfSustain": 1
+      }
+    },
+    "doomfist-helping-hand": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "freja-cyclone": {
+      "counters": [],
+      "adds": {}
+    },
+    "freja-seekerpoint": {
+      "counters": [],
+      "adds": {}
+    },
+    "freja-seismic-shot": {
+      "counters": [],
+      "adds": {}
+    },
+    "freja-thread-the-needle": {
+      "counters": [],
+      "adds": {}
+    },
+    "freja-deep-pockets": {
+      "counters": [],
+      "adds": {}
+    },
+    "freja-forager": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1,
+        "mobile": 1
+      }
+    },
+    "freja-peak-performance": {
+      "counters": [
+        "antiAir"
+      ],
+      "adds": {
+        "flying": 1,
+        "mobile": 1
+      }
+    },
+    "freja-redux": {
+      "counters": [],
+      "adds": {}
+    },
+    "freja-volley-a-deux": {
+      "counters": [],
+      "adds": {}
+    },
+    "freja-lille-f-lde": {
+      "counters": [
+        "antiAir"
+      ],
+      "adds": {
+        "flying": 1,
+        "cc": 1
+      }
+    },
+    "freja-so-cooked": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "freja-mighty-gust": {
+      "counters": [],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "genji-cybernetic-speed": {
+      "counters": [],
+      "adds": {}
+    },
+    "genji-hashimoto-s-bane": {
+      "counters": [],
+      "adds": {}
+    },
+    "genji-sacred-shuriken": {
+      "counters": [],
+      "adds": {}
+    },
+    "genji-hanamura-healing": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1,
+        "crit": 1
+      }
+    },
+    "genji-laceration": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "genji-wyrm-s-maw": {
+      "counters": [],
+      "adds": {}
+    },
+    "genji-deflect-o-bot": {
+      "counters": [],
+      "adds": {
+        "crit": 1
+      }
+    },
+    "genji-forged-under-fire": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1
+      }
+    },
+    "genji-iaido-strike": {
+      "counters": [],
+      "adds": {}
+    },
+    "genji-spirit-of-sojiro": {
+      "counters": [],
+      "adds": {}
+    },
+    "genji-hidden-blade": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1
+      }
+    },
+    "genji-dragon-s-breath": {
+      "counters": [
+        "antiAir"
+      ],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "hazard-barbed-shot": {
+      "counters": [],
+      "adds": {}
+    },
+    "hazard-bonerot": {
+      "counters": [],
+      "adds": {}
+    },
+    "hazard-twin-fang": {
+      "counters": [],
+      "adds": {}
+    },
+    "hazard-boomslang-s-blaster": {
+      "counters": [],
+      "adds": {}
+    },
+    "hazard-needle-storm": {
+      "counters": [],
+      "adds": {}
+    },
+    "hazard-bunny-hop": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "hazard-slasher": {
+      "counters": [],
+      "adds": {}
+    },
+    "hazard-woof-woof": {
+      "counters": [],
+      "adds": {}
+    },
+    "hazard-fortress": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "hazard-juiced": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "hazard-off-the-wall": {
+      "counters": [],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "hazard-bringin-the-pain": {
+      "counters": [],
+      "adds": {}
+    },
+    "jetpack-cat-lindholm-inspiration": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "jetpack-cat-purr-sistence": {
+      "counters": [],
+      "adds": {}
+    },
+    "jetpack-cat-territorial": {
+      "counters": [],
+      "adds": {}
+    },
+    "jetpack-cat-battle-fur-mation": {
+      "counters": [],
+      "adds": {}
+    },
+    "jetpack-cat-bell-bomb": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "jetpack-cat-tow-beans": {
+      "counters": [],
+      "adds": {}
+    },
+    "jetpack-cat-frenzy": {
+      "counters": [
+        "crowdControl"
+      ],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "jetpack-cat-tomcat-reserves": {
+      "counters": [],
+      "adds": {}
+    },
+    "jetpack-cat-zoomies": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "jetpack-cat-ambidex-fur-ous": {
+      "counters": [],
+      "adds": {}
+    },
+    "jetpack-cat-bouncing-biscuits": {
+      "counters": [],
+      "adds": {}
+    },
+    "jetpack-cat-scratch-ageddon": {
+      "counters": [
+        "crowdControl"
+      ],
+      "adds": {}
+    },
+    "junker-queen-thrill-of-battle": {
+      "counters": [],
+      "adds": {
+        "healer": 1,
+        "selfSustain": 1
+      }
+    },
+    "junker-queen-royal-bullets": {
+      "counters": [],
+      "adds": {
+        "crit": 1
+      }
+    },
+    "junker-queen-twist-the-knife": {
+      "counters": [],
+      "adds": {
+        "crit": 1
+      }
+    },
+    "junker-queen-blade-parade": {
+      "counters": [],
+      "adds": {}
+    },
+    "junker-queen-cut-em-gracie": {
+      "counters": [],
+      "adds": {}
+    },
+    "junker-queen-merciless-magnetism": {
+      "counters": [],
+      "adds": {
+        "cc": 1,
+        "burst": 1
+      }
+    },
+    "junker-queen-chop-chop": {
+      "counters": [],
+      "adds": {}
+    },
+    "junker-queen-soaring-stone": {
+      "counters": [],
+      "adds": {}
+    },
+    "junker-queen-let-s-go-win": {
+      "counters": [],
+      "adds": {}
+    },
+    "junker-queen-reckoner-s-roar": {
+      "counters": [],
+      "adds": {}
+    },
+    "junker-queen-bloodcrazed": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "junker-queen-bow-down": {
+      "counters": [
+        "antiCC"
+      ],
+      "adds": {}
+    },
+    "junkrat-bango": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "junkrat-big-bang": {
+      "counters": [],
+      "adds": {}
+    },
+    "junkrat-frags-for-days": {
+      "counters": [],
+      "adds": {}
+    },
+    "junkrat-soot-shaker": {
+      "counters": [],
+      "adds": {}
+    },
+    "junkrat-zip-grease": {
+      "counters": [
+        "antiAir"
+      ],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "junkrat-double-trouble": {
+      "counters": [
+        "crowdControl"
+      ],
+      "adds": {
+        "cc": 1,
+        "deployables": 1
+      }
+    },
+    "junkrat-trap-ii-esquire": {
+      "counters": [
+        "crowdControl"
+      ],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "junkrat-hop-boom": {
+      "counters": [],
+      "adds": {
+        "mobile": 1,
+        "burst": 1
+      }
+    },
+    "junkrat-successful-heist": {
+      "counters": [],
+      "adds": {}
+    },
+    "junkrat-slapnel": {
+      "counters": [
+        "antiDive"
+      ],
+      "adds": {
+        "mobile": 1,
+        "cc": 1
+      }
+    },
+    "junkrat-rainin-lead": {
+      "counters": [],
+      "adds": {
+        "mobile": 1
+      }
+    },
+    "junkrat-rip-roll": {
+      "counters": [],
+      "adds": {}
+    },
+    "juno-fission-chamber": {
+      "counters": [],
+      "adds": {}
+    },
+    "juno-medimaster": {
+      "counters": [],
+      "adds": {
+        "crit": 1,
+        "healer": 1
+      }
+    },
+    "juno-stinger": {
+      "counters": [],
+      "adds": {}
+    },
+    "juno-medicinal-missiles": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "juno-pulsar-plus": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "juno-pulstar-destroyers": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "juno-torpedo-glide": {
+      "counters": [],
+      "adds": {
+        "flying": 1
+      }
+    },
+    "juno-blink-boosts": {
+      "counters": [],
+      "adds": {
+        "flying": 1,
+        "mobile": 1
+      }
+    },
+    "juno-heal-formation": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "juno-hyper-healer": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "juno-marswalking": {
+      "counters": [],
+      "adds": {
+        "flying": 1
+      }
+    },
+    "juno-stellar-focus": {
+      "counters": [],
+      "adds": {
+        "flying": 1
+      }
+    },
+    "kiriko-foxy-fireworks": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "kiriko-good-fortune": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "kiriko-keen-kunai": {
+      "counters": [],
+      "adds": {
+        "crit": 1
+      }
+    },
+    "kiriko-cash-cow": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "kiriko-self-care": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1
+      }
+    },
+    "kiriko-supported-shooting": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "kiriko-clone-conjuration": {
+      "counters": [],
+      "adds": {}
+    },
+    "kiriko-donut-delivery": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "kiriko-fleet-foot": {
+      "counters": [],
+      "adds": {}
+    },
+    "kiriko-cleansing-charge": {
+      "counters": [
+        "antiCC"
+      ],
+      "adds": {}
+    },
+    "kiriko-talisman-of-life": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "kiriko-our-bikes": {
+      "counters": [],
+      "adds": {
+        "healer": 1,
+        "selfSustain": 1
+      }
+    },
+    "lucio-fast-forward": {
+      "counters": [],
+      "adds": {
+        "mobile": 1,
+        "burst": 1
+      }
+    },
+    "lucio-premium-streaming": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "lucio-signature-shift": {
+      "counters": [],
+      "adds": {}
+    },
+    "lucio-mixtape": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1
+      }
+    },
+    "lucio-megaphone": {
+      "counters": [],
+      "adds": {}
+    },
+    "lucio-radio-edit": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1,
+        "barrier": 1
+      }
+    },
+    "lucio-hip-hop": {
+      "counters": [
+        "antiAir"
+      ],
+      "adds": {
+        "flying": 1
+      }
+    },
+    "lucio-vivace": {
+      "counters": [],
+      "adds": {
+        "mobile": 1
+      }
+    },
+    "lucio-crowd-pleaser": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "lucio-reverb": {
+      "counters": [],
+      "adds": {}
+    },
+    "lucio-beat-drop": {
+      "counters": [],
+      "adds": {
+        "barrier": 1,
+        "burst": 1
+      }
+    },
+    "mei-permafrost": {
+      "counters": [],
+      "adds": {}
+    },
+    "mei-slowball": {
+      "counters": [
+        "crowdControl"
+      ],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "mei-deep-chills": {
+      "counters": [],
+      "adds": {}
+    },
+    "mei-extendothermics": {
+      "counters": [],
+      "adds": {}
+    },
+    "mei-frost-armor": {
+      "counters": [],
+      "adds": {
+        "armor": 1
+      }
+    },
+    "mei-iceberg": {
+      "counters": [
+        "crowdControl"
+      ],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "mei-snowball-flight": {
+      "counters": [],
+      "adds": {}
+    },
+    "mei-twice-as-ice": {
+      "counters": [],
+      "adds": {}
+    },
+    "mei-coulder": {
+      "counters": [],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "mei-cryclone": {
+      "counters": [
+        "crowdControl"
+      ],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "mei-frost-nova": {
+      "counters": [],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "mei-frosting": {
+      "counters": [],
+      "adds": {
+        "healer": 1,
+        "selfSustain": 1
+      }
+    },
+    "mercy-serenity": {
+      "counters": [],
+      "adds": {
+        "healer": 1,
+        "selfSustain": 1
+      }
+    },
+    "mercy-threads-of-fate": {
+      "counters": [],
+      "adds": {}
+    },
+    "mercy-battle-medic": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1
+      }
+    },
+    "mercy-tethered-tourniquet": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "mercy-equivalent-exchange": {
+      "counters": [],
+      "adds": {}
+    },
+    "mercy-first-responder": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "mercy-renaissance": {
+      "counters": [],
+      "adds": {}
+    },
+    "mercy-angelic-acrobatics": {
+      "counters": [],
+      "adds": {}
+    },
+    "mercy-the-whambulance": {
+      "counters": [],
+      "adds": {}
+    },
+    "mercy-distortion": {
+      "counters": [
+        "antiDive"
+      ],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "mercy-double-dose": {
+      "counters": [],
+      "adds": {}
+    },
+    "mercy-supply-surge": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1,
+        "mobile": 1
+      }
+    },
+    "moira-necrotic-orb": {
+      "counters": [],
+      "adds": {}
+    },
+    "moira-ethereal-excision": {
+      "counters": [],
+      "adds": {
+        "crit": 1
+      }
+    },
+    "moira-precarious-potency": {
+      "counters": [],
+      "adds": {
+        "healer": 1,
+        "selfSustain": 1
+      }
+    },
+    "moira-chain-grasp": {
+      "counters": [],
+      "adds": {}
+    },
+    "moira-remote-reciprocity": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "moira-cross-orbal": {
+      "counters": [],
+      "adds": {}
+    },
+    "moira-multiball": {
+      "counters": [],
+      "adds": {}
+    },
+    "moira-orbsplosion": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "moira-phantasm": {
+      "counters": [],
+      "adds": {}
+    },
+    "moira-voidhoppers": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "moira-destruction-s-divide": {
+      "counters": [],
+      "adds": {}
+    },
+    "moira-spectral-beam": {
+      "counters": [],
+      "adds": {}
+    },
+    "orisa-scorched-earth": {
+      "counters": [],
+      "adds": {}
+    },
+    "orisa-shield-divergence": {
+      "counters": [],
+      "adds": {
+        "barrier": 1
+      }
+    },
+    "orisa-advanced-throwbotics": {
+      "counters": [],
+      "adds": {}
+    },
+    "orisa-oladele-copter-blades": {
+      "counters": [],
+      "adds": {
+        "mobile": 1
+      }
+    },
+    "orisa-spynstem-update": {
+      "counters": [],
+      "adds": {}
+    },
+    "orisa-hooves-of-steel": {
+      "counters": [],
+      "adds": {}
+    },
+    "orisa-restortify": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1
+      }
+    },
+    "orisa-critical-charger": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "orisa-lassoed": {
+      "counters": [
+        "crowdControl"
+      ],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "orisa-centripetal-charge": {
+      "counters": [],
+      "adds": {}
+    },
+    "orisa-supercharger": {
+      "counters": [],
+      "adds": {}
+    },
+    "pharah-evasive-maneuvers": {
+      "counters": [
+        "crowdControl"
+      ],
+      "adds": {}
+    },
+    "pharah-extra-charge": {
+      "counters": [],
+      "adds": {}
+    },
+    "pharah-launch-vector": {
+      "counters": [],
+      "adds": {}
+    },
+    "pharah-blitz-barrage": {
+      "counters": [],
+      "adds": {
+        "mobile": 1
+      }
+    },
+    "pharah-carpet-bomb": {
+      "counters": [],
+      "adds": {
+        "mobile": 1
+      }
+    },
+    "pharah-recursion-battery": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1
+      }
+    },
+    "pharah-cyclic-salvo": {
+      "counters": [],
+      "adds": {}
+    },
+    "pharah-fuel-depot": {
+      "counters": [],
+      "adds": {}
+    },
+    "pharah-triple-volley": {
+      "counters": [],
+      "adds": {}
+    },
+    "pharah-heat-seekers": {
+      "counters": [],
+      "adds": {
+        "mobile": 1
+      }
+    },
+    "pharah-nosedive": {
+      "counters": [
+        "antiAir"
+      ],
+      "adds": {
+        "flying": 1,
+        "mobile": 1
+      }
+    },
+    "pharah-speed-kills": {
+      "counters": [],
+      "adds": {
+        "mobile": 1
+      }
+    },
+    "ramattra-void-blight": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "ramattra-void-surge": {
+      "counters": [],
+      "adds": {}
+    },
+    "ramattra-ramparts": {
+      "counters": [],
+      "adds": {
+        "barrier": 1
+      }
+    },
+    "ramattra-recursion-relay": {
+      "counters": [],
+      "adds": {
+        "barrier": 1,
+        "burst": 1
+      }
+    },
+    "ramattra-final-form": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1
+      }
+    },
+    "ramattra-second-phase": {
+      "counters": [],
+      "adds": {}
+    },
+    "ramattra-breakout": {
+      "counters": [],
+      "adds": {
+        "mobile": 1
+      }
+    },
+    "ramattra-conversion-protocol": {
+      "counters": [],
+      "adds": {}
+    },
+    "ramattra-retaliation": {
+      "counters": [],
+      "adds": {}
+    },
+    "ramattra-insatiable-spiral": {
+      "counters": [],
+      "adds": {}
+    },
+    "ramattra-ravaging-vortex": {
+      "counters": [],
+      "adds": {}
+    },
+    "ramattra-dreadknight": {
+      "counters": [],
+      "adds": {}
+    },
+    "reaper-harvest-fest": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1,
+        "mobile": 1
+      }
+    },
+    "reaper-revolving-ruin": {
+      "counters": [],
+      "adds": {}
+    },
+    "reaper-shrouded-shrapnel": {
+      "counters": [],
+      "adds": {}
+    },
+    "reaper-spirited-to-slay": {
+      "counters": [],
+      "adds": {}
+    },
+    "reaper-death-step": {
+      "counters": [],
+      "adds": {}
+    },
+    "reaper-strangle-step": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1
+      }
+    },
+    "reaper-bloodletters": {
+      "counters": [
+        "antiAir"
+      ],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "reaper-trigger-finger": {
+      "counters": [],
+      "adds": {}
+    },
+    "reaper-hellshroud": {
+      "counters": [
+        "crowdControl"
+      ],
+      "adds": {
+        "mobile": 1,
+        "cc": 1
+      }
+    },
+    "reaper-wall-of-life-and-death": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "reaper-wraith-renewal": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1
+      }
+    },
+    "reaper-wretched-wings": {
+      "counters": [
+        "antiAir"
+      ],
+      "adds": {
+        "flying": 1
+      }
+    },
+    "reinhardt-barrier-reconstruction": {
+      "counters": [],
+      "adds": {
+        "barrier": 1
+      }
+    },
+    "reinhardt-crusader-slam": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "reinhardt-infusion-generator": {
+      "counters": [],
+      "adds": {
+        "barrier": 1
+      }
+    },
+    "reinhardt-to-me-my-friends": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "reinhardt-iron-drift": {
+      "counters": [],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "reinhardt-shield-stampede": {
+      "counters": [],
+      "adds": {
+        "barrier": 1,
+        "cc": 1
+      }
+    },
+    "reinhardt-vroom-boom-boom": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "reinhardt-blazing-blitz": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "reinhardt-impact-burst": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "reinhardt-magma-strike": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "reinhardt-feeling-the-burn": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "reinhardt-smashing": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1,
+        "mobile": 1
+      }
+    },
+    "sigma-zero-gravity": {
+      "counters": [],
+      "adds": {
+        "flying": 1
+      }
+    },
+    "sigma-hyperloop": {
+      "counters": [],
+      "adds": {}
+    },
+    "sigma-trinisphere": {
+      "counters": [],
+      "adds": {}
+    },
+    "sigma-event-horizon": {
+      "counters": [],
+      "adds": {
+        "healer": 1,
+        "overhealth": 1,
+        "barrier": 1
+      }
+    },
+    "sigma-symphonic-syzygy": {
+      "counters": [],
+      "adds": {}
+    },
+    "sigma-orbital-barrier": {
+      "counters": [],
+      "adds": {
+        "barrier": 1
+      }
+    },
+    "sigma-philharmonic-fortitude": {
+      "counters": [],
+      "adds": {
+        "barrier": 1
+      }
+    },
+    "sigma-mass-driver": {
+      "counters": [],
+      "adds": {
+        "barrier": 1,
+        "burst": 1
+      }
+    },
+    "sigma-singularity": {
+      "counters": [],
+      "adds": {}
+    },
+    "sigma-maestro": {
+      "counters": [],
+      "adds": {}
+    },
+    "sigma-apogee-alignment": {
+      "counters": [],
+      "adds": {}
+    },
+    "sigma-astrophysical": {
+      "counters": [],
+      "adds": {}
+    },
+    "sojourn-drill-kick": {
+      "counters": [
+        "antiBurst"
+      ],
+      "adds": {}
+    },
+    "sojourn-fine-tuned-thrusters": {
+      "counters": [],
+      "adds": {}
+    },
+    "sojourn-unconventional-tactics": {
+      "counters": [],
+      "adds": {}
+    },
+    "sojourn-zoom-zoom-zoom": {
+      "counters": [],
+      "adds": {}
+    },
+    "sojourn-commotion-cycle": {
+      "counters": [],
+      "adds": {}
+    },
+    "sojourn-experimental-tech": {
+      "counters": [
+        "crowdControl"
+      ],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "sojourn-hard-stuck": {
+      "counters": [],
+      "adds": {}
+    },
+    "sojourn-conductor-chase": {
+      "counters": [],
+      "adds": {}
+    },
+    "sojourn-dynamic-dispatch": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1
+      }
+    },
+    "sojourn-overcharge": {
+      "counters": [],
+      "adds": {}
+    },
+    "sojourn-enhanced-targeting-system": {
+      "counters": [],
+      "adds": {}
+    },
+    "sojourn-aftershock": {
+      "counters": [],
+      "adds": {
+        "crit": 1
+      }
+    },
+    "soldier-76-peripheral-pulse": {
+      "counters": [],
+      "adds": {}
+    },
+    "soldier-76-super-visor": {
+      "counters": [],
+      "adds": {}
+    },
+    "soldier-76-run-and-gun": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1,
+        "mobile": 1
+      }
+    },
+    "soldier-76-track-and-field": {
+      "counters": [],
+      "adds": {}
+    },
+    "soldier-76-chaingun": {
+      "counters": [],
+      "adds": {}
+    },
+    "soldier-76-cratered": {
+      "counters": [],
+      "adds": {}
+    },
+    "soldier-76-double-helix": {
+      "counters": [],
+      "adds": {}
+    },
+    "soldier-76-hunker-down": {
+      "counters": [],
+      "adds": {}
+    },
+    "soldier-76-aura-cloud": {
+      "counters": [],
+      "adds": {}
+    },
+    "soldier-76-biotic-bullseye": {
+      "counters": [],
+      "adds": {
+        "crit": 1
+      }
+    },
+    "soldier-76-frontliners": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "soldier-76-on-me": {
+      "counters": [],
+      "adds": {}
+    },
+    "torbjorn-all-grown-up": {
+      "counters": [],
+      "adds": {
+        "deployables": 1
+      }
+    },
+    "torbjorn-turriplets": {
+      "counters": [],
+      "adds": {
+        "deployables": 2
+      }
+    },
+    "torbjorn-magmini": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "torbjorn-swedish-sauna": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "torbjorn-come-get-yer-armor": {
+      "counters": [],
+      "adds": {
+        "armor": 1
+      }
+    },
+    "torbjorn-dwarlord": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "torbjorn-let-off-some-steam": {
+      "counters": [],
+      "adds": {}
+    },
+    "torbjorn-blacksmith": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "torbjorn-forged-in-fire": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "torbjorn-hammer-throw": {
+      "counters": [],
+      "adds": {}
+    },
+    "torbjorn-clocked": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1
+      }
+    },
+    "torbjorn-riveting": {
+      "counters": [],
+      "adds": {}
+    },
+    "tracer-flash-fist": {
+      "counters": [],
+      "adds": {
+        "cc": 1,
+        "burst": 1
+      }
+    },
+    "tracer-get-stuffed": {
+      "counters": [],
+      "adds": {}
+    },
+    "tracer-blink-hop": {
+      "counters": [
+        "antiAir"
+      ],
+      "adds": {
+        "flying": 1,
+        "mobile": 1
+      }
+    },
+    "tracer-chrono-stabilizer": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "tracer-quantum-clip": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1
+      }
+    },
+    "tracer-alternate-ending": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "tracer-auto-recall": {
+      "counters": [],
+      "adds": {}
+    },
+    "tracer-bullet-time": {
+      "counters": [
+        "crowdControl"
+      ],
+      "adds": {
+        "cc": 1
+      }
+    },
+    "tracer-temportal": {
+      "counters": [],
+      "adds": {}
+    },
+    "tracer-quantum-reload": {
+      "counters": [],
+      "adds": {}
+    },
+    "tracer-timelapse": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "tracer-impulsive": {
+      "counters": [],
+      "adds": {}
+    },
+    "vendetta-apex-bloodlust": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1
+      }
+    },
+    "vendetta-rampant-onslaught": {
+      "counters": [],
+      "adds": {}
+    },
+    "vendetta-undying-fury": {
+      "counters": [],
+      "adds": {
+        "healer": 1,
+        "selfSustain": 1,
+        "overhealth": 1
+      }
+    },
+    "vendetta-cataclisma": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "vendetta-furious-friction": {
+      "counters": [],
+      "adds": {}
+    },
+    "vendetta-skycut": {
+      "counters": [],
+      "adds": {}
+    },
+    "vendetta-exalted-empress": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "vendetta-overloaded-strike": {
+      "counters": [
+        "antiAir"
+      ],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "vendetta-defiance-core": {
+      "counters": [],
+      "adds": {
+        "mobile": 1
+      }
+    },
+    "vendetta-riposte": {
+      "counters": [],
+      "adds": {
+        "mobile": 1
+      }
+    },
+    "vendetta-cyclone-charge": {
+      "counters": [],
+      "adds": {
+        "mobile": 1
+      }
+    },
+    "vendetta-double-dash": {
+      "counters": [],
+      "adds": {
+        "mobile": 1
+      }
+    },
+    "winston-circuit-breaker": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "winston-electro-cluster": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    },
+    "winston-lightning-rod": {
+      "counters": [],
+      "adds": {}
+    },
+    "winston-volatile-volt": {
+      "counters": [],
+      "adds": {
+        "crit": 1
+      }
+    },
+    "winston-lunar-leap": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "winston-moon-landing": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1
+      }
+    },
+    "winston-primal-punch": {
+      "counters": [],
+      "adds": {}
+    },
+    "winston-pocket-projector": {
+      "counters": [],
+      "adds": {
+        "barrier": 1
+      }
+    },
+    "winston-surge-protector": {
+      "counters": [],
+      "adds": {
+        "healer": 1,
+        "selfSustain": 1,
+        "barrier": 1
+      }
+    },
+    "winston-tesla-field": {
+      "counters": [],
+      "adds": {
+        "barrier": 1
+      }
+    },
+    "winston-lucheng-launchers": {
+      "counters": [
+        "antiAir"
+      ],
+      "adds": {
+        "flying": 1
+      }
+    },
+    "winston-primal-slam": {
+      "counters": [],
+      "adds": {}
+    },
+    "wuyang-paindrops": {
+      "counters": [],
+      "adds": {}
+    },
+    "wuyang-ripple-sense": {
+      "counters": [],
+      "adds": {}
+    },
+    "wuyang-undertow": {
+      "counters": [],
+      "adds": {}
+    },
+    "wuyang-flow-state": {
+      "counters": [],
+      "adds": {}
+    },
+    "wuyang-puddle-stomp": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "wuyang-streamline": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "wuyang-bifurcation": {
+      "counters": [],
+      "adds": {}
+    },
+    "wuyang-current-confluence": {
+      "counters": [],
+      "adds": {
+        "healer": 1,
+        "selfSustain": 1
+      }
+    },
+    "wuyang-ebb-and-flow": {
+      "counters": [],
+      "adds": {}
+    },
+    "wuyang-splash-strike": {
+      "counters": [
+        "antiAir"
+      ],
+      "adds": {
+        "flying": 1
+      }
+    },
+    "wuyang-tidal-save": {
+      "counters": [],
+      "adds": {
+        "healer": 1
+      }
+    },
+    "wuyang-waveshatter": {
+      "counters": [],
+      "adds": {}
+    },
+    "zarya-charged-link": {
+      "counters": [],
+      "adds": {}
+    },
+    "zarya-no-limits": {
+      "counters": [],
+      "adds": {}
+    },
+    "zarya-particle-accelerator": {
+      "counters": [],
+      "adds": {}
+    },
+    "zarya-pre-workout": {
+      "counters": [],
+      "adds": {
+        "selfSustain": 1
+      }
+    },
+    "zarya-barrier-benefits": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1,
+        "barrier": 1
+      }
+    },
+    "zarya-containment-shield": {
+      "counters": [],
+      "adds": {
+        "barrier": 1,
+        "mobile": 1
+      }
+    },
+    "zarya-fission-field": {
+      "counters": [],
+      "adds": {
+        "barrier": 1
+      }
+    },
+    "zarya-here-to-spot-you": {
+      "counters": [],
+      "adds": {
+        "healer": 1,
+        "selfSustain": 1,
+        "barrier": 1,
+        "cc": 1
+      }
+    },
+    "zarya-lifelift": {
+      "counters": [],
+      "adds": {
+        "barrier": 1
+      }
+    },
+    "zarya-major-flex": {
+      "counters": [],
+      "adds": {
+        "barrier": 1,
+        "cc": 1
+      }
+    },
+    "zarya-volskaya-vortex": {
+      "counters": [
+        "crowdControl"
+      ],
+      "adds": {
+        "barrier": 1
+      }
+    },
+    "zarya-graviton-anomaly": {
+      "counters": [],
+      "adds": {}
+    },
+    "zenyatta-flying-kick": {
+      "counters": [
+        "antiAir",
+        "crowdControl"
+      ],
+      "adds": {
+        "flying": 1,
+        "mobile": 1,
+        "burst": 1
+      }
+    },
+    "zenyatta-it-s-orbin-time": {
+      "counters": [],
+      "adds": {}
+    },
+    "zenyatta-sharpened-focus": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1,
+        "mobile": 1
+      }
+    },
+    "zenyatta-dual-harmony": {
+      "counters": [],
+      "adds": {}
+    },
+    "zenyatta-enlightenment": {
+      "counters": [],
+      "adds": {
+        "healer": 1,
+        "selfSustain": 1
+      }
+    },
+    "zenyatta-gotta-have-faith": {
+      "counters": [],
+      "adds": {}
+    },
+    "zenyatta-inner-peace": {
+      "counters": [],
+      "adds": {}
+    },
+    "zenyatta-discord-fever": {
+      "counters": [],
+      "adds": {}
+    },
+    "zenyatta-discord-inferno": {
+      "counters": [],
+      "adds": {
+        "burst": 1,
+        "crit": 1
+      }
+    },
+    "zenyatta-instant-karma": {
+      "counters": [],
+      "adds": {}
+    },
+    "zenyatta-circle-of-strife": {
+      "counters": [],
+      "adds": {}
+    },
+    "zenyatta-soul-control": {
+      "counters": [],
+      "adds": {}
+    },
+    "orisa-or-15-escalator": {
+      "counters": [],
+      "adds": {}
+    },
+    "d-va-meka-evac-shield": {
+      "counters": [],
+      "adds": {
+        "overhealth": 1
+      }
+    },
+    "d-va-meka-ejector": {
+      "counters": [],
+      "adds": {
+        "burst": 1
+      }
+    }
+  },
   "heroes": {
     "d-va": {
       "role": "tank",
@@ -648,7 +2791,8 @@
         "barrier": 3,
         "cc": 2,
         "overhealth": 2,
-        "burst": 1
+        "burst": 1,
+        "longRange": 1
       },
       "provides": []
     },
@@ -678,7 +2822,8 @@
       "tags": {
         "crit": 3,
         "burst": 2,
-        "deployables": 1
+        "deployables": 1,
+        "longRange": 3
       },
       "provides": []
     },
@@ -687,7 +2832,8 @@
       "tags": {
         "crit": 3,
         "burst": 2,
-        "cc": 1
+        "cc": 1,
+        "longRange": 2
       },
       "provides": []
     },
@@ -698,7 +2844,8 @@
         "burst": 2,
         "flying": 2,
         "mobile": 2,
-        "cc": 1
+        "cc": 1,
+        "longRange": 2
       },
       "provides": []
     },
@@ -737,7 +2884,8 @@
       "tags": {
         "flying": 3,
         "burst": 2,
-        "mobile": 1
+        "mobile": 1,
+        "longRange": 1
       },
       "provides": []
     },
@@ -756,7 +2904,8 @@
       "tags": {
         "crit": 2,
         "burst": 2,
-        "mobile": 2
+        "mobile": 2,
+        "longRange": 2
       },
       "provides": []
     },
@@ -766,7 +2915,8 @@
         "crit": 1,
         "healer": 1,
         "selfSustain": 1,
-        "mobile": 1
+        "mobile": 1,
+        "longRange": 2
       },
       "provides": []
     },
@@ -774,7 +2924,8 @@
       "role": "damage",
       "tags": {
         "deployables": 3,
-        "armor": 1
+        "armor": 1,
+        "longRange": 1
       },
       "provides": []
     },
@@ -802,7 +2953,8 @@
       "role": "support",
       "tags": {
         "healer": 3,
-        "cc": 2
+        "cc": 2,
+        "longRange": 2
       },
       "provides": [
         "antiHeal"
@@ -827,7 +2979,8 @@
       "tags": {
         "healer": 2,
         "flying": 3,
-        "mobile": 2
+        "mobile": 2,
+        "longRange": 1
       },
       "provides": []
     },
@@ -837,7 +2990,8 @@
         "healer": 3,
         "flying": 2,
         "mobile": 2,
-        "overhealth": 1
+        "overhealth": 1,
+        "longRange": 1
       },
       "provides": []
     },
@@ -846,7 +3000,8 @@
       "tags": {
         "healer": 3,
         "mobile": 2,
-        "crit": 1
+        "crit": 1,
+        "longRange": 1
       },
       "provides": [
         "antiCC"
@@ -887,7 +3042,8 @@
       "tags": {
         "healer": 2,
         "mobile": 2,
-        "cc": 1
+        "cc": 1,
+        "longRange": 1
       },
       "provides": []
     },
@@ -895,7 +3051,8 @@
       "role": "support",
       "tags": {
         "healer": 2,
-        "burst": 1
+        "burst": 1,
+        "longRange": 2
       },
       "provides": []
     }

@@ -4,16 +4,31 @@ import { abilityShare, type Context, type Reason, type Valued } from "./value";
 
 /**
  * Value of a power for the hero. Powers have no numbers in the data, so the score
- * relies on how much the affected ability matters to the hero, and on the wiki's
- * example builds (Blizzard's own suggestions).
+ * relies on how much the affected ability matters in the style played, whether
+ * the power defines that style, the wiki's example builds (Blizzard's own
+ * suggestions), and what the power counters in the enemy team.
  */
 export function powerValue(ctx: Context, power: Power): Valued {
   const share = abilityShare(ctx.profile, power.affectedAbility);
   const reasons: Reason[] = [
     { kind: "ability", ability: power.affectedAbility ?? "?", share, points: share * TUNING.powerAbilityPoints },
   ];
+  if (ctx.style?.powers.includes(power.id)) {
+    reasons.push({ kind: "style", style: ctx.style.name, points: TUNING.stylePowerPoints });
+  }
   for (const build of ctx.data.hero(ctx.hero).exampleBuilds) {
     if (build.powers.includes(power.id)) reasons.push({ kind: "example", build: build.name, points: TUNING.examplePowerPoints });
+  }
+  for (const tag of ctx.data.powerTags(power.id).counters) {
+    const need = ctx.needs[tag];
+    if (!need || need.amount <= 0) continue;
+    reasons.push({
+      kind: "counter",
+      tag,
+      enemies: need.enemies,
+      coveredBy: need.coveredBy,
+      points: need.amount * TUNING.powerCounterPoints,
+    });
   }
   return { points: reasons.reduce((a, r) => a + r.points, 0), reasons };
 }

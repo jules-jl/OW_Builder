@@ -2,9 +2,10 @@
 import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { z } from "zod";
-import { type Hero, HeroTags, type Item, Profile, Rules, TagsFile } from "../src/data/schema";
-import { suggestItemTags } from "./tags/suggest";
+import { type Hero, HeroTags, type Item, type Power, Profile, Rules, TagsFile } from "../src/data/schema";
+import { suggestItemTags, suggestPowerTags } from "./tags/suggest";
 import type { ItemTagsSource } from "./tags/items-file";
+import type { PowerTagsSource } from "./tags/powers-file";
 
 const DATA_DIR = join(import.meta.dirname, "..", "data");
 
@@ -43,6 +44,18 @@ export function resolveItemTags(items: Item[], source: ItemTagsSource): { tags: 
   return { tags, missing };
 }
 
+/** Power tags for the app: the file's, or a fresh suggestion for powers it lacks. */
+export function resolvePowerTags(powers: Power[], source: PowerTagsSource): { tags: TagsFile["powers"]; missing: string[] } {
+  const tags: TagsFile["powers"] = {};
+  const missing: string[] = [];
+  for (const power of powers) {
+    const entry = source[power.id];
+    if (!entry) missing.push(power.id);
+    tags[power.id] = entry ? { counters: entry.counters, adds: entry.adds } : suggestPowerTags(power);
+  }
+  return { tags, missing };
+}
+
 /**
  * Errors make the data update fail (a typo would silently weaken the engine);
  * warnings are reported.
@@ -50,11 +63,13 @@ export function resolveItemTags(items: Item[], source: ItemTagsSource): { tags: 
 export function checkManualData(input: {
   heroes: Hero[];
   items: Item[];
+  powers?: Power[];
   itemTagSource: ItemTagsSource;
+  powerTagSource?: PowerTagsSource;
   heroTags: Record<string, HeroTags>;
   profiles: Profile[];
 }): { errors: string[]; warnings: string[] } {
-  const { heroes, items, itemTagSource, heroTags, profiles } = input;
+  const { heroes, items, itemTagSource, heroTags, profiles, powers = [], powerTagSource = {} } = input;
   const errors: string[] = [];
   const warnings: string[] = [];
   const heroIds = new Set(heroes.map((h) => h.id));
@@ -65,6 +80,11 @@ export function checkManualData(input: {
 
   for (const id of Object.keys(itemTagSource)) {
     if (!itemIds.has(id)) warnings.push(`data/tags/items.json: unknown item "${id}" (run npm run tags:suggest)`);
+  }
+
+  const powerIds = new Set(powers.map((p) => p.id));
+  for (const id of Object.keys(powerTagSource)) {
+    if (!powerIds.has(id)) warnings.push(`data/tags/powers.json: unknown power "${id}" (run npm run tags:suggest)`);
   }
 
   const seen = new Set<string>();
@@ -83,6 +103,16 @@ export function checkManualData(input: {
     for (const a of abilities) if (!(a in p.abilities)) warnings.push(`${where}: no share for ability "${a}"`);
     const share = Object.values(p.abilities).reduce((sum, v) => sum + v, 0);
     if (Math.abs(share - 1) > 0.05) warnings.push(`${where}: ability shares add up to ${share.toFixed(2)}, expected about 1`);
+
+    for (const style of p.styles) {
+      const at = `${where}, style "${style.id}"`;
+      for (const a of Object.keys(style.abilities)) if (!abilities.has(a)) errors.push(`${at}: unknown ability "${a}"`);
+      for (const id of style.powers) {
+        const power = powers.find((x) => x.id === id);
+        if (!power || power.hero !== p.hero) errors.push(`${at}: "${id}" is not a power of ${p.hero}`);
+      }
+    }
+    if (new Set(p.styles.map((s) => s.id)).size !== p.styles.length) errors.push(`${where}: duplicate style ids`);
 
     // Unscoped stats this hero can buy, without a weight.
     const buyable = items.filter((i) => i.hero === null || i.hero === p.hero);

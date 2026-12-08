@@ -1,4 +1,4 @@
-import type { Hero, HeroTags, Item, ItemTag, Power, Profile, Rules, TagsFile } from "../data/schema";
+import type { Hero, HeroTags, Item, ItemTag, Power, PowerTags, Profile, Rules, TagsFile } from "../data/schema";
 
 /** Everything the engine reads, as found in public/data/. */
 export interface GameData {
@@ -17,6 +17,7 @@ export interface Indexed extends GameData {
   hero(id: string): Hero;
   heroTags(id: string): HeroTags;
   itemTags(id: string): ItemTag[];
+  powerTags(id: string): PowerTags;
 }
 
 function lookup<T extends { id: string }>(entries: T[], kind: string): (id: string) => T {
@@ -40,5 +41,6 @@ export function indexData(data: GameData): Indexed {
       return tags;
     },
     itemTags: (id) => data.tags.items[id] ?? [],
+    powerTags: (id) => data.tags.powers[id] ?? { counters: [], adds: {} },
   };
 }

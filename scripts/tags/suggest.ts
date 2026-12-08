@@ -1,4 +1,4 @@
-import type { Item, ItemTag } from "../../src/data/schema";
+import type { HeroTag, HeroTagLevels, Item, ItemTag, Power } from "../../src/data/schema";
 
 /**
  * First guess of an item's tags from its buffs and description.
@@ -40,4 +40,29 @@ export function suggestItemTags(item: Pick<Item, "description" | "details" | "bu
   const text = `${item.description}\n${item.details ?? ""}`;
   const stats = item.buffs.map((b) => b.stat);
   return RULES.filter((r) => (r.text && r.text.test(text)) || (r.stat && stats.some((s) => r.stat!.test(s)))).map((r) => r.tag);
+}
+
+/**
+ * What a power adds to its hero, as hero tags (level 1), from its description.
+ * Used when the user says an enemy took the power. First guess, reviewed by hand.
+ */
+const ADDS: { tag: HeroTag; text: RegExp }[] = [
+  { tag: "healer", text: /\bheal(s|ing)?\b[^.]*\ball(y|ies)\b|\ball(y|ies)\b[^.]*\bheal/i },
+  { tag: "selfSustain", text: /\bheal(s|ed)? (you|yourself|for)\b|lifesteal|restore \d+% (of )?(your )?(max )?life/i },
+  { tag: "overhealth", text: /overhealth/i },
+  { tag: "armor", text: /\bgain[^.]*\barmor\b|\barmor\b[^.]*(increased|bonus)/i },
+  { tag: "barrier", text: /\bbarrier\b/i },
+  { tag: "flying", text: /\bfly\b|\bhover|\bglide|jump height|while airborne/i },
+  { tag: "mobile", text: /move speed|movement speed|\bdash|teleport|launch(es|ing)? you/i },
+  { tag: "cc", text: /\b(stun|hinder|slows?|knock(s|ing)? (back|up|targets|enemies)|sleep|immobiliz|pulls?)\b/i },
+  { tag: "burst", text: /(bonus|additional|increased|extra) damage|explod|deals? \d+% more damage/i },
+  { tag: "crit", text: /critical/i },
+];
+
+export function suggestPowerTags(power: Pick<Power, "description">): { counters: ItemTag[]; adds: HeroTagLevels } {
+  const adds: HeroTagLevels = {};
+  for (const rule of ADDS) if (rule.text.test(power.description)) adds[rule.tag] = 1;
+  // "requiresHealing" is a buying condition for items, meaningless for a power.
+  const counters = suggestItemTags({ description: power.description, buffs: [] }).filter((t) => t !== "requiresHealing");
+  return { counters, adds };
 }

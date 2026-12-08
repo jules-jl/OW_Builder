@@ -53,6 +53,7 @@ export function fixture(extra: { items?: Item[]; powers?: Power[] } = {}): GameD
     heroes: [hero("me"), hero("healer"), hero("tank"), hero("ana"), hero("other")],
     tags: {
       items: {},
+      powers: {},
       heroes: {
         me: { role: "damage", tags: {}, provides: [] },
         healer: { role: "support", tags: { healer: 3 }, provides: [] },
@@ -68,6 +69,7 @@ export function fixture(extra: { items?: Item[]; powers?: Power[] } = {}): GameD
         notes: "",
         stats: { weaponPower: 0.6, abilityPower: 0.4, health: 0.1 },
         abilities: { Gun: 0.6, Grenade: 0.4 },
+        styles: [],
       },
     },
     rules,
@@ -84,6 +86,7 @@ export function context(data: GameData, enemies: string[] = [], allies: string[]
     data: indexed,
     hero: "me",
     profile: data.profiles.me!,
+    style: null,
     needs: computeNeeds(indexed, { hero: "me", enemies, allies }),
     healsAllies: false,
   };

@@ -22,8 +22,9 @@ import {
   Rules,
   TagsFile,
 } from "../src/data/schema";
-import { checkManualData, loadManualData, resolveItemTags } from "./manual-data";
+import { checkManualData, loadManualData, resolveItemTags, resolvePowerTags } from "./manual-data";
 import { loadItemTags } from "./tags/items-file";
+import { loadPowerTags } from "./tags/powers-file";
 import { applyAllOverrides, loadOverrides, overrideRefs } from "./overrides";
 import { fetchMonth, monthRange, monthUrl } from "./patchnotes/client";
 import { type PatchNote, parsePatchNotes } from "./patchnotes/parse";
@@ -192,11 +193,14 @@ async function main(): Promise<void> {
   // Hand-written data, checked against the generated data.
   const manual = await loadManualData();
   const itemTagSource = await loadItemTags();
+  const powerTagSource = await loadPowerTags();
   const finalHeroes = HeroesFile.parse(JSON.parse(await readFile(join(OUT_DIR, "heroes.json"), "utf8"))).heroes;
   const checks = checkManualData({
     heroes: finalHeroes,
     items: finalItems,
+    powers: finalPowers,
     itemTagSource,
+    powerTagSource,
     heroTags: manual.heroTags,
     profiles: manual.profiles,
   });
@@ -207,7 +211,16 @@ async function main(): Promise<void> {
     warnings.push(`${itemTags.missing.length} items have no entry in data/tags/items.json (run npm run tags:suggest)`);
   }
   await writeJson("rules.json", Rules, manual.rules);
-  await writeJson("tags.json", TagsFile, { items: itemTags.tags, heroes: manual.heroTags, counters: manual.counters });
+  const powerTags = resolvePowerTags(finalPowers, powerTagSource);
+  if (powerTags.missing.length) {
+    warnings.push(`${powerTags.missing.length} powers have no entry in data/tags/powers.json (run npm run tags:suggest)`);
+  }
+  await writeJson("tags.json", TagsFile, {
+    items: itemTags.tags,
+    powers: powerTags.tags,
+    heroes: manual.heroTags,
+    counters: manual.counters,
+  });
   await writeJson("profiles.json", ProfilesFile, Object.fromEntries(manual.profiles.map((p) => [p.hero, p])));
 
   for (const w of warnings) console.warn(`warning: ${w}`);

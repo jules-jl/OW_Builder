@@ -64,9 +64,11 @@ describe("planMatch: scenarios", () => {
     expect(explain(data, firstAntiHeal.reasons)).toContain("anti-soin : Moira, Juno en face");
   });
 
-  it("buys no anti-heal against a team without healing", () => {
+  it("buys nothing for anti-heal against a team without healers", () => {
     const plan = planMatch(data, { hero: "junkrat", mode: "competitive", enemies: ["reinhardt", "ashe", "genji", "tracer", "pharah"] });
-    expect(anti(plan, "antiHeal")).toEqual([]);
+    // An anti-heal item can still be bought for another reason (Siphon Snippet also knocks divers back).
+    const mainReasons = plan.rounds.flatMap((r) => r.buy).map((b) => explain(data, b.reasons, 1)[0] ?? "");
+    expect(mainReasons.filter((r) => r.startsWith("anti-soin"))).toEqual([]);
   });
 
   it("gets anti-air against Pharah, Mercy and Juno", () => {
@@ -131,5 +133,57 @@ describe("planMatch: scenarios", () => {
 
   it("refuses a hero without a profile", () => {
     expect(() => planMatch(data, { hero: "ana", mode: "quickplay", enemies: ["moira"] })).toThrow(/No profile for hero "ana"/);
+  });
+});
+
+describe("planMatch: Junkrat's styles", () => {
+  const junkrat = (enemies: string[], extra: object = {}) => planMatch(data, { hero: "junkrat", mode: "competitive", enemies, ...extra });
+  const styleOf = (plan: Plan) => plan.style?.id;
+  const userExample = junkrat(["reinhardt", "brigitte", "juno", "cassidy", "torbjorn"]);
+
+  it("compares every style and keeps the best score", () => {
+    expect(userExample.styles.map((s) => s.id).sort()).toEqual(["grenadier", "mines", "trapper"]);
+    expect(userExample.style).toEqual(userExample.styles[0]);
+    for (const s of userExample.styles) expect(s.score).toBeCloseTo(s.expectedValue * s.fit.factor);
+  });
+
+  it("plays mines against two barriers and long range (Reinhardt, Brigitte, Juno, Cassidy, Torbjörn)", () => {
+    expect(styleOf(userExample)).toBe("mines");
+    expect(userExample.style!.fit.reasons.find((r) => r.tag === "barrier")).toMatchObject({ enemies: ["reinhardt", "brigitte"] });
+    const powers = userExample.rounds.flatMap((r) => (r.power ? [r.power.id] : []));
+    expect(powers).toContain("junkrat-hop-boom");
+  });
+
+  it("plays traps against dive (Winston, Tracer, Genji)", () => {
+    expect(styleOf(junkrat(["winston", "tracer", "genji", "lucio", "kiriko"]))).toBe("trapper");
+  });
+
+  it("plays grenades against armor and turrets (Orisa, Torbjörn)", () => {
+    expect(styleOf(junkrat(["orisa", "torbjorn", "mei", "moira", "lucio"]))).toBe("grenadier");
+  });
+
+  it("avoids traps against flyers and snipers (Pharah, Ashe, Mercy)", () => {
+    const plan = junkrat(["sigma", "pharah", "ashe", "mercy", "zenyatta"]);
+    expect(styleOf(plan)).toBe("mines");
+    expect(plan.styles.at(-1)!.id).toBe("trapper");
+  });
+
+  it("takes the enemies' known powers into account", () => {
+    const flyingJuno = junkrat(["reinhardt", "brigitte", "juno", "cassidy", "torbjorn"], {
+      enemyPowers: { juno: ["juno-marswalking", "juno-blink-boosts"] },
+    });
+    const trapper = (plan: Plan) => plan.styles.find((s) => s.id === "trapper")!.fit.factor;
+    expect(trapper(flyingJuno)).toBeLessThan(trapper(userExample));
+  });
+
+  it("can be forced to a style", () => {
+    const plan = junkrat(["reinhardt", "brigitte", "juno", "cassidy", "torbjorn"], { style: "grenadier" });
+    expect(plan.styles.map((s) => s.id)).toEqual(["grenadier"]);
+    expect(() => junkrat(["ana"], { style: "sniper" })).toThrow(/Unknown style "sniper"/);
+  });
+
+  it("has no style for a hero whose profile has none", () => {
+    expect(soldierQuickplay.style).toBeNull();
+    expect(soldierQuickplay.styles).toEqual([]);
   });
 });

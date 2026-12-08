@@ -22,6 +22,23 @@ describe("powerValue", () => {
   });
 });
 
+describe("powerValue: style and enemies", () => {
+  it("favours the powers of the style played", () => {
+    const ctx = context(fixture({ powers }));
+    const styled = { ...ctx, style: { id: "s", name: "Grenades", description: "", stats: {}, abilities: {}, powers: ["nade"], matchups: {}, sources: "" } };
+    expect(powerValue(styled, powers[2]!).reasons).toContainEqual({ kind: "style", style: "Grenades", points: TUNING.stylePowerPoints });
+    expect(powerValue(styled, powers[0]!).reasons.some((r) => r.kind === "style")).toBe(false);
+  });
+
+  it("is worth more when it counters the enemy team", () => {
+    const data = fixture({ powers });
+    data.tags.powers["gun-b"] = { counters: ["antiHeal"], adds: {} };
+    const vsHealer = powerValue(context(data, ["healer"]), powers[1]!).points;
+    const vsOther = powerValue(context(data, ["other"]), powers[1]!).points;
+    expect(vsHealer - vsOther).toBeCloseTo(3 * TUNING.powerCounterPoints);
+  });
+});
+
 describe("choosePowers", () => {
   it("takes the best remaining power of the hero at each power round", () => {
     const ctx = context(fixture({ powers }));

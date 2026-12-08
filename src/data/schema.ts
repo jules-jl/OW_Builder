@@ -160,6 +160,8 @@ export const HeroTag = z.enum([
   "cc",
   "burst",
   "crit",
+  /** Threatens from far away (hitscan, snipers, poke). */
+  "longRange",
 ]);
 
 export const Role = z.enum(["tank", "damage", "support"]);
@@ -171,8 +173,19 @@ export const HeroTags = z.object({
   provides: z.array(ItemTag),
 });
 
+/** Tag levels a power adds to its hero (an enemy's power can make them heal more, fly…). */
+export const HeroTagLevels = z.partialRecord(HeroTag, z.number().int().min(1).max(3));
+
+export const PowerTags = z.object({
+  /** What the power counters, like item tags (Zip Grease → antiAir). */
+  counters: z.array(ItemTag),
+  /** What the power adds to its hero, used when an enemy has taken it. */
+  adds: HeroTagLevels,
+});
+
 export const TagsFile = z.object({
   items: z.record(z.string(), z.array(ItemTag)),
+  powers: z.record(z.string(), PowerTags),
   heroes: z.record(z.string(), HeroTags),
   /**
    * How much each enemy tag (per level) or enemy role (once per hero) raises the
@@ -185,6 +198,25 @@ export const TagsFile = z.object({
  * How much a hero gains from each stat, in "% of overall effectiveness" per unit:
  * weaponPower 0.6 means +1% Weapon Power ≈ +0.6% effectiveness.
  */
+/**
+ * A way to play the hero (Junkrat: grenades, mines or traps). It overrides some
+ * stat weights and ability shares, prefers some powers, and fares better or worse
+ * against some enemy tags.
+ */
+export const Style = z.object({
+  id: z.string().min(1),
+  name: z.string().min(1),
+  description: z.string(),
+  stats: z.record(z.string(), z.number()).default({}),
+  abilities: z.record(z.string(), z.number().min(0).max(1)).default({}),
+  /** Power ids that make the style. */
+  powers: z.array(z.string()),
+  /** Change of effectiveness per enemy tag level: barrier -0.02 means each barrier level costs 2 %. */
+  matchups: z.partialRecord(HeroTag, z.number()),
+  /** Where the matchups come from. */
+  sources: z.string(),
+});
+
 export const Profile = z.object({
   hero: z.string().min(1),
   notes: z.string(),
@@ -192,6 +224,8 @@ export const Profile = z.object({
   stats: z.record(z.string(), z.number()),
   /** Share of the hero's impact coming from each ability, for buffs scoped to one ability. */
   abilities: z.record(z.string(), z.number().min(0).max(1)),
+  /** Ways to play the hero; the engine plans each one and keeps the best. */
+  styles: z.array(Style).default([]),
 });
 
 export type Rules = z.infer<typeof Rules>;
@@ -201,6 +235,9 @@ export type Role = z.infer<typeof Role>;
 export type HeroTags = z.infer<typeof HeroTags>;
 export type TagsFile = z.infer<typeof TagsFile>;
 export type Profile = z.infer<typeof Profile>;
+export type Style = z.infer<typeof Style>;
+export type PowerTags = z.infer<typeof PowerTags>;
+export type HeroTagLevels = z.infer<typeof HeroTagLevels>;
 
 /** public/data/profiles.json, keyed by hero id. */
 export const ProfilesFile = z.record(z.string(), Profile);

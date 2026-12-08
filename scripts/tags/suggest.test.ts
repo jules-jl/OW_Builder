@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { Buff } from "../../src/data/schema";
 import { refreshItemTags } from "./items-file";
-import { suggestItemTags } from "./suggest";
+import { suggestItemTags, suggestPowerTags } from "./suggest";
 
 const item = (description: string, buffs: Buff[] = [], details?: string) => ({ description, buffs, details });
 const buff = (stat: string, value = 10): Buff => ({ stat, label: stat, value, unit: "percent" });
@@ -55,5 +55,22 @@ describe("refreshItemTags", () => {
     });
     expect(Object.keys(tags)).toEqual(["a", "b"]);
     expect(dropped).toEqual(["gone"]);
+  });
+});
+
+// Descriptions of real powers (public/data/powers.json, 2026-12-08).
+describe("suggestPowerTags", () => {
+  it("guesses what an enemy power adds to its hero", () => {
+    expect(suggestPowerTags({ description: "Allies affected by [Hyper Ring] gain 85 Overhealth." }).adds).toEqual({ overhealth: 1 });
+    expect(suggestPowerTags({ description: "[Hyper Ring] deploys sideways and grants you 250% Jump Height." }).adds).toEqual({ flying: 1 });
+    expect(suggestPowerTags({ description: "Allies affected by [Hyper Ring] are healed for 40% of the damage you do." }).adds).toMatchObject({
+      healer: 1,
+    });
+  });
+
+  it("reuses the item rules for counters, without buying conditions", () => {
+    const zip = "After detonating [Concussion Mine], your next [Frag Launcher] shot deals 25% increased damage to airborne enemies.";
+    expect(suggestPowerTags({ description: zip }).counters).toEqual(["antiAir"]);
+    expect(suggestPowerTags({ description: "Every 75 Weapon Damage or every 100 Weapon Healing you deal" }).counters).toEqual([]);
   });
 });

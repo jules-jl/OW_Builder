@@ -1,11 +1,12 @@
-import type { Power } from "../data/schema";
+import type { Power, Style } from "../data/schema";
 import { BuildEvaluator, bestBuild, type BuildLimits } from "./build";
 import { TUNING } from "./constants";
-import { computeNeeds } from "./context";
+import { computeNeeds, type EnemyPowers } from "./context";
 import { type GameData, type Indexed, indexData } from "./data";
 import { getMode, type ModeId, roundCompletionCash } from "./modes";
 import { choosePowers } from "./powers";
 import { roundProbabilities, type Score } from "./probability";
+import { type Fit, matchupFit, styledProfile } from "./style";
 import type { Context, Reason, Valued } from "./value";
 
 export interface PlanInput {
@@ -14,6 +15,10 @@ export interface PlanInput {
   enemies: string[];
   /** Allied hero ids, optional. */
   allies?: string[];
+  /** Powers the enemies have taken, when known: { juno: ["juno-marswalking"] }. */
+  enemyPowers?: EnemyPowers;
+  /** Force a style of the hero's profile instead of picking the best one. */
+  style?: string;
   mode: ModeId;
   /** Match in progress: the round about to start (in the Armory), cash, items and powers held, score. */
   state?: { round: number; cash: number; items: string[]; powers: string[]; score?: Score };
@@ -45,12 +50,27 @@ export interface RoundPlan {
   details: Pick[];
 }
 
+export interface StyleSummary {
+  id: string;
+  name: string;
+  description: string;
+  /** Sum over rounds of probability × build value. */
+  expectedValue: number;
+  /** How the style fares against this enemy team. */
+  fit: Fit;
+  /** expectedValue × fit factor: how styles are compared. */
+  score: number;
+}
+
 export interface Plan {
   hero: string;
   mode: ModeId;
   rounds: RoundPlan[];
   /** Sum over rounds of probability × build value: what the search maximises. */
   expectedValue: number;
+  /** The style played (null for a hero without styles), and all styles compared, best first. */
+  style: StyleSummary | null;
+  styles: StyleSummary[];
 }
 
 interface BeamState {
@@ -60,13 +80,13 @@ interface BeamState {
   rounds: RoundPlan[];
 }
 
-function makeContext(data: Indexed, input: PlanInput): Context {
-  const profile = data.profiles[input.hero];
-  if (!profile) throw new Error(`No profile for hero "${input.hero}"`);
+function makeContext(data: Indexed, input: PlanInput, style: Style | null): Context {
+  const profile = data.profiles[input.hero]!;
   return {
     data,
     hero: input.hero,
-    profile,
+    profile: styledProfile(profile, style),
+    style,
     needs: computeNeeds(data, input),
     healsAllies: (data.heroTags(input.hero).tags.healer ?? 0) > 0,
   };
@@ -76,16 +96,54 @@ const toPick = (id: string, v: Valued): Pick => ({ id, points: v.points, reasons
 
 /**
  * Plan of a match, round by round: the power to take at each power round, and the
- * items to buy and sell in the Armory. Each round's build counts as much as the
- * round is likely to be played. A beam search keeps several plans per round
- * (spending all the cash, or saving part of it), which matters when items sell
- * below their price.
+ * items to buy and sell in the Armory. When the hero has styles (Junkrat: grenades,
+ * mines, traps), each style is planned and the best one against the enemy team
+ * is kept: its plan's value times its matchup factor.
  */
 export function planMatch(gameData: GameData | Indexed, input: PlanInput): Plan {
   const data = "item" in gameData ? gameData : indexData(gameData);
+  const profile = data.profiles[input.hero];
+  if (!profile) throw new Error(`No profile for hero "${input.hero}"`);
+  for (const enemy of input.enemies) data.heroTags(enemy); // fails early on an unknown enemy
+
+  let styles: (Style | null)[] = profile.styles.length ? profile.styles : [null];
+  if (input.style) {
+    const forced = profile.styles.find((s) => s.id === input.style);
+    if (!forced) throw new Error(`Unknown style "${input.style}" for hero "${input.hero}"`);
+    styles = [forced];
+  }
+
+  const planned = styles.map((style) => {
+    const plan = planStyle(data, input, style);
+    const fit = matchupFit(data, style, input.enemies, input.enemyPowers);
+    const summary: StyleSummary | null = style && {
+      id: style.id,
+      name: style.name,
+      description: style.description,
+      expectedValue: plan.expectedValue,
+      fit,
+      score: plan.expectedValue * fit.factor,
+    };
+    return { plan, summary, score: plan.expectedValue * fit.factor };
+  });
+  planned.sort((a, b) => b.score - a.score);
+  const best = planned[0]!;
+  return {
+    ...best.plan,
+    style: best.summary,
+    styles: planned.flatMap((p) => (p.summary ? [p.summary] : [])),
+  };
+}
+
+/**
+ * Plan for one style. Each round's build counts as much as the round is likely
+ * to be played. A beam search keeps several plans per round (spending all the
+ * cash, or saving part of it), which matters when items sell below their price.
+ */
+function planStyle(data: Indexed, input: PlanInput, style: Style | null): Omit<Plan, "style" | "styles"> {
   const { rules } = data;
   const mode = getMode(rules, input.mode);
-  const ctx = makeContext(data, input);
+  const ctx = makeContext(data, input, style);
 
   const start = input.state ?? { round: 1, cash: rules.startingCash, items: [], powers: [] };
   const score = input.state?.score ?? { us: 0, them: 0 };

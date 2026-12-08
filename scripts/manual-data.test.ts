@@ -27,6 +27,7 @@ const item = (id: string, heroId: string | null, stats: string[], description = 
 const profile = (p: Partial<Profile>): Profile => ({
   hero: "junkrat",
   notes: "",
+  styles: [],
   stats: { weaponPower: 0.5 },
   abilities: { "Frag Launcher": 0.6, "Concussion Mine": 0.4 },
   ...p,
@@ -77,6 +78,27 @@ describe("checkManualData", () => {
       "data/profiles/junkrat.json: ability shares add up to 0.60, expected about 1",
       // Ana's own item does not count for Junkrat, the general one does.
       'data/profiles/junkrat.json: no weight for stat "abilityPower"',
+    ]);
+  });
+});
+
+describe("checkManualData: styles", () => {
+  it("fails on a style with an unknown ability or another hero's power", () => {
+    const style = { id: "s", name: "S", description: "", stats: {}, abilities: { Gunn: 1 }, powers: ["ana-power"], matchups: {}, sources: "" };
+    const { errors } = checkManualData({
+      heroes,
+      items,
+      powers: [{ id: "ana-power", name: "P", hero: "ana", description: "d" }],
+      itemTagSource: {},
+      heroTags,
+      profiles: [profile({ styles: [style, style] })],
+    });
+    expect(errors).toEqual([
+      'data/profiles/junkrat.json, style "s": unknown ability "Gunn"',
+      'data/profiles/junkrat.json, style "s": "ana-power" is not a power of junkrat',
+      'data/profiles/junkrat.json, style "s": unknown ability "Gunn"',
+      'data/profiles/junkrat.json, style "s": "ana-power" is not a power of junkrat',
+      "data/profiles/junkrat.json: duplicate style ids",
     ]);
   });
 });

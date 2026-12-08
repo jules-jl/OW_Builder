@@ -4,7 +4,7 @@
 
 Une app web légère, dockerisée, qui propose le build Stadium idéal :
 
-- **Entrées** : mon héros, les 5 héros adverses, mes alliés (optionnel), le mode : **Partie rapide (5 manches max, premier à 3)** ou **Compétitif (7 manches max, premier à 4)**.
+- **Entrées** : mon héros, les 5 héros adverses, leurs pouvoirs si je les connais (optionnel), mes alliés (optionnel), le mode : **Partie rapide (5 manches max, premier à 3)** ou **Compétitif (7 manches max, premier à 4)**.
 - **Sortie** : un plan **manche par manche** (quel pouvoir prendre, quoi acheter, quoi revendre), avec pour chaque choix une courte explication (« anti-soin car Moira + Juno en face »).
 - **En cours de partie** : on modifie la compo adverse ou l'état actuel, et la suite du plan est recalculée.
 
@@ -53,13 +53,15 @@ Dockerfile, docker-compose.yml
 2. **Contexte adverse** : chaque héros adverse a des tags (soin, armure, bouclier, barrière, volant, dive, burst, contrôle…). On les cumule, et ils augmentent la valeur des objets correspondants (anti-soin, pénétration d'armure, survie…).
    **Alliés** : si un allié couvre déjà un besoin (anti-soin…), la valeur de l'objet correspondant baisse.
 3. **Rentabilité** = valeur / prix.
-4. **Pouvoirs** : on choisit le meilleur pouvoir à chaque manche à pouvoir (définies dans `rules.json`), en tenant compte des synergies avec les objets.
-5. **Plan d'achat** : une recherche sur les manches (beam search) sous contraintes : budget de chaque manche, nombre d'emplacements, revente.
+4. **Styles de jeu** : chaque héros a plusieurs styles (Junkrat : Grenadier, Mines, Piégeur), tirés des builds d'exemple de Blizzard. Un style change les poids des stats, privilégie certains pouvoirs et a des matchups (« Piégeur : bon contre le dive, faible contre les héros volants »). Le moteur planifie chaque style et garde le meilleur contre l'équipe adverse, en expliquant pourquoi.
+   **Pouvoirs adverses** (optionnel) : chaque pouvoir a des tags (« +vol », « +soin »…) qui s'ajoutent à ceux du héros adverse quand on les renseigne.
+5. **Pouvoirs** : on choisit le meilleur pouvoir à chaque manche à pouvoir (définies dans `rules.json`), en tenant compte des synergies avec les objets.
+6. **Plan d'achat** : une recherche sur les manches (beam search) sous contraintes : budget de chaque manche, nombre d'emplacements, revente.
    - Le nombre de manches est un **maximum** : une partie rapide peut finir en 3 manches, une compétitive en 4. Chaque manche est donc pondérée par sa **probabilité d'être jouée** (le calcul part de 50/50 par manche et pourra être affiné avec mes parties). Un objet acheté tard « rapporte » moins s'il y a de fortes chances que la partie soit déjà finie.
    - Manches à pouvoir (wiki, vérifié le 2026-12-08) : 1, 2, 3, 5 en partie rapide ; 1, 2, 4, 6 en compétitif, soit 4 pouvoirs dans les deux modes. Le dernier pouvoir compte moins, car sa manche n'est pas toujours jouée.
    - La revente se fait au prix d'achat (wiki) : économiser ne rapporte donc rien, on achète le meilleur build possible à chaque manche et on revend plus tard. La recherche garde quand même des plans « avec économies » au cas où la revente serait inférieure au prix (`sellRefund` dans `rules.json`).
-6. **Ajustement personnel** : le winrate de mes parties enregistrées corrige les scores, avec un lissage bayésien pour que 3 parties ne faussent pas tout.
-7. **Explications** : chaque choix garde ses raisons principales pour les afficher.
+7. **Ajustement personnel** : le winrate de mes parties enregistrées corrige les scores, avec un lissage bayésien pour que 3 parties ne faussent pas tout.
+8. **Explications** : chaque choix garde ses raisons principales pour les afficher.
 
 ## Étapes
 
@@ -94,7 +96,8 @@ Chaque étape se termine par quelque chose de vérifiable et un commit.
 - Tests avec des scénarios concrets : « Junkrat contre Cass/D.Va/Torb/Juno/Moira en 7 manches doit contenir un anti-soin », « en 5 manches, aucun objet à plus de X crédits avant la manche 3 », etc.
 
 ### Étape 5 — Interface
-- Choix du héros, 5 emplacements adverses (avec recherche), alliés optionnels, réglage 5/7 manches.
+- Choix du héros, 5 emplacements adverses (avec recherche), leurs pouvoirs (optionnel), alliés optionnels, réglage 5/7 manches.
+- Affichage du style retenu et de la comparaison des styles, avec leurs matchups.
 - Résultat : une frise des manches, avec les pouvoirs et les objets (icônes, prix, explications).
 - Mode « en cours de partie » : indiquer la manche actuelle, les crédits et les objets possédés, puis recalculer.
 - Partage : l'état complet est encodé dans l'URL.
@@ -104,7 +107,8 @@ Chaque étape se termine par quelque chose de vérifiable et un commit.
 - Ces données alimentent l'ajustement du moteur (point 6 du moteur).
 
 ### Étape 7 — Généralisation
-- Profils de tous les héros, avec des profils de base générés puis ajustés.
+- Profils et styles de tous les héros, avec des profils de base générés puis ajustés.
+- Relecture des tags des pouvoirs (seuls ceux de Junkrat et de 5 héros adverses sont relus).
 - Ajustement des poids à partir de mes données.
 
 ## Points ouverts

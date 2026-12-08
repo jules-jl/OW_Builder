@@ -1,6 +1,25 @@
-import type { ItemTag } from "../data/schema";
+import type { HeroTag, ItemTag } from "../data/schema";
 import type { Indexed } from "./data";
+import type { MatchupReason } from "./style";
 import type { Reason } from "./value";
+
+const HERO_TAG_LABELS: Record<HeroTag, string> = {
+  healer: "les soigneurs",
+  selfSustain: "l'auto-soin",
+  overhealth: "le surplus de vie",
+  armor: "l'armure",
+  shields: "les boucliers",
+  barrier: "les barrières",
+  deployables: "les objets posés (tourelles…)",
+  flying: "les héros volants",
+  dive: "le dive",
+  mobile: "les héros mobiles",
+  melee: "le corps à corps",
+  cc: "le contrôle (étourdissements, hinder…)",
+  burst: "le burst",
+  crit: "les coups critiques",
+  longRange: "la longue portée",
+};
 
 const TAG_LABELS: Record<ItemTag, string> = {
   antiHeal: "anti-soin",
@@ -51,7 +70,16 @@ export function formatReason(data: Indexed, reason: Reason): string {
       return `renforce ${reason.ability} (${Math.round(reason.share * 100)} % de ton impact)`;
     case "example":
       return `utilisé dans le build d'exemple « ${reason.build} »`;
+    case "style":
+      return `pouvoir clé du style ${reason.style}`;
   }
+}
+
+/** A style's matchup, e.g. « bon contre les barrières (Reinhardt, Brigitte) : +8 % ». */
+export function formatMatchup(data: Indexed, m: MatchupReason): string {
+  const percent = Math.round(m.delta * 100);
+  const sign = percent > 0 ? "+" : "";
+  return `${m.delta > 0 ? "bon" : "faible"} contre ${HERO_TAG_LABELS[m.tag]} (${names(data, m.enemies)}) : ${sign}${percent} %`;
 }
 
 /** The main reasons, strongest first, as text. */

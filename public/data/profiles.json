@@ -36,7 +36,118 @@
       "Steel Trap": 0.1,
       "RIP-Tire": 0.08,
       "Total Mayhem": 0.07
-    }
+    },
+    "styles": [
+      {
+        "id": "grenadier",
+        "name": "Grenadier",
+        "description": "Tout sur le Frag Launcher : puissance d'arme, vitesse d'attaque, coups directs (Bango!, Zip Grease). Gros dégâts constants, à mi-distance.",
+        "stats": {
+          "weaponPower": 0.8,
+          "attackSpeed": 0.65,
+          "abilityPower": 0.15,
+          "cooldownReduction": 0.15,
+          "maxAmmo": 0.1,
+          "reloadSpeed": 0.25,
+          "weaponLifesteal": 0.12,
+          "abilityLifesteal": 0.03
+        },
+        "abilities": {
+          "Frag Launcher": 0.75,
+          "Concussion Mine": 0.12,
+          "Steel Trap": 0.05,
+          "RIP-Tire": 0.05,
+          "Total Mayhem": 0.03
+        },
+        "powers": [
+          "junkrat-bango",
+          "junkrat-zip-grease",
+          "junkrat-big-bang",
+          "junkrat-frags-for-days",
+          "junkrat-soot-shaker"
+        ],
+        "matchups": {
+          "melee": 0.02,
+          "dive": 0.01,
+          "armor": 0.015,
+          "deployables": 0.02,
+          "barrier": -0.02,
+          "shields": -0.01,
+          "flying": -0.02,
+          "longRange": -0.01
+        },
+        "sources": "Builds d'exemple Blizzard (wiki Junkrat/Stadium). Matchups : CounterWatch Stadium (2026-12-08) — Junkrat domine mêlée et dive (Vendetta, Tracer, Brigitte, Reinhardt, Junker Queen, Doomfist), souffre contre les héros volants et à longue portée (Pharah, Ashe, Freja, Jetpack Cat, Juno, Mercy, Soldat: 76, Cassidy, Ana). Répartition entre styles : estimation à vérifier en jeu. Grenadier : gros coups directs (moins réduits par l'armure) et spam qui détruit tourelles et objets posés ; mais les grenades s'écrasent sur les barrières, les coups directs sur une cible volante sont durs à placer. Zarya absorbe les grenades avec ses bulles."
+      },
+      {
+        "id": "mines",
+        "name": "Mines",
+        "description": "Concussion Mine et mobilité : puissance de capacité, recharge, sauts (Hop Boom, Slapnel, Successful Heist). Burst en plongeant sur la cible.",
+        "stats": {
+          "abilityPower": 0.55,
+          "cooldownReduction": 0.4,
+          "weaponPower": 0.4,
+          "attackSpeed": 0.2,
+          "abilityLifesteal": 0.12,
+          "weaponLifesteal": 0.03,
+          "moveSpeed": 0.2
+        },
+        "abilities": {
+          "Concussion Mine": 0.45,
+          "Frag Launcher": 0.3,
+          "Total Mayhem": 0.1,
+          "RIP-Tire": 0.1,
+          "Steel Trap": 0.05
+        },
+        "powers": [
+          "junkrat-hop-boom",
+          "junkrat-slapnel",
+          "junkrat-successful-heist",
+          "junkrat-rainin-lead",
+          "junkrat-rip-roll"
+        ],
+        "matchups": {
+          "barrier": 0.02,
+          "longRange": 0.02,
+          "melee": 0.01,
+          "cc": -0.01
+        },
+        "sources": "Builds d'exemple Blizzard (wiki Junkrat/Stadium). Matchups : CounterWatch Stadium (2026-12-08) — Junkrat domine mêlée et dive (Vendetta, Tracer, Brigitte, Reinhardt, Junker Queen, Doomfist), souffre contre les héros volants et à longue portée (Pharah, Ashe, Freja, Jetpack Cat, Juno, Mercy, Soldat: 76, Cassidy, Ana). Répartition entre styles : estimation à vérifier en jeu. Mines : la mine se lance par-dessus les barrières et les sauts permettent d'atteindre les tireurs à distance ; un contrôle (étourdissement, hinder) coupe les sauts."
+      },
+      {
+        "id": "trapper",
+        "name": "Piégeur",
+        "description": "Steel Trap et contrôle : recharge, pièges supplémentaires (Double Trouble, Trap II, Esquire). Zone verrouillée contre ceux qui viennent au contact.",
+        "stats": {
+          "abilityPower": 0.45,
+          "cooldownReduction": 0.5,
+          "weaponPower": 0.4,
+          "attackSpeed": 0.25,
+          "abilityLifesteal": 0.08
+        },
+        "abilities": {
+          "Steel Trap": 0.35,
+          "Frag Launcher": 0.3,
+          "Concussion Mine": 0.25,
+          "RIP-Tire": 0.05,
+          "Total Mayhem": 0.05
+        },
+        "powers": [
+          "junkrat-double-trouble",
+          "junkrat-trap-ii-esquire",
+          "junkrat-slapnel",
+          "junkrat-successful-heist"
+        ],
+        "matchups": {
+          "dive": 0.03,
+          "melee": 0.02,
+          "mobile": 0.01,
+          "flying": -0.04,
+          "longRange": -0.02,
+          "deployables": -0.01
+        },
+        "sources": "Builds d'exemple Blizzard (wiki Junkrat/Stadium). Matchups : CounterWatch Stadium (2026-12-08) — Junkrat domine mêlée et dive (Vendetta, Tracer, Brigitte, Reinhardt, Junker Queen, Doomfist), souffre contre les héros volants et à longue portée (Pharah, Ashe, Freja, Jetpack Cat, Juno, Mercy, Soldat: 76, Cassidy, Ana). Répartition entre styles : estimation à vérifier en jeu. Piégeur : les pièges attrapent ceux qui plongent ou viennent au corps à corps, pas les héros volants ni les tireurs qui restent loin."
+      }
+    ]
   },
   "soldier-76": {
     "hero": "soldier-76",
@@ -76,6 +187,7 @@
       "Biotic Field": 0.08,
       "Sprint": 0.05,
       "Tactical Visor": 0.02
-    }
+    },
+    "styles": []
   }
 }
