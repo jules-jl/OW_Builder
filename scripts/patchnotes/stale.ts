@@ -20,6 +20,8 @@ export interface OverrideRef {
   id: string;
   /** Official patch the override reflects (YYYY-MM-DD). */
   patch?: string;
+  /** What must be checked in game. */
+  verify?: string;
 }
 
 export type ChangeStatus =
@@ -60,6 +62,8 @@ export interface StaleReport {
   bugfixes: StaleChange[];
   /** Overrides older than the wiki's last update of the same page: probably no longer needed. */
   obsoleteOverrides: (OverrideRef & { wikiDate: string })[];
+  /** Overrides with values that could not be sourced. */
+  toVerify: (OverrideRef & { verify: string })[];
   /** Per hero id: date of the oldest change not yet in the data. */
   staleSince: Record<string, string>;
 }
@@ -69,11 +73,20 @@ export function nameKey(name: string): string {
   return slugify(name.replace(/\((power|item)\)\s*$/i, "")).replace(/-/g, "");
 }
 
-function statusOf(entry: ChangeEntry, found: KnownEntity | undefined): ChangeStatus {
+/** "Power" → power, "Epic Weapon Hero Item" / "Gadget" → item, otherwise unknown. */
+export function kindOfType(targetType: string | null): "item" | "power" | null {
+  if (!targetType) return null;
+  if (/power/i.test(targetType)) return "power";
+  if (/item|gadget/i.test(targetType)) return "item";
+  return null;
+}
+
+/** `kindChanged`: only an entity of the other kind has this name (a power turned into an item, or the reverse). */
+function statusOf(entry: ChangeEntry, found: KnownEntity | undefined, kindChanged: boolean): ChangeStatus {
   if (!entry.target) return "other";
   const first = entry.lines[0] ?? "";
   if (found) return /^removed\.?$/i.test(first) ? "removed" : "changed";
-  if (/^(new\b|reworked to (power|item))/i.test(first)) return "new";
+  if (kindChanged || /^(new\b|reworked (to|from) )/i.test(first)) return "new";
   return "unknown";
 }
 
@@ -103,6 +116,7 @@ export function analyzeStaleness(input: {
     unknownHeroes: [],
     bugfixes: [],
     obsoleteOverrides: [],
+    toVerify: overrides.filter((o): o is OverrideRef & { verify: string } => !!o.verify),
     staleSince: {},
   };
   const heroReport = new Map(report.heroes.map((h) => [h.id, h]));
@@ -116,7 +130,7 @@ export function analyzeStaleness(input: {
     for (const change of patch.stadium) {
       const changeHero = change.hero ? heroByKey.get(nameKey(change.hero)) : undefined;
       for (const entry of change.entries) {
-        const make = (found: KnownEntity | undefined): StaleChange => {
+        const make = (found: KnownEntity | undefined, kindChanged = false): StaleChange => {
           const s: StaleChange = {
             date: patch.date,
             patchTitle: patch.title,
@@ -125,7 +139,7 @@ export function analyzeStaleness(input: {
             entry,
             id: found?.id ?? null,
             kind: found?.kind ?? null,
-            status: statusOf(entry, found),
+            status: statusOf(entry, found, kindChanged),
           };
           if (covered(s)) s.status = "covered";
           return s;
@@ -142,12 +156,14 @@ export function analyzeStaleness(input: {
           continue;
         }
 
-        const candidates = entry.target ? (entitiesByKey.get(nameKey(entry.target)) ?? []) : [];
+        const sameName = entry.target ? (entitiesByKey.get(nameKey(entry.target)) ?? []) : [];
+        const kind = kindOfType(entry.targetType);
+        const candidates = kind ? sameName.filter((e) => e.kind === kind) : sameName;
         const found = changeHero
           ? (candidates.find((e) => e.hero === changeHero.id) ?? candidates.find((e) => e.hero === null))
           : candidates[0];
         const heroId = changeHero?.id ?? found?.hero ?? null;
-        const stale = make(found);
+        const stale = make(found, !found && sameName.length > 0);
 
         if (heroId) {
           if (isNewer(patch.date, heroById.get(heroId)?.lastPatchDate ?? null)) heroReport.get(heroId)!.changes.push(stale);
@@ -205,7 +221,8 @@ export function renderStaleReport(report: StaleReport, generatedAt: string): str
   out.push(`- Changements d'objets généraux non repris : ${report.generalItems.filter((c) => c.status !== "covered").length}`);
   out.push(`- Changements de règles Stadium : ${report.rules.length}`);
   out.push(`- Héros absents du wiki : ${report.unknownHeroes.map((u) => u.name).join(", ") || "aucun"}`);
-  out.push(`- Overrides probablement inutiles : ${report.obsoleteOverrides.length}`, "");
+  out.push(`- Overrides probablement inutiles : ${report.obsoleteOverrides.length}`);
+  out.push(`- Valeurs à vérifier en jeu : ${report.toVerify.length}`, "");
 
   if (staleHeroes.length) {
     out.push("| Héros | Dernière date wiki | En retard depuis | Changements |", "|---|---|---|---|");
@@ -218,6 +235,12 @@ export function renderStaleReport(report: StaleReport, generatedAt: string): str
   if (report.obsoleteOverrides.length) {
     out.push("## Overrides probablement inutiles", "");
     for (const o of report.obsoleteOverrides) out.push(`- ${o.kind} \`${o.id}\` : patch ${o.patch}, wiki à jour au ${o.wikiDate}`);
+    out.push("");
+  }
+
+  if (report.toVerify.length) {
+    out.push("## À vérifier en jeu", "");
+    for (const o of report.toVerify) out.push(`- ${o.kind} \`${o.id}\` : ${o.verify}`);
     out.push("");
   }
 

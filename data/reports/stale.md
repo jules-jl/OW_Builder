@@ -6,30 +6,37 @@ Dernier patch officiel lu : 2026-12-08 (Overwatch Retail Patch Notes – Decembe
 
 ## Résumé
 
-- Héros en retard sur les patchnotes : 16 / 32
-- Changements d'objets généraux non repris : 5
+- Héros en retard sur les patchnotes : 15 / 32
+- Changements d'objets généraux non repris : 4
 - Changements de règles Stadium : 1
 - Héros absents du wiki : Ramattra
 - Overrides probablement inutiles : 0
+- Valeurs à vérifier en jeu : 4
 
 | Héros | Dernière date wiki | En retard depuis | Changements |
 |---|---|---|---|
 | Ana | 2026-06-25 | 2026-08-11 | 3 |
 | Ashe | 2026-06-16 | 2026-08-11 | 1 |
 | Cassidy | 2026-07-14 | 2026-11-03 | 2 |
-| D.Va | 2026-06-16 | 2026-08-11 | 15 |
+| D.Va | 2026-06-16 | 2026-08-11 | 10 |
 | Freja | 2026-06-25 | 2026-12-08 | 2 |
 | Genji | 2026-06-25 | 2026-09-08 | 2 |
 | Jetpack Cat | 2026-06-16 | 2026-08-11 | 3 |
 | Junker Queen | 2026-07-14 | 2026-09-08 | 1 |
-| Junkrat | 2026-07-14 | 2026-08-11 | 1 |
 | Kiriko | 2026-07-14 | 2026-08-11 | 3 |
-| Orisa | 2026-06-25 | 2026-08-11 | 4 |
+| Orisa | 2026-06-25 | 2026-08-11 | 2 |
 | Sojourn | 2026-06-25 | 2026-11-03 | 3 |
 | Tracer | 2026-06-16 | 2026-08-11 | 1 |
 | Vendetta | 2026-06-25 | 2026-09-08 | 3 |
 | Winston | 2026-06-16 | 2026-11-03 | 3 |
-| Wuyang | 2026-07-14 | 2026-08-11 | 3 |
+| Wuyang | 2026-07-14 | 2026-08-11 | 2 |
+
+## À vérifier en jeu
+
+- item `d-va-matrix-empowerment` : prix absent des patchnotes, 10000 estimé
+- item `d-va-robo-bowling` : prix absent des patchnotes, 10000 estimé
+- item `d-va-d-mon-s-detonator` : stats et prix repris de Dae-Hyun's Detonator, la patchnote du rework ne les donne pas
+- item `d-va-meka-exo-suit` : stats et prix repris de Busan Blaster (50 Armor, 9000), la patchnote du rework ne les donne pas
 
 ## Règles Stadium (à reporter dans rules.json)
 
@@ -45,7 +52,7 @@ Dernier patch officiel lu : 2026-12-08 (Overwatch Retail Patch Notes – Decembe
     - Healing reduction duration reduced to 2s (Down from 3s).
 - [2026-10-06](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/#patch-2026-10-06) **Cybervenom** (Epic Ability General Item) `cybervenom` — modifié
     - Healing reduction increased to 40% (Up from 35%).
-- [2026-10-06](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/#patch-2026-10-06) **Ultimate E.M.P** (Epic Ability General Item) — **nouveau**
+- [2026-10-06](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/#patch-2026-10-06) **Ultimate E.M.P** (Epic Ability General Item) `ultimate-e-m-p` — ✔ override
     - New
     - 25 Health
     - 5% Attack Speed
@@ -99,7 +106,7 @@ Dernier patch officiel lu : 2026-12-08 (Overwatch Retail Patch Notes – Decembe
 - [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **MEKA Evac Shield** (Power) — **nouveau**
     - New
     - "+50% [Call Mech] Radius. When ejecting or re-entering your [Mech], grant Overhealth equal to 20% of Max Life for 5s".
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **MEKA Ejector** (Power) — introuvable
+- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **MEKA Ejector** (Power) — **nouveau**
     - Reworked from Express Detonation.
     - Changed from "+50% [Call Mech] Radius. [Self-Destruct] explodes 15% faster" to "[Self-Destruct] explodes 25% faster and costs 50% less Ultimate Charge but deals 75% reduced damage and only grants 75% Ultimate Charge after detonation".
 - [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Stat Boost** (Power) `d-va-stat-boost` — modifié
@@ -108,28 +115,28 @@ Dernier patch officiel lu : 2026-12-08 (Overwatch Retail Patch Notes – Decembe
     - Now scales from Max Life instead of Max Shields and Armor.
     - Scaling reduced to 15% (Down from 25%).
     - Now counts as [Boosters] damage.
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Nano Cola™ Nitrous** (Rare Weapon Hero Item) `d-va-nano-cola-nitrous` — modifié
+- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Nano Cola™ Nitrous** (Rare Weapon Hero Item) `d-va-nano-cola-nitrous` — ✔ override
     - 25 Health.
     - 5% Weapon Power.
     - "While ejected from your [Mech], gain 20% Move Speed, 10% Attack Speed, and 50% Max Ammo".
     - 5000 Cost.
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Matrix Empowerment** (Epic Weapon Hero Item) — **nouveau**
+- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Matrix Empowerment** (Epic Weapon Hero Item) `d-va-matrix-empowerment` — ✔ override
     - New
     - 10% Attack Speed
     - "When you mitigate 150 damage with [Defense Matrix], deal 20% increased Weapon Damage for 3s".
 - [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Vesuvius Protocol** (Rare Ability Hero Item) `d-va-vesuvius-protocol` — ✔ override
     - Removed.
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **D.Mon's Detonator** (Epic Ability Hero Item) — introuvable
+- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **D.Mon's Detonator** (Epic Ability Hero Item) `d-va-d-mon-s-detonator` — ✔ override
     - Reworked from Dae-Hyun's Detonator.
     - Changed from "If your [Mech] detonates while mid-air, increase [Self-Destruct] explosion damage and range by 100%" to "During [Self-Destruct], if your [Mech] detonates while mid-air or deals [Boosters] damage, [Self-Destruct] explodes 100% larger and causes enemies to take 50% more damage for 5s".
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Robo-Bowling** (Epic Ability Hero Item) — **nouveau**
+- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Robo-Bowling** (Epic Ability Hero Item) `d-va-robo-bowling` — ✔ override
     - New
     - 25 Armor.
     - 15% Ability Power.
     - During [Self-Destruct], [Boosters] move 50% faster, deal 300% bonus damage, and knock up enemies.
 - [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Solo Spec** (Rare Survival Hero Item) `d-va-solo-spec` — ✔ override
     - Removed.
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **MEKA Exo Suit** (Epic Survival Hero Item) — introuvable
+- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **MEKA Exo Suit** (Epic Survival Hero Item) `d-va-meka-exo-suit` — ✔ override
     - Reworked from Busan Blaster.
     - Changed from "Ability: Use [Secondary Fire] while de-meched to fire an explosive piercing shot that deals 80 damage" to "While ejected from your [Mech], hold [Jump] to fly and hold [Secondary Fire] to fire an explosive shot that deals up to 80 damage and slows enemies by 30% for 3s".
 - [2026-09-08](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/09/#patch-2026-09-08) **MEKA Ejector** (Power) — introuvable
@@ -174,14 +181,6 @@ Dernier patch officiel lu : 2026-12-08 (Overwatch Retail Patch Notes – Decembe
 - [2026-09-08](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/09/#patch-2026-09-08) **Cut 'Em Gracie** (Power) `junker-queen-cut-em-gracie` — modifié
     - Return damage reduced to 30 (Down from 40).
 
-## Junkrat (wiki : 2026-07-14)
-
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Bingo** (Epic Weapon Hero Item.) — **nouveau**
-    - New
-    - 10% Weapon Power
-    - "[Frag Launcher] Direct Hits without bouncing reduce cooldown of all abilities by 20%".
-    - 11000 Cost.
-
 ## Kiriko (wiki : 2026-07-14)
 
 - [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Fleet Foot** (Power) `kiriko-fleet-foot` — modifié
@@ -195,11 +194,11 @@ Dernier patch officiel lu : 2026-12-08 (Overwatch Retail Patch Notes – Decembe
 
 - [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Critical Charger** (Power) `orisa-critical-charger` — modifié
     - Critical damage increased to 100% (Up from 75%).
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **OR-15 Escalator** (Power) `orisa-or-15-escalator` — modifié
+- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **OR-15 Escalator** (Power) `orisa-or-15-escalator` — ✔ override
     - Reworked to Power.
     - Now increases Weapon Damage instead of granting Weapon Power.
     - Max Damage reduced to 30% (Down from 40%).
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Core Cooling** (Epic Weapon Hero Item) `orisa-core-cooling` — modifié
+- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Core Cooling** (Epic Weapon Hero Item) `orisa-core-cooling` — ✔ override
     - Reworked to Item.
     - Added 15% Weapon Lifesteal.
     - Attack Speed during Fortify increased to 15% (Up from 10%).
@@ -259,7 +258,7 @@ Dernier patch officiel lu : 2026-12-08 (Overwatch Retail Patch Notes – Decembe
     - Removed.
 - [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Oceanic Ointment** (Rare Survival Hero Item) `wuyang-oceanic-ointment` — ✔ override
     - Cost reduced to 3750 (Down from 4000).
-- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Hydration Break** (Epic Survival Hero Item) — **nouveau**
+- [2026-08-11](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08/#patch-2026-08-11) **Hydration Break** (Epic Survival Hero Item) `wuyang-hydration-break` — ✔ override
     - New.
     - 50 Shields.
     - "When you use [Rushing Torrent], place Passive [Restorative Stream] on yourself with 25% reduced healing".

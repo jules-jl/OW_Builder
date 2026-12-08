@@ -99,6 +99,211 @@
       "patch": "2026-08-11",
       "cost": 9000,
       "rarity": "epic"
+    },
+    "d-va-dae-hyun-s-detonator": {
+      "reason": "Reworked into D.Mon's Detonator (see newItems). The wiki entry was also vandalised (\"you win the round\", 95% Starting Ultimate Charge).",
+      "patch": "2026-08-11",
+      "removed": true
+    },
+    "d-va-busan-blaster": {
+      "reason": "Reworked into MEKA Exo Suit (see newItems).",
+      "patch": "2026-08-11",
+      "removed": true
+    },
+    "orisa-or-15-escalator": {
+      "reason": "Reworked to Power (see newPowers).",
+      "patch": "2026-08-11",
+      "removed": true
+    }
+  },
+  "newItems": {
+    "d-va-nano-cola-nitrous": {
+      "reason": "Nano Cola™ Nitrous is an item again (it was a power since 2026-06-16).",
+      "patch": "2026-08-11",
+      "name": "Nano Cola™ Nitrous",
+      "hero": "d-va",
+      "category": "weapon",
+      "rarity": "rare",
+      "cost": 5000,
+      "buffs": [
+        {
+          "stat": "health",
+          "label": "Health",
+          "value": 25,
+          "unit": "flat"
+        },
+        {
+          "stat": "weaponPower",
+          "label": "Weapon Power",
+          "value": 5,
+          "unit": "percent"
+        }
+      ],
+      "description": "While ejected from your [Mech], gain 20% Move Speed, 10% Attack Speed, and 50% Max Ammo."
+    },
+    "d-va-matrix-empowerment": {
+      "reason": "New item.",
+      "patch": "2026-08-11",
+      "verify": "prix absent des patchnotes, 10000 estimé",
+      "name": "Matrix Empowerment",
+      "hero": "d-va",
+      "category": "weapon",
+      "rarity": "epic",
+      "cost": 10000,
+      "buffs": [
+        {
+          "stat": "attackSpeed",
+          "label": "Attack Speed",
+          "value": 10,
+          "unit": "percent"
+        }
+      ],
+      "description": "When you mitigate 150 damage with [Defense Matrix], deal 20% increased Weapon Damage for 3s.",
+      "affectedAbility": "Defense Matrix"
+    },
+    "d-va-robo-bowling": {
+      "reason": "New item.",
+      "patch": "2026-08-11",
+      "verify": "prix absent des patchnotes, 10000 estimé",
+      "name": "Robo-Bowling",
+      "hero": "d-va",
+      "category": "ability",
+      "rarity": "epic",
+      "cost": 10000,
+      "buffs": [
+        {
+          "stat": "armor",
+          "label": "Armor",
+          "value": 25,
+          "unit": "flat"
+        },
+        {
+          "stat": "abilityPower",
+          "label": "Ability Power",
+          "value": 15,
+          "unit": "percent"
+        }
+      ],
+      "description": "During [Self-Destruct], [Boosters] move 50% faster, deal 300% bonus damage, and knock up enemies.",
+      "affectedAbility": "Self-Destruct"
+    },
+    "d-va-d-mon-s-detonator": {
+      "reason": "Reworked from Dae-Hyun's Detonator; stats from the 2026-06-16 patch (25 Armor, 15% Starting Ultimate Charge, 9000).",
+      "patch": "2026-08-11",
+      "verify": "stats et prix repris de Dae-Hyun's Detonator, la patchnote du rework ne les donne pas",
+      "name": "D.Mon's Detonator",
+      "hero": "d-va",
+      "category": "ability",
+      "rarity": "epic",
+      "cost": 9000,
+      "buffs": [
+        {
+          "stat": "armor",
+          "label": "Armor",
+          "value": 25,
+          "unit": "flat"
+        },
+        {
+          "stat": "startingUltimateCharge",
+          "label": "Starting Ultimate Charge",
+          "value": 15,
+          "unit": "percent"
+        }
+      ],
+      "description": "During [Self-Destruct], if your [Mech] detonates while mid-air or deals [Boosters] damage, [Self-Destruct] explodes 100% larger and causes enemies to take 50% more damage for 5s.",
+      "affectedAbility": "Self-Destruct"
+    },
+    "d-va-meka-exo-suit": {
+      "reason": "Reworked from Busan Blaster, now an Epic Survival item.",
+      "patch": "2026-08-11",
+      "verify": "stats et prix repris de Busan Blaster (50 Armor, 9000), la patchnote du rework ne les donne pas",
+      "name": "MEKA Exo Suit",
+      "hero": "d-va",
+      "category": "survival",
+      "rarity": "epic",
+      "cost": 9000,
+      "buffs": [
+        {
+          "stat": "armor",
+          "label": "Armor",
+          "value": 50,
+          "unit": "flat"
+        }
+      ],
+      "description": "While ejected from your [Mech], hold [Jump] to fly and hold [Secondary Fire] to fire an explosive shot that deals up to 80 damage and slows enemies by 30% for 3s."
+    },
+    "junkrat-bingo": {
+      "reason": "New item (Bingo! used to be a power).",
+      "patch": "2026-08-11",
+      "name": "Bingo",
+      "hero": "junkrat",
+      "category": "weapon",
+      "rarity": "epic",
+      "cost": 11000,
+      "buffs": [
+        {
+          "stat": "weaponPower",
+          "label": "Weapon Power",
+          "value": 10,
+          "unit": "percent"
+        }
+      ],
+      "description": "[Frag Launcher] Direct Hits without bouncing reduce cooldown of all abilities by 20%.",
+      "affectedAbility": "Frag Launcher"
+    },
+    "wuyang-hydration-break": {
+      "reason": "New item.",
+      "patch": "2026-08-11",
+      "name": "Hydration Break",
+      "hero": "wuyang",
+      "category": "survival",
+      "rarity": "epic",
+      "cost": 9000,
+      "buffs": [
+        {
+          "stat": "shields",
+          "label": "Shields",
+          "value": 50,
+          "unit": "flat"
+        }
+      ],
+      "description": "When you use [Rushing Torrent], place Passive [Restorative Stream] on yourself with 25% reduced healing.",
+      "affectedAbility": "Rushing Torrent"
+    },
+    "orisa-core-cooling": {
+      "reason": "Reworked to Item from the Core Cooling power.",
+      "patch": "2026-08-11",
+      "name": "Core Cooling",
+      "hero": "orisa",
+      "category": "weapon",
+      "rarity": "epic",
+      "cost": 10000,
+      "buffs": [
+        {
+          "stat": "weaponLifesteal",
+          "label": "Weapon Lifesteal",
+          "value": 15,
+          "unit": "percent"
+        }
+      ],
+      "description": "While [Fortify] is active, reduce [Heat] generated by 90% and gain 15% Attack Speed.",
+      "affectedAbility": "Fortify"
+    }
+  },
+  "powers": {
+    "orisa-core-cooling": {
+      "reason": "Reworked to Item (see newItems).",
+      "patch": "2026-08-11",
+      "removed": true
+    }
+  },
+  "newPowers": {
+    "orisa-or-15-escalator": {
+      "reason": "Reworked to Power from the OR-15 Escalator item.",
+      "patch": "2026-08-11",
+      "name": "OR-15 Escalator",
+      "hero": "orisa",
+      "description": "Gain increased Weapon Damage based on your [Heat], up to 30%."
     }
   }
 }

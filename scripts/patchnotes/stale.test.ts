@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { monthRange } from "./client";
 import type { PatchNote } from "./parse";
-import { analyzeStaleness, type KnownEntity, nameKey, renderStaleReport } from "./stale";
+import { analyzeStaleness, type KnownEntity, kindOfType, nameKey, renderStaleReport } from "./stale";
 
 const heroes = [
   { id: "junkrat", name: "Junkrat", lastPatchDate: "2026-07-14" },
@@ -13,6 +13,7 @@ const entities: KnownEntity[] = [
   { id: "d-va-solo-spec", name: "Solo Spec", hero: "d-va", kind: "item" },
   { id: "three-tap-tommy-gun", name: "Three Tap Tommy Gun", hero: null, kind: "item" },
   { id: "biolight-overflow", name: "Biolight Overflow", hero: null, kind: "item" },
+  { id: "d-va-nano-cola-nitrous", name: "Nano Cola™ Nitrous", hero: "d-va", kind: "power" },
 ];
 
 const patch = (date: string, stadium: PatchNote["stadium"]): PatchNote => ({
@@ -46,6 +47,8 @@ const patches: PatchNote[] = [
       entries: [
         { target: "Solo Spec", targetType: "Rare Survival Hero Item", lines: ["Removed."] },
         { target: "Robo-Bowling", targetType: "Epic Ability Hero Item", lines: ["New", "9000 Cost"] },
+        { target: "Nano Cola™ Nitrous", targetType: "Rare Weapon Hero Item", lines: ["25 Health.", "5000 Cost."] },
+        { target: "D.Mon's Detonator", targetType: "Epic Ability Hero Item", lines: ["Reworked from Dae-Hyun's Detonator."] },
       ],
     },
     { section: "Stadium Updates", group: "Ramattra", hero: "Ramattra", bugfix: false, entries: [{ target: "Vengeful Vortex", targetType: null, lines: ["x"] }] },
@@ -74,6 +77,15 @@ describe("nameKey", () => {
   });
 });
 
+describe("kindOfType", () => {
+  it("reads the kind from the patch notes label", () => {
+    expect(kindOfType("Power")).toBe("power");
+    expect(kindOfType("Epic Weapon Hero Item.")).toBe("item");
+    expect(kindOfType("Gadget")).toBe("item");
+    expect(kindOfType(null)).toBeNull();
+  });
+});
+
 describe("analyzeStaleness", () => {
   const report = analyzeStaleness({ patches, heroes, entities, itemsPageDate: "2026-07-14", overrides: [] });
 
@@ -91,6 +103,9 @@ describe("analyzeStaleness", () => {
     expect(dva.changes.map((c) => [c.entry.target, c.status])).toEqual([
       ["Solo Spec", "removed"],
       ["Robo-Bowling", "new"],
+      // Only a power has this name: the patch turns it into an item.
+      ["Nano Cola™ Nitrous", "new"],
+      ["D.Mon's Detonator", "new"],
     ]);
   });
 
@@ -123,6 +138,21 @@ describe("analyzeStaleness", () => {
     expect(covered.generalItems[1]!.status).toBe("removed");
     // The "other" currency line still keeps Junkrat stale.
     expect(covered.staleSince.junkrat).toBe("2026-08-11");
+  });
+
+  it("lists the override values to check in game", () => {
+    const r = analyzeStaleness({
+      patches: [],
+      heroes,
+      entities,
+      itemsPageDate: "2026-07-14",
+      overrides: [
+        { kind: "item", id: "d-va-robo-bowling", patch: "2026-08-11", verify: "cost estimated" },
+        { kind: "item", id: "biolight-overflow", patch: "2026-10-06" },
+      ],
+    });
+    expect(r.toVerify).toEqual([{ kind: "item", id: "d-va-robo-bowling", patch: "2026-08-11", verify: "cost estimated" }]);
+    expect(renderStaleReport(r, "2026-12-08")).toContain("- item `d-va-robo-bowling` : cost estimated");
   });
 
   it("reports overrides the wiki has caught up with", () => {

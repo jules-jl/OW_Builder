@@ -18,7 +18,7 @@ import {
   type Power,
   PowersFile,
 } from "../src/data/schema";
-import { applyOverrides, loadOverrides, overrideRefs } from "./overrides";
+import { applyAllOverrides, loadOverrides, overrideRefs } from "./overrides";
 import { fetchMonth, monthRange, monthUrl } from "./patchnotes/client";
 import { type PatchNote, parsePatchNotes } from "./patchnotes/parse";
 import { analyzeStaleness, renderStaleReport } from "./patchnotes/stale";
@@ -61,6 +61,10 @@ function ensureUniqueIds(entries: { id: string; name: string; hero: string | nul
     if (other) throw new Error(`Duplicate ${kind} id "${e.id}" (${other} and ${e.hero ?? "general"}/${e.name})`);
     seen.set(e.id, `${e.hero ?? "general"}/${e.name}`);
   }
+}
+
+function uniqueById<T extends { id: string }>(entries: T[]): T[] {
+  return [...new Map(entries.map((e) => [e.id, e])).values()];
 }
 
 async function writeJson<T>(file: string, schema: z.ZodType<T>, data: T): Promise<void> {
@@ -119,13 +123,10 @@ async function main(): Promise<void> {
   ensureUniqueIds(powers, "power");
 
   const overrides = await loadOverrides();
-  let finalItems = items;
-  let finalPowers = powers;
-  for (const o of overrides) {
-    finalItems = applyOverrides(finalItems, o.items, "item");
-    finalPowers = applyOverrides(finalPowers, o.powers, "power");
-  }
-  warnings.push(...priceWarnings(finalItems));
+  const final = applyAllOverrides(overrides, { items, powers });
+  const finalItems = final.items;
+  const finalPowers = final.powers;
+  warnings.push(...final.warnings, ...priceWarnings(finalItems));
 
   // Official patch notes, from the month of the oldest wiki update to now.
   const itemsPageDate = lastPatchDate(itemsPage.wikitext);
@@ -137,8 +138,11 @@ async function main(): Promise<void> {
   const report = analyzeStaleness({
     patches,
     heroes,
-    // Before overrides: an entry removed by an override must still be recognised.
-    entities: [...items.map((i) => ({ ...i, kind: "item" as const })), ...powers.map((p) => ({ ...p, kind: "power" as const }))],
+    // Wiki entries, even those an override removes, plus the entries overrides add.
+    entities: [
+      ...uniqueById([...items, ...finalItems]).map((i) => ({ ...i, kind: "item" as const })),
+      ...uniqueById([...powers, ...finalPowers]).map((p) => ({ ...p, kind: "power" as const })),
+    ],
     itemsPageDate,
     overrides: overrideRefs(overrides),
   });

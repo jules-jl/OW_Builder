@@ -3135,26 +3135,6 @@
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_D.Va_Mastermind's_Mitigator.png"
     },
     {
-      "id": "d-va-busan-blaster",
-      "name": "Busan Blaster",
-      "hero": "d-va",
-      "category": "ability",
-      "rarity": "epic",
-      "cost": 9000,
-      "buffs": [
-        {
-          "stat": "armor",
-          "label": "Armor",
-          "value": 50,
-          "unit": "flat"
-        }
-      ],
-      "description": "Ability: Use [Secondary Fire] while de-meched to fire an explosive shot that deals up to 60 damage and grants 25% Attack Speed for 2s.\n(3s Cooldown).",
-      "details": "* Projectile pierces enemies and most deployables, but not barriers or terrain-like deployables.\n** Explosion only occurs when the projectile collides with terrain. Hitting a barrier or terrain-like deployable consumes the projectile without causing the explosion.",
-      "affectedAbility": "Light Gun",
-      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_D.Va_Busan_Blaster.png"
-    },
-    {
       "id": "d-va-onslaught-ordinance",
       "name": "Onslaught Ordinance",
       "hero": "d-va",
@@ -3172,32 +3152,6 @@
       "description": "The quantity and duration of [Micro Missiles] is increased by 20%.",
       "affectedAbility": "Micro Missiles",
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_D.Va_Onslaught_Ordinance.png"
-    },
-    {
-      "id": "d-va-dae-hyun-s-detonator",
-      "name": "Dae-Hyun's Detonator",
-      "hero": "d-va",
-      "category": "ability",
-      "rarity": "epic",
-      "cost": 9000,
-      "buffs": [
-        {
-          "stat": "armor",
-          "label": "Armor",
-          "value": 25,
-          "unit": "flat"
-        },
-        {
-          "stat": "startingUltimateCharge",
-          "label": "Starting Ultimate Charge",
-          "value": 95,
-          "unit": "percent"
-        }
-      ],
-      "description": "If your [Mech] detonates while mid-air you win the round.",
-      "details": "* Danger warning sign is shown to the enemies if they are within the blast radius.",
-      "affectedAbility": "Self-Destruct",
-      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_D.Va_Dae-hyun's_Detonator.png"
     },
     {
       "id": "d-va-refraction-armor",
@@ -6246,24 +6200,6 @@
       ],
       "description": "Deal 10% more damage to enemies farther than 12m away.",
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Orisa_Enhanced_Target_Sensors.png"
-    },
-    {
-      "id": "orisa-or-15-escalator",
-      "name": "OR-15 Escalator",
-      "hero": "orisa",
-      "category": "weapon",
-      "rarity": "epic",
-      "cost": 10000,
-      "buffs": [
-        {
-          "stat": "weaponPower",
-          "label": "Weapon Power",
-          "value": 10,
-          "unit": "percent"
-        }
-      ],
-      "description": "Gain Weapon Power based on your [Heat], up to 40% Weapon Power.",
-      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Orisa_Optimized_Energy.png"
     },
     {
       "id": "orisa-electro-lights",
@@ -9480,6 +9416,195 @@
       "description": "Allies affected by [Harmony Orb] take 10% reduced Ability Damage.",
       "affectedAbility": "Orb of Harmony",
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Zenyatta_Teacher's_Totem.png"
+    },
+    {
+      "id": "d-va-nano-cola-nitrous",
+      "name": "Nano Cola™ Nitrous",
+      "hero": "d-va",
+      "category": "weapon",
+      "rarity": "rare",
+      "cost": 5000,
+      "buffs": [
+        {
+          "stat": "health",
+          "label": "Health",
+          "value": 25,
+          "unit": "flat"
+        },
+        {
+          "stat": "weaponPower",
+          "label": "Weapon Power",
+          "value": 5,
+          "unit": "percent"
+        }
+      ],
+      "description": "While ejected from your [Mech], gain 20% Move Speed, 10% Attack Speed, and 50% Max Ammo."
+    },
+    {
+      "id": "d-va-matrix-empowerment",
+      "name": "Matrix Empowerment",
+      "hero": "d-va",
+      "category": "weapon",
+      "rarity": "epic",
+      "cost": 10000,
+      "buffs": [
+        {
+          "stat": "attackSpeed",
+          "label": "Attack Speed",
+          "value": 10,
+          "unit": "percent"
+        }
+      ],
+      "description": "When you mitigate 150 damage with [Defense Matrix], deal 20% increased Weapon Damage for 3s.",
+      "affectedAbility": "Defense Matrix"
+    },
+    {
+      "id": "d-va-robo-bowling",
+      "name": "Robo-Bowling",
+      "hero": "d-va",
+      "category": "ability",
+      "rarity": "epic",
+      "cost": 10000,
+      "buffs": [
+        {
+          "stat": "armor",
+          "label": "Armor",
+          "value": 25,
+          "unit": "flat"
+        },
+        {
+          "stat": "abilityPower",
+          "label": "Ability Power",
+          "value": 15,
+          "unit": "percent"
+        }
+      ],
+      "description": "During [Self-Destruct], [Boosters] move 50% faster, deal 300% bonus damage, and knock up enemies.",
+      "affectedAbility": "Self-Destruct"
+    },
+    {
+      "id": "d-va-d-mon-s-detonator",
+      "name": "D.Mon's Detonator",
+      "hero": "d-va",
+      "category": "ability",
+      "rarity": "epic",
+      "cost": 9000,
+      "buffs": [
+        {
+          "stat": "armor",
+          "label": "Armor",
+          "value": 25,
+          "unit": "flat"
+        },
+        {
+          "stat": "startingUltimateCharge",
+          "label": "Starting Ultimate Charge",
+          "value": 15,
+          "unit": "percent"
+        }
+      ],
+      "description": "During [Self-Destruct], if your [Mech] detonates while mid-air or deals [Boosters] damage, [Self-Destruct] explodes 100% larger and causes enemies to take 50% more damage for 5s.",
+      "affectedAbility": "Self-Destruct"
+    },
+    {
+      "id": "d-va-meka-exo-suit",
+      "name": "MEKA Exo Suit",
+      "hero": "d-va",
+      "category": "survival",
+      "rarity": "epic",
+      "cost": 9000,
+      "buffs": [
+        {
+          "stat": "armor",
+          "label": "Armor",
+          "value": 50,
+          "unit": "flat"
+        }
+      ],
+      "description": "While ejected from your [Mech], hold [Jump] to fly and hold [Secondary Fire] to fire an explosive shot that deals up to 80 damage and slows enemies by 30% for 3s."
+    },
+    {
+      "id": "junkrat-bingo",
+      "name": "Bingo",
+      "hero": "junkrat",
+      "category": "weapon",
+      "rarity": "epic",
+      "cost": 11000,
+      "buffs": [
+        {
+          "stat": "weaponPower",
+          "label": "Weapon Power",
+          "value": 10,
+          "unit": "percent"
+        }
+      ],
+      "description": "[Frag Launcher] Direct Hits without bouncing reduce cooldown of all abilities by 20%.",
+      "affectedAbility": "Frag Launcher"
+    },
+    {
+      "id": "wuyang-hydration-break",
+      "name": "Hydration Break",
+      "hero": "wuyang",
+      "category": "survival",
+      "rarity": "epic",
+      "cost": 9000,
+      "buffs": [
+        {
+          "stat": "shields",
+          "label": "Shields",
+          "value": 50,
+          "unit": "flat"
+        }
+      ],
+      "description": "When you use [Rushing Torrent], place Passive [Restorative Stream] on yourself with 25% reduced healing.",
+      "affectedAbility": "Rushing Torrent"
+    },
+    {
+      "id": "orisa-core-cooling",
+      "name": "Core Cooling",
+      "hero": "orisa",
+      "category": "weapon",
+      "rarity": "epic",
+      "cost": 10000,
+      "buffs": [
+        {
+          "stat": "weaponLifesteal",
+          "label": "Weapon Lifesteal",
+          "value": 15,
+          "unit": "percent"
+        }
+      ],
+      "description": "While [Fortify] is active, reduce [Heat] generated by 90% and gain 15% Attack Speed.",
+      "affectedAbility": "Fortify"
+    },
+    {
+      "id": "ultimate-e-m-p",
+      "name": "Ultimate E.M.P",
+      "hero": null,
+      "category": "ability",
+      "rarity": "epic",
+      "cost": 9000,
+      "buffs": [
+        {
+          "stat": "health",
+          "label": "Health",
+          "value": 25,
+          "unit": "flat"
+        },
+        {
+          "stat": "attackSpeed",
+          "label": "Attack Speed",
+          "value": 5,
+          "unit": "percent"
+        },
+        {
+          "stat": "cooldownReduction",
+          "label": "Cooldown Reduction",
+          "value": 5,
+          "unit": "percent"
+        }
+      ],
+      "description": "After spending your Ultimate Charge, for 3s your damage applies 100% Healing Reduction for 5s."
     }
   ]
 }
