@@ -1,0 +1,4293 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-08T21:36:24.466Z",
+    "source": "https://overwatch.fandom.com/wiki/Stadium",
+    "license": "CC BY-SA 3.0 — Overwatch Wiki contributors (overwatch.fandom.com)",
+    "revisions": {
+      "Stadium/Items": 379867,
+      "Ana/Stadium": 379515,
+      "Ashe/Stadium": 379504,
+      "Brigitte/Stadium": 379523,
+      "Cassidy/Stadium": 379843,
+      "D.Va/Stadium": 380582,
+      "Doomfist/Stadium": 379497,
+      "Freja/Stadium": 379709,
+      "Genji/Stadium": 380050,
+      "Hazard/Stadium": 379498,
+      "Jetpack Cat/Stadium": 379938,
+      "Junker Queen/Stadium": 379866,
+      "Junkrat/Stadium": 379508,
+      "Juno/Stadium": 379519,
+      "Kiriko/Stadium": 381071,
+      "Lúcio/Stadium": 379524,
+      "Mei/Stadium": 379509,
+      "Mercy/Stadium": 380374,
+      "Moira/Stadium": 379527,
+      "Orisa/Stadium": 379104,
+      "Pharah/Stadium": 379510,
+      "Reaper/Stadium": 379511,
+      "Reinhardt/Stadium": 379521,
+      "Sigma/Stadium": 379520,
+      "Sojourn/Stadium": 376553,
+      "Soldier: 76/Stadium": 379512,
+      "Torbjörn/Stadium": 379513,
+      "Tracer/Stadium": 380375,
+      "Vendetta/Stadium": 379846,
+      "Winston/Stadium": 379494,
+      "Wuyang/Stadium": 379587,
+      "Zarya/Stadium": 379495,
+      "Zenyatta/Stadium": 379530
+    }
+  },
+  "heroes": [
+    {
+      "id": "ana",
+      "name": "Ana",
+      "wikiPage": "Ana/Stadium",
+      "lastPatchDate": "2026-06-25",
+      "statInteractions": [
+        {
+          "ability": "Biotic Rifle",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Zoom (ADS)",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Sleep Dart",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Biotic Grenade",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Nano Boost",
+          "stats": [
+            "abilityPower"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Battlefield Medic",
+          "description": "Use your arsenal of abilities to heal and protect your allies with Ability Power.",
+          "powers": [
+            "ana-fountain-of-soothe",
+            "ana-nanonade",
+            "ana-home-remedy",
+            "ana-venomous"
+          ],
+          "early": [
+            "power-playbook",
+            "compensator",
+            "first-aid-kit",
+            "ana-i-v-drip"
+          ],
+          "late": [
+            "ana-cluster-core",
+            "sonic-recharger",
+            "gadget-maximizer",
+            "jet-skates"
+          ],
+          "flex": [
+            "refresher",
+            "catalytic-crystal",
+            "three-tap-tommygun",
+            "ana-dash-boots"
+          ]
+        },
+        {
+          "name": "No Scopes, No Problem",
+          "description": "Rush in with your team, swiftly taking down enemies and healing your allies with quick unscoped shots.",
+          "powers": [
+            "ana-no-scope-needed",
+            "ana-nanonade",
+            "ana-falconer",
+            "ana-fountain-of-soothe"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "winning-attitude",
+            "ana-potent-projectiles"
+          ],
+          "late": [
+            "advanced-nanobiotics",
+            "ana-dash-boots",
+            "amari-s-antidote",
+            "commander-s-clip"
+          ],
+          "flex": [
+            "super-serum",
+            "booster-jets",
+            "ana-unscoped-resources",
+            "nebula-conduit"
+          ]
+        },
+        {
+          "name": "Veteran Sniper",
+          "description": "Aim down sights and snipe foes and allies with Weapon Power enhanced shots from the backline!",
+          "powers": [
+            "ana-pinpoint-prescription",
+            "ana-artsy-dartsy",
+            "ana-my-turn",
+            "ana-our-turn"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "winning-attitude",
+            "junker-whatchamajig"
+          ],
+          "late": [
+            "talon-modification-module",
+            "ana-quick-scope",
+            "amari-s-antidote",
+            "eye-of-the-spider"
+          ],
+          "flex": [
+            "ana-tactical-rifle",
+            "the-closer",
+            "volskaya-ordnance",
+            "nebula-conduit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ashe",
+      "name": "Ashe",
+      "wikiPage": "Ashe/Stadium",
+      "lastPatchDate": "2026-06-16",
+      "statInteractions": [
+        {
+          "ability": "The Viper",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Take Aim (ADS)",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Coach Gun",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Dynamite",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "B.O.B.",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Hot Dynamite",
+          "description": "Burn the world down with Dynamites upgraded by Ability Power.",
+          "powers": [
+            "ashe-controlled-boom",
+            "ashe-out-with-a-bang",
+            "ashe-stacked-sticks",
+            "ashe-my-business-my-rules"
+          ],
+          "early": [
+            "power-playbook",
+            "shady-spectacles",
+            "first-aid-kit",
+            "ashe-furnace-fuel"
+          ],
+          "late": [
+            "multi-tool",
+            "energized-bracers",
+            "ashe-incendiary-blastpaper",
+            "ashe-infrared-lenses"
+          ],
+          "flex": [
+            "refresher",
+            "ashe-firestarter",
+            "cybervenom",
+            "iridescent-iris"
+          ]
+        },
+        {
+          "name": "Full Bore",
+          "description": "With Weapon Power and Ammo aplenty, The Viper bites badder than ever. If that don't do the trick, finish with this suped up Coach Gun's killer kick.",
+          "powers": [
+            "ashe-calamity",
+            "ashe-what-in-tarnation",
+            "ashe-double-barreled",
+            "ashe-reload-therapy"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "first-aid-kit",
+            "ashe-greased-loader"
+          ],
+          "late": [
+            "ashe-maxed-mag",
+            "ashe-silver-spurs",
+            "stockpile",
+            "the-closer"
+          ],
+          "flex": [
+            "eye-of-the-spider",
+            "ashe-build-a-blast-buckshot",
+            "commander-s-clip",
+            "volskaya-ordnance"
+          ]
+        },
+        {
+          "name": "B.O.B. Operator",
+          "description": "Have B.O.B. and Dynamites handle your dirty work, and imbue them with Ability Power!",
+          "powers": [
+            "ashe-b-o-b-jr",
+            "ashe-pinb-o-b",
+            "ashe-out-with-a-bang",
+            "ashe-my-business-my-rules"
+          ],
+          "early": [
+            "power-playbook",
+            "shady-spectacles",
+            "first-aid-kit",
+            "ashe-silver-lighter"
+          ],
+          "late": [
+            "ashe-silver-spurs",
+            "nano-cola",
+            "catalytic-crystal",
+            "ashe-infrared-lenses"
+          ],
+          "flex": [
+            "necrotic-repellant",
+            "ashe-b-o-b-wire-defense",
+            "ashe-firestarter",
+            "phantasmic-flux"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brigitte",
+      "name": "Brigitte",
+      "wikiPage": "Brigitte/Stadium",
+      "lastPatchDate": "2026-06-16",
+      "statInteractions": [
+        {
+          "ability": "Rocket Flail",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "weaponLifesteal",
+            "meleeDamage"
+          ]
+        },
+        {
+          "ability": "Shield Bash",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Barrier Shield",
+          "stats": []
+        },
+        {
+          "ability": "Whip Shot",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Repair Pack",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Rally",
+          "stats": [
+            "abilityPower"
+          ]
+        },
+        {
+          "ability": "Inspire",
+          "stats": [
+            "abilityPower"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Crusader of retribution",
+          "description": "Sustain in the midst of battle with your Flail sharpened by Weapon Power!",
+          "powers": [
+            "brigitte-whirlwhip",
+            "brigitte-righteous-cleave",
+            "brigitte-burst-aid",
+            "brigitte-aura-farming"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "feathered-soles",
+            "gloomgauntlet"
+          ],
+          "late": [
+            "brigitte-omni-boots",
+            "jet-skates",
+            "phantasmic-flux",
+            "brigitte-nullifier-neuroworks"
+          ],
+          "flex": [
+            "kitsune-charm",
+            "overdrive-core",
+            "weapon-jammer",
+            "ogundimu-reduction-field"
+          ]
+        },
+        {
+          "name": "Lash and bash",
+          "description": "Condemn your enemies with long range Whip Shots, hardened with Ability Power!",
+          "powers": [
+            "brigitte-god-ray",
+            "brigitte-maces-to-faces",
+            "brigitte-skoldkastning",
+            "brigitte-packstacker"
+          ],
+          "early": [
+            "power-playbook",
+            "weapon-grease",
+            "first-aid-kit",
+            "brigitte-chain-extender"
+          ],
+          "late": [
+            "nano-cola",
+            "lumerico-fusion-drive",
+            "sonic-recharger",
+            "iridescent-iris"
+          ],
+          "flex": [
+            "refresher",
+            "brigitte-scavenged-steel",
+            "cybervenom",
+            "liquid-nitrogen"
+          ]
+        },
+        {
+          "name": "First responder",
+          "description": "Manage your Ability Power empowered Repair Packs across many allies!",
+          "powers": [
+            "brigitte-packstacker",
+            "brigitte-optimizer",
+            "brigitte-skoldkastning",
+            "brigitte-aura-farming"
+          ],
+          "early": [
+            "power-playbook",
+            "weapon-grease",
+            "first-aid-kit",
+            "brigitte-mitzi-s-medicine"
+          ],
+          "late": [
+            "brigitte-haste-paste",
+            "ironclad-exhaust-ports",
+            "lumerico-fusion-drive",
+            "brigitte-nullifier-neuroworks"
+          ],
+          "flex": [
+            "necrotic-repellant",
+            "sonic-recharger",
+            "cybervenom",
+            "divine-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cassidy",
+      "name": "Cassidy",
+      "wikiPage": "Cassidy/Stadium",
+      "lastPatchDate": "2026-07-14",
+      "statInteractions": [
+        {
+          "ability": "Peacekeeper",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Fan the Hammer",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Combat Roll",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Flashbang",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Deadeye",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Vigilante Gunslinger",
+          "description": "Duel the enemy with precise Revolver shots and sustained self-healing, enhanced with Weapon Power.",
+          "powers": [
+            "cassidy-quick-draw",
+            "cassidy-dead-man-walkin",
+            "cassidy-silver-bullet",
+            "cassidy-bullseye"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "armored-vest",
+            "talon-modification-module"
+          ],
+          "late": [
+            "technoleech",
+            "eye-of-the-spider",
+            "phantasmic-flux",
+            "vanadium-injection"
+          ],
+          "flex": [
+            "jet-skates",
+            "volskaya-ordnance",
+            "cassidy-frankie-s-fixer",
+            "nebula-conduit"
+          ]
+        },
+        {
+          "name": "What Time Is It?",
+          "description": "Showdown with your enemies with empowered Deadeyes, enabled by Flashbang and Ability Power!",
+          "powers": [
+            "cassidy-easy-rider",
+            "cassidy-it-s-twelve-o-clock-somewhere",
+            "cassidy-hot-potato",
+            "cassidy-think-flasht"
+          ],
+          "early": [
+            "power-playbook",
+            "winning-attitude",
+            "charged-plating",
+            "junker-whatchamajig"
+          ],
+          "late": [
+            "cassidy-streamlined-poncho",
+            "cassidy-snake-bite",
+            "cassidy-improvised-dynamite",
+            "champion-s-kit"
+          ],
+          "flex": [
+            "cassidy-wanted-poster",
+            "catalytic-crystal",
+            "cybervenom",
+            "martian-mender"
+          ]
+        },
+        {
+          "name": "Bullet Train",
+          "description": "When enemies rush in, mow them down with Fan the Hammer powered by Weapon Power to deter them.",
+          "powers": [
+            "cassidy-barrage-blastin",
+            "cassidy-gunslinger-grit",
+            "cassidy-buck-wild",
+            "cassidy-bullseye"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "ammo-reserves",
+            "stockpile"
+          ],
+          "late": [
+            "commander-s-clip",
+            "vanadium-injection",
+            "cassidy-quickload-chamber",
+            "phantasmic-flux"
+          ],
+          "flex": [
+            "refresher",
+            "three-tap-tommygun",
+            "nebula-conduit",
+            "the-closer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-va",
+      "name": "D.Va",
+      "wikiPage": "D.Va/Stadium",
+      "lastPatchDate": "2026-06-16",
+      "statInteractions": [
+        {
+          "ability": "Fusion Cannons",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "weaponLifesteal"
+          ]
+        },
+        {
+          "ability": "Light Gun",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Boosters",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Micro Missiles",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Self-Destruct",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Call Mech",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Tokki Rush",
+          "description": "Rush in, disrupt from above! Mobilize Tokki and land on enemies to show them who's boss.",
+          "powers": [
+            "d-va-meka-punch",
+            "d-va-tokki-slam",
+            "d-va-ignition-burst",
+            "d-va-express-detonation"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "armored-vest",
+            "vital-e-tee"
+          ],
+          "late": [
+            "meka-z-series",
+            "gloomgauntlet",
+            "lumerico-fusion-drive",
+            "ogundimu-reduction-field"
+          ],
+          "flex": [
+            "d-va-plot-armor",
+            "kitsune-charm",
+            "weapon-jammer",
+            "d-va-dae-hyun-s-detonator"
+          ]
+        },
+        {
+          "name": "Ballistics Expert",
+          "description": "Upgrade your Mech's offensive capabilities to assault your enemies from a distance with Ability Power!",
+          "powers": [
+            "d-va-legendary-loadout",
+            "d-va-overstocked",
+            "d-va-countermeasures",
+            "d-va-stat-boost"
+          ],
+          "early": [
+            "power-playbook",
+            "shady-spectacles",
+            "armored-vest",
+            "energized-bracers"
+          ],
+          "late": [
+            "d-va-mastermind-s-mitigator",
+            "nano-cola",
+            "d-va-onslaught-ordinance",
+            "iridescent-iris"
+          ],
+          "flex": [
+            "necrotic-repellant",
+            "champion-s-kit",
+            "lumerico-fusion-drive",
+            "cybervenom"
+          ]
+        },
+        {
+          "name": "Protector Pilot",
+          "description": "Defend and protect with an empowered Defense Matrix!",
+          "powers": [
+            "d-va-focused-fusion",
+            "d-va-multi-task-mod",
+            "d-va-facetanking",
+            "d-va-stat-boost"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "armored-vest",
+            "d-va-solo-spec"
+          ],
+          "late": [
+            "icy-coolant",
+            "talon-modification-module",
+            "phantasmic-flux",
+            "d-va-singijeon-s-pulse-plating"
+          ],
+          "flex": [
+            "super-serum",
+            "hardlight-accelerator",
+            "el-sa-ka-suppressor",
+            "the-closer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "doomfist",
+      "name": "Doomfist",
+      "wikiPage": "Doomfist/Stadium",
+      "lastPatchDate": "2026-06-16",
+      "statInteractions": [
+        {
+          "ability": "Hand Cannon",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Rocket Punch",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Seismic Slam",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Power Block",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Meteor Strike",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "The Best Defense...",
+          "stats": []
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Big Slam Alert",
+          "description": "Slam on your enemies from the skies with earthshattering shockwaves fueled by Ability Power.",
+          "powers": [
+            "doomfist-aftershock",
+            "doomfist-slam-wham",
+            "doomfist-seismic-rally",
+            "doomfist-jetforce-jab"
+          ],
+          "early": [
+            "power-playbook",
+            "compensator",
+            "siphon-gloves",
+            "doomfist-chasm-crusher"
+          ],
+          "late": [
+            "multi-tool",
+            "cybervenom",
+            "iridescent-iris",
+            "lumerico-fusion-drive"
+          ],
+          "flex": [
+            "refresher",
+            "doomfist-power-matrix",
+            "liquid-nitrogen",
+            "divine-intervention"
+          ]
+        },
+        {
+          "name": "Many Punch Man",
+          "description": "Overwhelm your enemies with a flurry of punches mixed with the iconic Uppercut, enhanced with Weapon Power.",
+          "powers": [
+            "doomfist-rising-uppercut",
+            "doomfist-jab-cross",
+            "doomfist-the-bestest-defense",
+            "doomfist-helping-hand"
+          ],
+          "early": [
+            "weapon-grease",
+            "compensator",
+            "siphon-gloves",
+            "doomfist-loaded-knuckles"
+          ],
+          "late": [
+            "gloomgauntlet",
+            "phantasmic-flux",
+            "ogundimu-reduction-field",
+            "nebula-conduit"
+          ],
+          "flex": [
+            "doomfist-dual-layer-dampener",
+            "cushioned-padding",
+            "kitsune-charm",
+            "doomfist-power-matrix"
+          ]
+        },
+        {
+          "name": "Hopefist",
+          "description": "Be the ultimate team player by healing your allies and protecting them with overhealth.",
+          "powers": [
+            "doomfist-block-party",
+            "doomfist-seismic-rally",
+            "doomfist-helping-hand",
+            "doomfist-asteroid-smash"
+          ],
+          "early": [
+            "power-playbook",
+            "compensator",
+            "first-aid-kit",
+            "ironclad-exhaust-ports"
+          ],
+          "late": [
+            "doomfist-zoomfist",
+            "doomfist-power-matrix",
+            "martian-mender",
+            "doomfist-friendly-fissure"
+          ],
+          "flex": [
+            "kitsune-charm",
+            "overdrive-core",
+            "divine-intervention",
+            "ogundimu-reduction-field"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freja",
+      "name": "Freja",
+      "wikiPage": "Freja/Stadium",
+      "lastPatchDate": "2026-06-25",
+      "statInteractions": [
+        {
+          "ability": "Revdraw Crossbow",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Take Aim",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Quick Dash",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Updraft",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Bola Shot",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Stormbringer",
+          "description": "Harness the power of the winds to disrupt your enemy and deal AoE Ability Power damage.",
+          "powers": [
+            "freja-lille-f-lde",
+            "freja-so-cooked",
+            "freja-mighty-gust",
+            "freja-redux"
+          ],
+          "early": [
+            "compensator",
+            "power-playbook",
+            "armored-vest",
+            "ironclad-exhaust-ports"
+          ],
+          "late": [
+            "freja-tourniquet",
+            "mark-of-the-kitsune",
+            "three-tap-tommygun",
+            "lumerico-fusion-drive"
+          ],
+          "flex": [
+            "cybervenom",
+            "liquid-nitrogen",
+            "sonic-recharger"
+          ]
+        },
+        {
+          "name": "Hired Assassin",
+          "description": "Dispatch wanted targets with lethal and precise Weapon Power combos.",
+          "powers": [
+            "freja-seekerpoint",
+            "freja-seismic-shot",
+            "freja-thread-the-needle",
+            "freja-cyclone"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "armored-vest",
+            "talon-modification-module"
+          ],
+          "late": [
+            "freja-tourniquet",
+            "freja-portable-zipline",
+            "hardlight-accelerator",
+            "eye-of-the-spider"
+          ],
+          "flex": [
+            "freja-hunter-s-mark",
+            "overdrive-core",
+            "volskaya-ordnance",
+            "salvaged-slugs"
+          ]
+        },
+        {
+          "name": "Nærkampsexpert",
+          "description": "Quick Dash in close to dispatch your foes with self-healing, rapid fire bolts.",
+          "powers": [
+            "freja-deep-pockets",
+            "freja-forager",
+            "freja-volley-a-deux",
+            "freja-seekerpoint"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "armored-vest",
+            "freja-slipstream-scarf"
+          ],
+          "late": [
+            "phantasmic-flux",
+            "commander-s-clip",
+            "freja-portable-zipline",
+            "weapon-jammer"
+          ],
+          "flex": [
+            "freja-hunter-s-mark",
+            "super-serum",
+            "overdrive-core",
+            "el-sa-ka-suppressor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "genji",
+      "name": "Genji",
+      "wikiPage": "Genji/Stadium",
+      "lastPatchDate": "2026-06-25",
+      "statInteractions": [
+        {
+          "ability": "Shuriken",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Shuriken Alt Fire",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Swift Strike",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Deflect",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Dragonblade",
+          "stats": [
+            "weaponPower",
+            "abilityPower",
+            "attackSpeed",
+            "weaponLifesteal",
+            "abilityLifesteal",
+            "meleeDamage"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Dashing Ninja",
+          "description": "Finish off foes by setting up powerful Swift Strikes, using Ability Power and Shurikens.",
+          "powers": [
+            "genji-wyrm-s-maw",
+            "genji-laceration",
+            "genji-hanamura-healing",
+            "genji-spirit-of-sojiro"
+          ],
+          "early": [
+            "power-playbook",
+            "compensator",
+            "winning-attitude",
+            "custom-stock"
+          ],
+          "late": [
+            "energized-bracers",
+            "genji-dragon-strike",
+            "genji-clean-sweep",
+            "phantasmic-flux"
+          ],
+          "flex": [
+            "genji-anti-beam-coating",
+            "jet-skates",
+            "three-tap-tommygun",
+            "cybervenom"
+          ]
+        },
+        {
+          "name": "The Blade",
+          "description": "Slice down your opponents with your Dragonblade. Sustain yourself in close range combat with critical backstab Quick Melees.",
+          "powers": [
+            "genji-hidden-blade",
+            "genji-iaido-strike",
+            "genji-dragon-s-breath",
+            "genji-hanamura-healing"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "siphon-gloves",
+            "genji-ninja-soles"
+          ],
+          "late": [
+            "vital-e-tee",
+            "talon-modification-module",
+            "gloomgauntlet",
+            "genji-ambusher-optics"
+          ],
+          "flex": [
+            "jet-skates",
+            "phantasmic-flux",
+            "genji-transference-delta",
+            "genji-enduring-edge"
+          ]
+        },
+        {
+          "name": "Shurikenjutsu",
+          "description": "Keep up the pressure by throwing tons of extra Shurikens with rapid Attack Speed and Weapon Power.",
+          "powers": [
+            "genji-sacred-shuriken",
+            "genji-cybernetic-speed",
+            "genji-hashimoto-s-bane",
+            "genji-forged-under-fire"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "siphon-gloves",
+            "shieldbuster"
+          ],
+          "late": [
+            "stockpile",
+            "genji-spiked-grip",
+            "eye-of-the-spider",
+            "genji-swift-loader"
+          ],
+          "flex": [
+            "super-serum",
+            "volskaya-ordnance",
+            "salvaged-slugs",
+            "el-sa-ka-suppressor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hazard",
+      "name": "Hazard",
+      "wikiPage": "Hazard/Stadium",
+      "lastPatchDate": "2026-06-25",
+      "statInteractions": [
+        {
+          "ability": "Bonespur",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "weaponLifesteal",
+            "maxAmmo",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Spike Guard",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Violent Leap",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Jagged Wall",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Downpour",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Double Fire",
+          "description": "Leap in and blast away from your Bonespur. Weapon Power build with high mobility.",
+          "powers": [
+            "hazard-barbed-shot",
+            "hazard-bonerot",
+            "hazard-twin-fang",
+            "hazard-juiced"
+          ],
+          "early": [
+            "compensator",
+            "plasma-converter",
+            "siphon-gloves",
+            "talon-modification-module"
+          ],
+          "late": [
+            "technoleech",
+            "hazard-calcium-efficiency",
+            "hazard-sharpsurge",
+            "eye-of-the-spider"
+          ],
+          "flex": [
+            "kitsune-charm",
+            "hazard-spine-protector",
+            "el-sa-ka-suppressor",
+            "hazard-susannah-s-support"
+          ]
+        },
+        {
+          "name": "Wall of Pain",
+          "description": "Build large walls with extra area and knockback damage, strengthened by Ability Power.",
+          "powers": [
+            "hazard-off-the-wall",
+            "hazard-fortress",
+            "hazard-juiced",
+            "hazard-bunny-hop"
+          ],
+          "early": [
+            "compensator",
+            "power-playbook",
+            "siphon-gloves",
+            "hazard-home-turf"
+          ],
+          "late": [
+            "nano-cola",
+            "multi-tool",
+            "hazard-phreak-foil",
+            "hazard-susannah-s-support"
+          ],
+          "flex": [
+            "refresher",
+            "iridescent-iris",
+            "superflexor",
+            "lumerico-fusion-drive"
+          ]
+        },
+        {
+          "name": "Needle Business",
+          "description": "Become a walking cactus of doom, shred anything that gets close, and sharpen your spikes with Ability Power.",
+          "powers": [
+            "hazard-boomslang-s-blaster",
+            "hazard-woof-woof",
+            "hazard-needle-storm",
+            "hazard-off-the-wall"
+          ],
+          "early": [
+            "power-playbook",
+            "shady-spectacles",
+            "siphon-gloves",
+            "nano-cola"
+          ],
+          "late": [
+            "energized-bracers",
+            "phantasmic-flux",
+            "champion-s-kit",
+            "hazard-phreak-foil"
+          ],
+          "flex": [
+            "kitsune-charm",
+            "liquid-nitrogen",
+            "cybervenom",
+            "hazard-touch-up-s-touch-up"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jetpack-cat",
+      "name": "Jetpack Cat",
+      "wikiPage": "Jetpack Cat/Stadium",
+      "lastPatchDate": "2026-06-16",
+      "statInteractions": [
+        {
+          "ability": "Biotic Pawjectiles",
+          "stats": [
+            "weaponPower",
+            "weaponLifesteal",
+            "attackSpeed",
+            "maxAmmo",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Frenetic Flight",
+          "stats": []
+        },
+        {
+          "ability": "Lifeline",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Purr",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Catnapper",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [
+        {
+          "name": "Unstable Propulsion",
+          "description": "Gains 20% less Health, Armor, and Shields from items and cash."
+        }
+      ],
+      "exampleBuilds": []
+    },
+    {
+      "id": "junker-queen",
+      "name": "Junker Queen",
+      "wikiPage": "Junker Queen/Stadium",
+      "lastPatchDate": "2026-07-14",
+      "statInteractions": [
+        {
+          "ability": "Scattergun",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Jagged Blade",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Commanding Shout",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Carnage",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Rampage",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Wasteland Berserker",
+          "description": "Leap into the fray, bursting and sustaining with tons of Carnages sharpened with Ability Power!",
+          "powers": [
+            "junker-queen-chop-chop",
+            "junker-queen-soaring-stone",
+            "junker-queen-reckoner-s-roar",
+            "junker-queen-bloodcrazed"
+          ],
+          "early": [
+            "power-playbook",
+            "shady-spectacles",
+            "siphon-gloves",
+            "nano-cola"
+          ],
+          "late": [
+            "energized-bracers",
+            "multi-tool",
+            "champion-s-kit",
+            "junker-queen-scav-scraps"
+          ],
+          "flex": [
+            "kitsune-charm",
+            "junker-queen-thick-skull",
+            "liquid-nitrogen",
+            "lumerico-fusion-drive"
+          ]
+        },
+        {
+          "name": "Shrapnel Shotgunner",
+          "description": "Inflict deep wounds and tons of damage at close range with your Weapon Power enhanced Shotgun.",
+          "powers": [
+            "junker-queen-royal-bullets",
+            "junker-queen-twist-the-knife",
+            "junker-queen-thrill-of-battle",
+            "junker-queen-bow-down"
+          ],
+          "early": [
+            "compensator",
+            "plasma-converter",
+            "armored-vest",
+            "technoleech"
+          ],
+          "late": [
+            "junker-queen-monarch-s-decree",
+            "talon-modification-module",
+            "junker-queen-bloodhound-mask",
+            "junker-queen-shred-and-lead"
+          ],
+          "flex": [
+            "jet-skates",
+            "the-closer",
+            "booster-jets",
+            "nebula-conduit"
+          ]
+        },
+        {
+          "name": "Throw and Pull",
+          "description": "Land the powerful Knife and pull the enemy to you, feeding the enemy to your team. Repeat.",
+          "powers": [
+            "junker-queen-blade-parade",
+            "junker-queen-merciless-magnetism",
+            "junker-queen-cut-em-gracie",
+            "junker-queen-let-s-go-win"
+          ],
+          "early": [
+            "power-playbook",
+            "shady-spectacles",
+            "siphon-gloves",
+            "nano-cola"
+          ],
+          "late": [
+            "energized-bracers",
+            "phantasmic-flux",
+            "junker-queen-booming-voice",
+            "champion-s-kit"
+          ],
+          "flex": [
+            "refresher",
+            "iridescent-iris",
+            "liquid-nitrogen",
+            "junker-queen-undying-loyalty"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "junkrat",
+      "name": "Junkrat",
+      "wikiPage": "Junkrat/Stadium",
+      "lastPatchDate": "2026-07-14",
+      "statInteractions": [
+        {
+          "ability": "Frag Launcher",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Concussion Mine",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Steel Trap",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "RIP-Tire",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Total Mayhem",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Mine Mayhem",
+          "description": "Sow chaos among your enemy, exploding into the backline, empowered by Ability Power!",
+          "powers": [
+            "junkrat-hop-boom",
+            "junkrat-rainin-lead",
+            "junkrat-slapnel",
+            "junkrat-rip-roll"
+          ],
+          "early": [
+            "compensator",
+            "power-playbook",
+            "siphon-gloves",
+            "junkrat-charged-chompas"
+          ],
+          "late": [
+            "junkrat-refreshing-radiation",
+            "lumerico-fusion-drive",
+            "junkrat-fawkes-funny-fuel"
+          ],
+          "flex": [
+            "junkrat-spiked-gloves",
+            "jet-skates",
+            "sonic-recharger",
+            "cybervenom"
+          ]
+        },
+        {
+          "name": "Relentless Grenadier",
+          "description": "Fire large amount of grenades, assaulting enemies from range with Weapon Power plated grenades!",
+          "powers": [
+            "junkrat-zip-grease",
+            "junkrat-hop-boom",
+            "junkrat-slapnel",
+            "junkrat-bango"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "first-aid-kit",
+            "talon-modification-module"
+          ],
+          "late": [
+            "icy-coolant",
+            "hardlight-accelerator",
+            "the-closer",
+            "weapon-jammer"
+          ],
+          "flex": [
+            "junkrat-spiked-gloves",
+            "super-serum",
+            "aerial-distresser",
+            "volskaya-ordnance"
+          ]
+        },
+        {
+          "name": "Scheming Trapper",
+          "description": "Provide utility for your team by trapping unsuspecting foes.",
+          "powers": [
+            "junkrat-double-trouble",
+            "junkrat-trap-ii-esquire",
+            "junkrat-slapnel",
+            "junkrat-successful-heist"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "first-aid-kit",
+            "junkrat-lithium-alloy"
+          ],
+          "late": [
+            "junkrat-thermal-traps",
+            "junkrat-rat-pack",
+            "lumerico-fusion-drive",
+            "iridescent-iris"
+          ],
+          "flex": [
+            "necrotic-repellant",
+            "divine-intervention",
+            "cybervenom",
+            "sonic-recharger"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juno",
+      "name": "Juno",
+      "wikiPage": "Juno/Stadium",
+      "lastPatchDate": "2026-07-14",
+      "statInteractions": [
+        {
+          "ability": "Mediblaster",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Pulsar Torpedoes",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Glide Boost",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Hyper Ring",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Orbital Ray",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Surgical Astronaut",
+          "description": "Place your Hyper Ring in advantageous positions and master your blaster with precise critical shots and Weapon Power!",
+          "powers": [
+            "juno-fission-chamber",
+            "juno-medimaster",
+            "juno-heal-formation",
+            "juno-marswalking"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "first-aid-kit",
+            "advanced-nanobiotics"
+          ],
+          "late": [
+            "talon-modification-module",
+            "juno-vantage-shot",
+            "juno-long-range-blaster",
+            "eye-of-the-spider"
+          ],
+          "flex": [
+            "the-closer",
+            "juno-pulse-spike",
+            "amari-s-antidote",
+            "nebula-conduit"
+          ]
+        },
+        {
+          "name": "Pulsars Inbound",
+          "description": "Blast torpedoes empowered by Ability Power all across the battlefield!",
+          "powers": [
+            "juno-pulsar-plus",
+            "juno-pulstar-destroyers",
+            "juno-medicinal-missiles",
+            "juno-stellar-focus"
+          ],
+          "early": [
+            "power-playbook",
+            "shady-spectacles",
+            "armored-vest",
+            "juno-lock-on-shield"
+          ],
+          "late": [
+            "nano-cola",
+            "juno-cosmic-coolant",
+            "iridescent-iris",
+            "catalytic-crystal"
+          ],
+          "flex": [
+            "refresher",
+            "juno-pulse-spike",
+            "reinforced-titanium",
+            "divine-intervention"
+          ]
+        },
+        {
+          "name": "Agressive Gliding",
+          "description": "Disrupt your enemies while gliding through the air.",
+          "powers": [
+            "juno-blink-boosts",
+            "juno-medicinal-missiles",
+            "juno-stellar-focus",
+            "juno-torpedo-glide"
+          ],
+          "early": [
+            "power-playbook",
+            "weapon-grease",
+            "first-aid-kit",
+            "ironclad-exhaust-ports"
+          ],
+          "late": [
+            "mark-of-the-kitsune",
+            "lumerico-fusion-drive",
+            "superflexor",
+            "three-tap-tommygun"
+          ],
+          "flex": [
+            "liquid-nitrogen",
+            "juno-boosted-rockets",
+            "juno-long-range-blaster",
+            "sundering-vial"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kiriko",
+      "name": "Kiriko",
+      "wikiPage": "Kiriko/Stadium",
+      "lastPatchDate": "2026-07-14",
+      "statInteractions": [
+        {
+          "ability": "Healing Ofuda",
+          "stats": [
+            "weaponPower",
+            "attackSpeed"
+          ]
+        },
+        {
+          "ability": "Kunai",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Swift Step",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Protection Suzu",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Kitsune Rush",
+          "stats": []
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Fox Power",
+          "description": "Use your abilities to save your allies and seal the victory with a powerful Ultimate, empowered with Ability Power.",
+          "powers": [
+            "kiriko-talisman-of-life",
+            "kiriko-donut-delivery",
+            "kiriko-cleansing-charge",
+            "kiriko-our-bikes"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "winning-attitude",
+            "junker-whatchamajig"
+          ],
+          "late": [
+            "kiriko-eye-of-the-yokai",
+            "nano-cola",
+            "sonic-recharger",
+            "lumerico-fusion-drive"
+          ],
+          "flex": [
+            "refresher",
+            "catalytic-crystal",
+            "kiriko-talisman-of-velocity",
+            "divine-intervention"
+          ]
+        },
+        {
+          "name": "Shrine Maiden",
+          "description": "Enhance Ofuda Healing through cloning techniques, increased targets, and Weapon Power!",
+          "powers": [
+            "kiriko-good-fortune",
+            "kiriko-self-care",
+            "kiriko-clone-conjuration"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "first-aid-kit",
+            "kiriko-teamwork-toolkit"
+          ],
+          "late": [
+            "talon-modification-module",
+            "kiriko-farsight-focus-sash",
+            "kiriko-spirit-s-guidance",
+            "amari-s-antidote"
+          ],
+          "flex": [
+            "the-closer",
+            "eye-of-the-spider",
+            "booster-jets",
+            "weapon-jammer"
+          ]
+        },
+        {
+          "name": "Kanezaka Kunoichi",
+          "description": "Assasinate unsuspecting foes with explosive Kunais sharpened with Weapon Power",
+          "powers": [
+            "kiriko-foxy-fireworks",
+            "kiriko-fleet-foot",
+            "kiriko-clone-conjuration",
+            "kiriko-keen-kunai"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "armored-vest",
+            "kiriko-cyclist-gloves"
+          ],
+          "late": [
+            "talon-modification-module",
+            "aftermarket-firing-pin",
+            "hardlight-accelerator",
+            "eye-of-the-spider"
+          ],
+          "flex": [
+            "super-serum",
+            "the-closer",
+            "volskaya-ordnance",
+            "booster-jets"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lucio",
+      "name": "Lúcio",
+      "wikiPage": "Lúcio/Stadium",
+      "lastPatchDate": "2026-07-14",
+      "statInteractions": [
+        {
+          "ability": "Sonic Amplifier",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Soundwave",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Crossfade",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Amp It Up",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Sound Barrier",
+          "stats": [
+            "abilityPower"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Super Booper",
+          "description": "Slam the enemy with lethal Soundwaves, booping them off ledges or into walls for massive Ability Power damage!",
+          "powers": [
+            "lucio-reverb",
+            "lucio-crowd-pleaser",
+            "lucio-fast-forward"
+          ],
+          "early": [
+            "power-playbook",
+            "compensator",
+            "aura-repellant",
+            "nano-cola"
+          ],
+          "late": [
+            "custom-stock",
+            "energized-bracers",
+            "lumerico-fusion-drive",
+            "lucio-nano-boop"
+          ],
+          "flex": [
+            "kitsune-charm",
+            "necrotic-repellant",
+            "sundering-vial",
+            "sonic-recharger"
+          ]
+        },
+        {
+          "name": "Speed Demon",
+          "description": "Farm highlight reel clips with your crazy mobility and surprising burst augmented by Weapon Power!",
+          "powers": [
+            "lucio-fast-forward",
+            "lucio-vivace",
+            "lucio-reverb"
+          ],
+          "early": [
+            "compensator",
+            "power-playbook",
+            "feathered-soles",
+            "lucio-speed-skates"
+          ],
+          "late": [
+            "jet-skates",
+            "mark-of-the-kitsune",
+            "three-tap-tommygun",
+            "lumerico-fusion-drive"
+          ],
+          "flex": [
+            "volskaya-ordnance",
+            "sundering-vial",
+            "overdrive-core",
+            "el-sa-ka-suppressor"
+          ]
+        },
+        {
+          "name": "Audio Medic",
+          "description": "Support your team to victory with mini Sound Barriers and tons of Healing, empowered by Ability Power!",
+          "powers": [
+            "lucio-radio-edit",
+            "lucio-beat-drop",
+            "lucio-megaphone",
+            "lucio-hip-hop"
+          ],
+          "early": [
+            "power-playbook",
+            "compensator",
+            "winning-attitude",
+            "lucio-num-1-single"
+          ],
+          "late": [
+            "nano-cola",
+            "lucio-airwaves",
+            "catalytic-crystal",
+            "lucio-all-out-auditiva"
+          ],
+          "flex": [
+            "refresher",
+            "kitsune-charm",
+            "sonic-recharger",
+            "cybervenom"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mei",
+      "name": "Mei",
+      "wikiPage": "Mei/Stadium",
+      "lastPatchDate": "2026-07-14",
+      "statInteractions": [
+        {
+          "ability": "Endothermic Blaster",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Icicle",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Cryo-Freeze",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Ice Wall",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Blizzard",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Get Iced",
+          "description": "Give them a taste of winter with extended chilling spray, upgraded with Weapon Power!",
+          "powers": [
+            "mei-extendothermics",
+            "mei-frost-armor",
+            "mei-deep-chills",
+            "mei-coulder"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "plasma-converter",
+            "aftermarket-firing-pin"
+          ],
+          "late": [
+            "weapon-jammer",
+            "booster-jets",
+            "super-serum",
+            "vanadium-injection"
+          ],
+          "flex": [
+            "mei-snowboot",
+            "codebreaker",
+            "volskaya-ordnance",
+            "nebula-conduit"
+          ]
+        },
+        {
+          "name": "Chilling Climatologist",
+          "description": "Become a rolling iceball and create mini Blizzards imbued with Ability Power to disrupt the enemy!",
+          "powers": [
+            "mei-coulder",
+            "mei-cryclone",
+            "mei-iceberg",
+            "mei-frost-nova"
+          ],
+          "early": [
+            "power-playbook",
+            "charged-plating",
+            "winning-attitude",
+            "mei-meicicle"
+          ],
+          "late": [
+            "multi-tool",
+            "nano-cola",
+            "mei-icy-veins",
+            "mei-sturdy-snowfort"
+          ],
+          "flex": [
+            "refresher",
+            "catalytic-crystal",
+            "cybervenom",
+            "liquid-nitrogen"
+          ]
+        },
+        {
+          "name": "Walled Off",
+          "description": "Wall your enemies to trap them and shoot icicles empowered by Weapon Power",
+          "powers": [
+            "mei-slowball",
+            "mei-snowball-flight",
+            "mei-iceberg",
+            "mei-twice-as-ice"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "plasma-converter",
+            "talon-modification-module"
+          ],
+          "late": [
+            "multi-tool",
+            "mei-himalayan-hat",
+            "eye-of-the-spider",
+            "the-closer"
+          ],
+          "flex": [
+            "field-support",
+            "el-sa-ka-suppressor",
+            "weapon-jammer",
+            "nebula-conduit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mercy",
+      "name": "Mercy",
+      "wikiPage": "Mercy/Stadium",
+      "lastPatchDate": "2026-07-14",
+      "statInteractions": [
+        {
+          "ability": "Caduceus Staff",
+          "stats": [
+            "weaponPower",
+            "attackSpeed"
+          ]
+        },
+        {
+          "ability": "Caduceus Staff Alt Fire",
+          "stats": []
+        },
+        {
+          "ability": "Caduceus Blaster",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Guardian Angel",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Resurrect",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Flash Heal",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Valkyrie",
+          "stats": []
+        }
+      ],
+      "passives": [
+        {
+          "name": "Sympathetic Recovery",
+          "description": "Healing allies with Caduceus Staff heals you."
+        }
+      ],
+      "exampleBuilds": [
+        {
+          "name": "The Guardian",
+          "description": "Empower your [Guardian Angel] with Ability Power to save your allies and move around the battle quickly.",
+          "powers": [
+            "mercy-the-whambulance",
+            "mercy-angelic-acrobatics",
+            "mercy-double-dose",
+            "mercy-supply-surge"
+          ],
+          "early": [
+            "power-playbook",
+            "weapon-grease",
+            "first-aid-kit",
+            "mercy-long-distance-wings"
+          ],
+          "late": [
+            "ironclad-exhaust-ports",
+            "nano-cola",
+            "mercy-triage-unit",
+            "lumerico-fusion-drive"
+          ],
+          "flex": [
+            "repulsion-greaves",
+            "mercy-crepuscular-circle",
+            "superflexor",
+            "mercy-resurrection-rangefinder"
+          ]
+        },
+        {
+          "name": "Angelic Healer",
+          "description": "Enhance your staff to increase your healing capabilities to the maximum with Weapon Power.",
+          "powers": [
+            "mercy-threads-of-fate",
+            "mercy-renaissance",
+            "mercy-angelic-acrobatics",
+            "mercy-serenity"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "first-aid-kit",
+            "advanced-nanobiotics"
+          ],
+          "late": [
+            "mercy-crepuscular-circle",
+            "mercy-caduceus-ex",
+            "amari-s-antidote",
+            "hardlight-accelerator"
+          ],
+          "flex": [
+            "repulsion-greaves",
+            "colossus-core",
+            "nebula-conduit",
+            "mercy-resurrection-rangefinder"
+          ]
+        },
+        {
+          "name": "Pocket Angel",
+          "description": "Enhance your allies capabilities while boosting their damage.",
+          "powers": [
+            "mercy-supply-surge",
+            "mercy-double-dose",
+            "mercy-distortion",
+            "mercy-first-responder"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "first-aid-kit",
+            "ironclad-exhaust-ports"
+          ],
+          "late": [
+            "colossus-core",
+            "vital-e-tee",
+            "mercy-chain-evoker",
+            "amari-s-antidote"
+          ],
+          "flex": [
+            "crusader-hydraulics",
+            "rustung-von-wilhelm",
+            "martian-mender",
+            "nebula-conduit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moira",
+      "name": "Moira",
+      "wikiPage": "Moira/Stadium",
+      "lastPatchDate": "2026-06-25",
+      "statInteractions": [
+        {
+          "ability": "Biotic Grasp",
+          "stats": [
+            "weaponPower",
+            "attackSpeed"
+          ]
+        },
+        {
+          "ability": "Biotic Grasp Alt Fire",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "weaponLifesteal"
+          ]
+        },
+        {
+          "ability": "Biotic Orb",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Fade",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Coalescence",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal",
+            "attackSpeed"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Orb Doctor",
+          "description": "Overwhelm the enemy with tons of Biotic Orbs injected with Ability Power!",
+          "powers": [
+            "moira-cross-orbal",
+            "moira-phantasm",
+            "moira-orbsplosion",
+            "moira-multiball"
+          ],
+          "early": [
+            "power-playbook",
+            "shady-spectacles",
+            "first-aid-kit",
+            "moira-smart-orbs"
+          ],
+          "late": [
+            "nano-cola",
+            "multi-tool",
+            "moira-extendrils",
+            "cybervenom"
+          ],
+          "flex": [
+            "refresher",
+            "three-tap-tommygun",
+            "liquid-nitrogen",
+            "sonic-recharger"
+          ]
+        },
+        {
+          "name": "Witch of Pain",
+          "description": "Dive the enemy backline with your Secondary Fire empowered with Weapon Power!",
+          "powers": [
+            "moira-remote-reciprocity",
+            "moira-precarious-potency",
+            "moira-ethereal-excision",
+            "moira-chain-grasp"
+          ],
+          "early": [
+            "compensator",
+            "plasma-converter",
+            "first-aid-kit",
+            "moira-high-capacity-tubing"
+          ],
+          "late": [
+            "moira-bio-needles",
+            "talon-modification-module",
+            "amari-s-antidote",
+            "the-closer"
+          ],
+          "flex": [
+            "el-sa-ka-suppressor",
+            "aerial-distresser",
+            "weapon-jammer",
+            "codebreaker"
+          ]
+        },
+        {
+          "name": "Hybrid Infusor",
+          "description": "Hasten your healing and Biotic Energy consumption with Attack Speed, launching bonus Orbs and empowering yourself!",
+          "powers": [
+            "moira-spectral-beam",
+            "moira-voidhoppers",
+            "moira-destruction-s-divide",
+            "moira-ethereal-excision"
+          ],
+          "early": [
+            "weapon-grease",
+            "power-playbook",
+            "first-aid-kit",
+            "moira-abyss-boots"
+          ],
+          "late": [
+            "wrist-wraps",
+            "moira-alternative-energy",
+            "iridescent-iris",
+            "three-tap-tommygun"
+          ],
+          "flex": [
+            "jet-skates",
+            "cybervenom",
+            "sundering-vial",
+            "sonic-recharger"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orisa",
+      "name": "Orisa",
+      "wikiPage": "Orisa/Stadium",
+      "lastPatchDate": "2026-06-25",
+      "statInteractions": [
+        {
+          "ability": "Augmented Fusion Driver",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "weaponLifesteal"
+          ]
+        },
+        {
+          "ability": "Energy Javelin",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Fortify",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Javelin Spin",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Terra Surge",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Fortified Colossus",
+          "description": "Protect your team with supportive Fortifies, while looking for a huge Ultimate moment!",
+          "powers": [
+            "orisa-hooves-of-steel",
+            "orisa-core-cooling",
+            "orisa-restortify",
+            "orisa-supercharger"
+          ],
+          "early": [
+            "compensator",
+            "power-playbook",
+            "armored-vest",
+            "orisa-solar-regenergy"
+          ],
+          "late": [
+            "orisa-or-15-escalator",
+            "martian-mender",
+            "orisa-efi-s-theorem",
+            "orisa-hollagram-helmet"
+          ],
+          "flex": [
+            "super-serum",
+            "el-sa-ka-suppressor",
+            "nebula-conduit",
+            "ogundimu-reduction-field"
+          ]
+        },
+        {
+          "name": "Overclocked Guardian",
+          "description": "Use Overheat to your advantage, burning nearby enemies and protecting your team.",
+          "powers": [
+            "orisa-shield-divergence",
+            "orisa-scorched-earth",
+            "orisa-hooves-of-steel",
+            "orisa-restortify"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "armored-vest",
+            "orisa-electro-lights"
+          ],
+          "late": [
+            "wrist-wraps",
+            "ironclad-exhaust-ports",
+            "orisa-or-15-escalator",
+            "rustung-von-wilhelm"
+          ],
+          "flex": [
+            "super-serum",
+            "orisa-efi-s-theorem",
+            "divine-intervention",
+            "el-sa-ka-suppressor"
+          ]
+        },
+        {
+          "name": "Spin To Win",
+          "description": "Update Javelin Spin to deflect and launch projectiles for maximum disruption, enhanced with Ability Power.",
+          "powers": [
+            "orisa-critical-charger",
+            "orisa-advanced-throwbotics",
+            "orisa-spynstem-update",
+            "orisa-oladele-copter-blades"
+          ],
+          "early": [
+            "power-playbook",
+            "shady-spectacles",
+            "first-aid-kit",
+            "orisa-elite-rotator-cuff"
+          ],
+          "late": [
+            "orisa-siphonic-spear",
+            "orisa-arcfinder",
+            "orisa-3d-printed-lance",
+            "iridescent-iris"
+          ],
+          "flex": [
+            "refresher",
+            "cybervenom",
+            "champion-s-kit",
+            "liquid-nitrogen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pharah",
+      "name": "Pharah",
+      "wikiPage": "Pharah/Stadium",
+      "lastPatchDate": "2026-06-16",
+      "statInteractions": [
+        {
+          "ability": "Hover Jets",
+          "stats": []
+        },
+        {
+          "ability": "Rocket Launcher",
+          "stats": [
+            "weaponPower",
+            "maxAmmo",
+            "attackSpeed",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Jet Dash",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Jump Jet",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Concussive Blast",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Barrage",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Who called in the fleet?",
+          "description": "Bombard your enemies from the orbit with a barrage of mini-rockets augmented by Ability Power and Cooldown Reduction.",
+          "powers": [
+            "pharah-carpet-bomb",
+            "pharah-blitz-barrage",
+            "pharah-recursion-battery",
+            "pharah-launch-vector"
+          ],
+          "early": [
+            "compensator",
+            "power-playbook",
+            "winning-attitude",
+            "multi-tool"
+          ],
+          "late": [
+            "nano-cola",
+            "phantasmic-flux",
+            "pharah-forward-shielding",
+            "catalytic-crystal"
+          ],
+          "flex": [
+            "pharah-flight-plan",
+            "refresher",
+            "lumerico-fusion-drive",
+            "liquid-nitrogen"
+          ]
+        },
+        {
+          "name": "That's a streak!",
+          "description": "Augment your rockets with Weapon Power to land devastating direct hits.",
+          "powers": [
+            "pharah-triple-volley",
+            "pharah-nosedive",
+            "pharah-heat-seekers",
+            "pharah-cyclic-salvo"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "armored-vest",
+            "pharah-blast-enhancer"
+          ],
+          "late": [
+            "talon-modification-module",
+            "pharah-precision-targeting",
+            "commander-s-clip",
+            "pharah-rocket-propellant"
+          ],
+          "flex": [
+            "pharah-flight-plan",
+            "overdrive-core",
+            "aerial-distresser",
+            "salvaged-slugs"
+          ]
+        },
+        {
+          "name": "Justice protects the skies",
+          "description": "Assert your aerial superiority with more fuel, more rockets and more Weapon Power.",
+          "powers": [
+            "pharah-fuel-depot",
+            "pharah-triple-volley",
+            "pharah-cyclic-salvo",
+            "pharah-speed-kills"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "armored-vest",
+            "pharah-tuned-turbines"
+          ],
+          "late": [
+            "talon-modification-module",
+            "pharah-blast-enhancer",
+            "pharah-rocket-propellant",
+            "booster-jets"
+          ],
+          "flex": [
+            "pharah-flight-plan",
+            "salvaged-slugs",
+            "overdrive-core",
+            "divine-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reaper",
+      "name": "Reaper",
+      "wikiPage": "Reaper/Stadium",
+      "lastPatchDate": "2026-07-14",
+      "statInteractions": [
+        {
+          "ability": "Hellfire Shotguns",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Dire Triggers",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal",
+            "cooldownReduction",
+            "maxAmmo"
+          ]
+        },
+        {
+          "ability": "Wraith Form",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Shadow Step",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Death Blossom",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Die... Die... Die!",
+          "description": "Eliminate your foes with [Death Blossom] after your [Shadow Step]. Sustain yourself with Lifesteal.",
+          "powers": [
+            "reaper-death-step",
+            "reaper-strangle-step",
+            "reaper-spirited-to-slay",
+            "reaper-wraith-renewal"
+          ],
+          "early": [
+            "compensator",
+            "power-playbook",
+            "winning-attitude",
+            "reaper-devastation"
+          ],
+          "late": [
+            "reaper-crowd-control",
+            "energized-bracers",
+            "reaper-wreath-of-ruin",
+            "reaper-crimson-cloak"
+          ],
+          "flex": [
+            "phantasmic-flux",
+            "liquid-nitrogen",
+            "cybervenom"
+          ]
+        },
+        {
+          "name": "Shotgun Reaping",
+          "description": "Excel in close quarters with Weapon Power enhanced Shotguns, ramping up power as the fight goes on.",
+          "powers": [
+            "reaper-revolving-ruin",
+            "reaper-shrouded-shrapnel",
+            "reaper-harvest-fest",
+            "reaper-trigger-finger"
+          ],
+          "early": [
+            "compensator",
+            "plasma-converter",
+            "armored-vest",
+            "shieldbuster"
+          ],
+          "late": [
+            "aftermarket-firing-pin",
+            "talon-modification-module",
+            "reaper-nightcreeper",
+            "the-closer"
+          ],
+          "flex": [
+            "reaper-neverfrost",
+            "super-serum",
+            "vanadium-injection",
+            "salvaged-slugs"
+          ]
+        },
+        {
+          "name": "Death Never Dies",
+          "description": "Enhance the power of [Wraith Form], increasing your self healing and disrupting your enemies on the battlefield.",
+          "powers": [
+            "reaper-wraith-renewal",
+            "reaper-hellshroud",
+            "reaper-spirited-to-slay",
+            "reaper-wall-of-life-and-death"
+          ],
+          "early": [
+            "compensator",
+            "plasma-converter",
+            "armored-vest",
+            "reaper-pocket-mist"
+          ],
+          "late": [
+            "technoleech",
+            "meka-z-series",
+            "reaper-dauntless-draught",
+            "rustung-von-wilhelm"
+          ],
+          "flex": [
+            "necrotic-repellant",
+            "martian-mender",
+            "nebula-conduit",
+            "el-sa-ka-suppressor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reinhardt",
+      "name": "Reinhardt",
+      "wikiPage": "Reinhardt/Stadium",
+      "lastPatchDate": "2026-06-16",
+      "statInteractions": [
+        {
+          "ability": "Rocket Hammer",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "weaponLifesteal",
+            "meleeDamage"
+          ]
+        },
+        {
+          "ability": "Barrier Field",
+          "stats": []
+        },
+        {
+          "ability": "Charge",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Fire Strike",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Earthshatter",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Barrier Bulwark",
+          "description": "Protect your team with a huge Barrier, huge amounts of Life, and tons of Healing!",
+          "powers": [
+            "reinhardt-crusader-slam",
+            "reinhardt-infusion-generator",
+            "reinhardt-barrier-reconstruction",
+            "reinhardt-to-me-my-friends"
+          ],
+          "early": [
+            "plasma-converter",
+            "weapon-grease",
+            "first-aid-kit",
+            "reinhardt-overclocked-barrier"
+          ],
+          "late": [
+            "meka-z-series",
+            "reinhardt-wilhelmwagen",
+            "reinhardt-phoenix-protocol",
+            "rustung-von-wilhelm"
+          ],
+          "flex": [
+            "crusader-hydraulics",
+            "kitsune-charm",
+            "ogundimu-reduction-field",
+            "divine-intervention"
+          ]
+        },
+        {
+          "name": "Berserkerhardt",
+          "description": "Sustain in the midst of battle with rapid Hammer Swings hastened by Attack Speed!",
+          "powers": [
+            "reinhardt-smashing",
+            "reinhardt-feeling-the-burn",
+            "reinhardt-to-me-my-friends",
+            "reinhardt-barrier-reconstruction"
+          ],
+          "early": [
+            "weapon-grease",
+            "plasma-converter",
+            "feathered-soles",
+            "aftermarket-firing-pin"
+          ],
+          "late": [
+            "wrist-wraps",
+            "gloomgauntlet",
+            "booster-jets",
+            "reinhardt-plan-z"
+          ],
+          "flex": [
+            "reinhardt-ironclad-cleats",
+            "super-serum",
+            "ogundimu-reduction-field",
+            "divine-intervention"
+          ]
+        },
+        {
+          "name": "Flame of Justice",
+          "description": "Burst down the enemy with Fire Strikes that spew lava, explode and are imbued with Weapon Power!",
+          "powers": [
+            "reinhardt-magma-strike",
+            "reinhardt-impact-burst",
+            "reinhardt-blazing-blitz",
+            "reinhardt-vroom-boom-boom"
+          ],
+          "early": [
+            "power-playbook",
+            "shady-spectacles",
+            "first-aid-kit",
+            "nano-cola"
+          ],
+          "late": [
+            "energized-bracers",
+            "reinhardt-chimera-s-maw",
+            "phantasmic-flux",
+            "champion-s-kit"
+          ],
+          "flex": [
+            "reinhardt-boost-recycler",
+            "refresher",
+            "jet-skates",
+            "cybervenom"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sigma",
+      "name": "Sigma",
+      "wikiPage": "Sigma/Stadium",
+      "lastPatchDate": "2026-06-16",
+      "statInteractions": [
+        {
+          "ability": "Hyperspheres",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "weaponLifesteal"
+          ]
+        },
+        {
+          "ability": "Experimental Barrier",
+          "stats": []
+        },
+        {
+          "ability": "Kinetic Grasp",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Accretion",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Gravitic Flux",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Infinispheres",
+          "description": "Blast your enemies to bits with a never-ending barrage of Weapon Power Hyperspheres.",
+          "powers": [
+            "sigma-trinisphere",
+            "sigma-symphonic-syzygy",
+            "sigma-apogee-alignment",
+            "sigma-zero-gravity"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "winning-attitude",
+            "sigma-velocity-vector"
+          ],
+          "late": [
+            "sigma-containment-field",
+            "sigma-antimatter",
+            "weapon-jammer",
+            "rustung-von-wilhelm"
+          ],
+          "flex": [
+            "sigma-beam-splitter",
+            "reinforced-titanium",
+            "super-serum",
+            "divine-intervention"
+          ]
+        },
+        {
+          "name": "Perfected Barrier",
+          "description": "Craft the ultimate Experimental Barrier with enhanced defenses and extra buffs for you and your team!",
+          "powers": [
+            "sigma-philharmonic-fortitude",
+            "sigma-orbital-barrier",
+            "sigma-event-horizon",
+            "sigma-zero-gravity"
+          ],
+          "early": [
+            "compensator",
+            "field-rations",
+            "first-aid-kit",
+            "sigma-synced-shielding"
+          ],
+          "late": [
+            "sigma-containment-field",
+            "meka-z-series",
+            "sigma-de-kuiper-s-thesis",
+            "rustung-von-wilhelm"
+          ],
+          "flex": [
+            "sigma-beam-splitter",
+            "cushioned-padding",
+            "colossus-core",
+            "ogundimu-reduction-field"
+          ]
+        },
+        {
+          "name": "Orbital Bombardment",
+          "description": "Maximize your burst damage and crowed controlling-potential with Ability Power-fueled Accretion Boulders.",
+          "powers": [
+            "sigma-mass-driver",
+            "sigma-singularity",
+            "sigma-hyperloop",
+            "sigma-maestro"
+          ],
+          "early": [
+            "power-playbook",
+            "first-aid-kit",
+            "winning-attitude",
+            "sigma-volatile-gravel"
+          ],
+          "late": [
+            "multi-tool",
+            "sigma-the-harness",
+            "champion-s-kit",
+            "cybervenom"
+          ],
+          "flex": [
+            "sigma-beam-splitter",
+            "nano-cola",
+            "refresher",
+            "rustung-von-wilhelm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sojourn",
+      "name": "Sojourn",
+      "wikiPage": "Sojourn/Stadium",
+      "lastPatchDate": "2026-06-25",
+      "statInteractions": [
+        {
+          "ability": "Railgun",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "weaponLifesteal",
+            "reloadSpeed",
+            "maxAmmo"
+          ]
+        },
+        {
+          "ability": "Charged Shot",
+          "stats": [
+            "weaponPower",
+            "weaponLifesteal"
+          ]
+        },
+        {
+          "ability": "Power Slide",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Disruptor Shot",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Overclock",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Canadian Hospitality",
+          "description": "Supercharge your Railgun to deliver devastating Charged Shots boosted by Weapon Power, Attack Speed and other explosive effects.",
+          "powers": [
+            "sojourn-overcharge",
+            "sojourn-aftershock",
+            "sojourn-dynamic-dispatch",
+            "sojourn-conductor-chase"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "armored-vest",
+            "talon-modification-module"
+          ],
+          "late": [
+            "sojourn-afterburners",
+            "eye-of-the-spider",
+            "the-closer",
+            "sojourn-shah-mat-strategem"
+          ],
+          "flex": [
+            "shieldbuster",
+            "overdrive-core",
+            "aerial-distresser",
+            "el-sa-ka-suppressor"
+          ]
+        },
+        {
+          "name": "Maximum Disruption",
+          "description": "Convert Railgun Charge into Extra Disruptor Shots to lock down chokepoints, slow enemies, and deal tons of damage with Ability Power",
+          "powers": [
+            "sojourn-commotion-cycle",
+            "sojourn-experimental-tech",
+            "sojourn-hard-stuck",
+            "sojourn-overcharge"
+          ],
+          "early": [
+            "compensator",
+            "power-playbook",
+            "armored-vest",
+            "sojourn-caf-calibrator"
+          ],
+          "late": [
+            "nano-cola",
+            "sojourn-liao-s-logistics-data",
+            "superflexor",
+            "iridescent-iris"
+          ],
+          "flex": [
+            "vitality-amplifier",
+            "necrotic-repellant",
+            "refresher",
+            "champion-s-kit"
+          ]
+        },
+        {
+          "name": "Powerslide Deep Dive",
+          "description": "Dive into enemy lines with Powerslide and unleash your rapid fire Railgun, boosted by Weapon Power!",
+          "powers": [
+            "sojourn-dynamic-dispatch",
+            "sojourn-conductor-chase",
+            "sojourn-zoom-zoom-zoom",
+            "sojourn-fine-tuned-thrusters"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "armored-vest",
+            "aftermarket-firing-pin"
+          ],
+          "late": [
+            "sojourn-afterburners",
+            "talon-modification-module",
+            "commander-s-clip",
+            "phantasmic-flux"
+          ],
+          "flex": [
+            "codebreaker",
+            "sojourn-rocket-powered-javelin",
+            "salvaged-slugs",
+            "overdrive-core"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soldier-76",
+      "name": "Soldier: 76",
+      "wikiPage": "Soldier: 76/Stadium",
+      "lastPatchDate": "2026-06-16",
+      "statInteractions": [
+        {
+          "ability": "Heavy Pulse Rifle",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Helix Rockets",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Sprint",
+          "stats": []
+        },
+        {
+          "ability": "Biotic Field",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Tactical Visor",
+          "stats": []
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Visor Super Soldier",
+          "description": "Remove your need to aim by consistently activating Tactical Visor, enhanced with Weapon Power!",
+          "powers": [
+            "soldier-76-super-visor",
+            "soldier-76-peripheral-pulse",
+            "soldier-76-on-me",
+            "soldier-76-chaingun"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "exo-springs",
+            "soldier-76-pulse-converter"
+          ],
+          "late": [
+            "soldier-76-bomb-diffusal-boots",
+            "talon-modification-module",
+            "commander-s-clip",
+            "the-closer"
+          ],
+          "flex": [
+            "super-serum",
+            "aerial-distresser",
+            "el-sa-ka-suppressor",
+            "salvaged-slugs"
+          ]
+        },
+        {
+          "name": "Rocketeer",
+          "description": "Blow up critical targets with homing Helix Rockets enhanced with Ability Power!",
+          "powers": [
+            "soldier-76-double-helix",
+            "soldier-76-cratered",
+            "soldier-76-hunker-down",
+            "soldier-76-aura-cloud"
+          ],
+          "early": [
+            "power-playbook",
+            "shady-spectacles",
+            "med-kit",
+            "custom-stock"
+          ],
+          "late": [
+            "nano-cola",
+            "energized-bracers",
+            "mark-of-the-kitsune",
+            "three-tap-tommygun"
+          ],
+          "flex": [
+            "refresher",
+            "sonic-recharger",
+            "cybervenom",
+            "liquid-nitrogen"
+          ]
+        },
+        {
+          "name": "Doctor 76",
+          "description": "Create the ultimate Biotic Field, healing allies and afflicting enemies with debuffs and damage, all infused with Ability Power!",
+          "powers": [
+            "soldier-76-on-me",
+            "soldier-76-aura-cloud",
+            "soldier-76-track-and-field",
+            "soldier-76-frontliners"
+          ],
+          "early": [
+            "power-playbook",
+            "compensator",
+            "siphon-gloves",
+            "soldier-76-battery-pack"
+          ],
+          "late": [
+            "nano-cola",
+            "soldier-76-rapid-response-radius",
+            "lumerico-fusion-drive",
+            "soldier-76-iron-lung"
+          ],
+          "flex": [
+            "colossus-core",
+            "cybervenom",
+            "ogundimu-reduction-field",
+            "divine-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "torbjorn",
+      "name": "Torbjörn",
+      "wikiPage": "Torbjörn/Stadium",
+      "lastPatchDate": "2026-07-14",
+      "statInteractions": [
+        {
+          "ability": "Rivet Gun",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "weaponLifesteal",
+            "reloadSpeed",
+            "maxAmmo"
+          ]
+        },
+        {
+          "ability": "Rivet Gun Alt Fire",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Forge Hammer",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "weaponLifesteal",
+            "meleeDamage"
+          ]
+        },
+        {
+          "ability": "Deploy Turret",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Overload",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Molten Core",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "My Babies",
+          "description": "Build up your Turrets with love and Ability Power to control the battlefield!",
+          "powers": [
+            "torbjorn-turriplets",
+            "torbjorn-all-grown-up",
+            "torbjorn-hammer-throw",
+            "torbjorn-magmini"
+          ],
+          "early": [
+            "power-playbook",
+            "weapon-grease",
+            "feathered-soles",
+            "torbjorn-reclaimer-s-rig"
+          ],
+          "late": [
+            "torbjorn-anchor-bolts",
+            "wrist-wraps",
+            "cybervenom",
+            "lumerico-fusion-drive"
+          ],
+          "flex": [
+            "exo-springs",
+            "necrotic-repellant",
+            "liquid-nitrogen",
+            "sonic-recharger"
+          ]
+        },
+        {
+          "name": "Hammer Time",
+          "description": "Become the ultimate Dwarven Warrior, thriving in the midst of battle with an empowered Hammer.",
+          "powers": [
+            "torbjorn-forged-in-fire",
+            "torbjorn-let-off-some-steam",
+            "torbjorn-blacksmith",
+            "torbjorn-come-get-yer-armor"
+          ],
+          "early": [
+            "weapon-grease",
+            "plasma-converter",
+            "feathered-soles",
+            "torbjorn-speedish-feetfalls"
+          ],
+          "late": [
+            "torbjorn-ingrid-s-ingenuity",
+            "gloomgauntlet",
+            "torbjorn-ironblood-injectors",
+            "torbjorn-skjutsnabbt-system"
+          ],
+          "flex": [
+            "jet-skates",
+            "super-serum",
+            "overdrive-core",
+            "weapon-jammer"
+          ]
+        },
+        {
+          "name": "Nailed It",
+          "description": "Pressure your opponents with powerful consistent Rivets sharpened with Weapon Power.",
+          "powers": [
+            "torbjorn-riveting",
+            "torbjorn-let-off-some-steam",
+            "torbjorn-clocked",
+            "torbjorn-dwarlord"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "first-aid-kit",
+            "torbjorn-rivet-refresher"
+          ],
+          "late": [
+            "aftermarket-firing-pin",
+            "torbjorn-skjutsnabbt-system",
+            "phantasmic-flux",
+            "eye-of-the-spider"
+          ],
+          "flex": [
+            "super-serum",
+            "aerial-distresser",
+            "salvaged-slugs",
+            "el-sa-ka-suppressor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tracer",
+      "name": "Tracer",
+      "wikiPage": "Tracer/Stadium",
+      "lastPatchDate": "2026-06-16",
+      "statInteractions": [
+        {
+          "ability": "Pulse Pistols",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Blink",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Recall",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Pulse Bomb",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [
+        {
+          "name": "Chronal Crux",
+          "description": "Gains 35% less Health, Armor, and Shields from items and cash."
+        }
+      ],
+      "exampleBuilds": [
+        {
+          "name": "Powered-Up Pistols",
+          "description": "Utilize Max Ammo and well timed [Blinks] to keep the pressure on your opponents with your [Pulse Pistols].",
+          "powers": [
+            "tracer-quantum-reload",
+            "tracer-timelapse",
+            "tracer-quantum-clip",
+            "tracer-temportal"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "armored-vest",
+            "stockpile"
+          ],
+          "late": [
+            "tracer-pulse-detector",
+            "icy-coolant",
+            "hardlight-accelerator",
+            "tracer-underworld-quickloader"
+          ],
+          "flex": [
+            "commander-s-clip",
+            "el-sa-ka-suppressor",
+            "vanadium-injection",
+            "tracer-oxton-overdrive"
+          ]
+        },
+        {
+          "name": "Back To The Past!",
+          "description": "Support your team by utilizing [Recall] to heal nearby allies and leave Temporal Portals on the battlefield.",
+          "powers": [
+            "tracer-alternate-ending",
+            "tracer-temportal",
+            "tracer-bullet-time",
+            "tracer-auto-recall"
+          ],
+          "early": [
+            "armored-vest",
+            "first-aid-kit",
+            "ironclad-exhaust-ports",
+            "tracer-emily-s-affection"
+          ],
+          "late": [
+            "icy-coolant",
+            "martian-mender",
+            "hardlight-accelerator",
+            "vanadium-injection"
+          ],
+          "flex": [
+            "refresher",
+            "tracer-custom-kicks",
+            "el-sa-ka-suppressor",
+            "tracer-slipstream-salve"
+          ]
+        },
+        {
+          "name": "Bomb's Tickin'!",
+          "description": "Build Ability Power and use [Recall] to toss a mini [Pulse Bomb]. Flex into hybrid items for more sustained damage.",
+          "powers": [
+            "tracer-impulsive",
+            "tracer-temportal",
+            "tracer-auto-recall",
+            "tracer-flash-fist"
+          ],
+          "early": [
+            "power-playbook",
+            "charged-plating",
+            "armored-vest",
+            "tracer-drag-reducers"
+          ],
+          "late": [
+            "custom-stock",
+            "nano-cola",
+            "tracer-chrono-bomb",
+            "iridescent-iris"
+          ],
+          "flex": [
+            "necrotic-repellant",
+            "phantasmic-flux",
+            "three-tap-tommygun",
+            "mark-of-the-kitsune"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vendetta",
+      "name": "Vendetta",
+      "wikiPage": "Vendetta/Stadium",
+      "lastPatchDate": "2026-06-25",
+      "statInteractions": [
+        {
+          "ability": "Palatine Fang",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "weaponLifesteal",
+            "meleeDamage"
+          ]
+        },
+        {
+          "ability": "Warding Stance",
+          "stats": []
+        },
+        {
+          "ability": "Projected Edge",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal",
+            "attackSpeed"
+          ]
+        },
+        {
+          "ability": "Whirlwind Dash",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Soaring Slice",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Sundering Blade",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Cyclone Engine",
+          "description": "Spin endlessly, dash twice, regain Overhealth, and reset cooldowns. Empowered by Ability Power.",
+          "powers": [
+            "vendetta-cyclone-charge",
+            "vendetta-double-dash",
+            "vendetta-apex-bloodlust",
+            "vendetta-defiance-core"
+          ],
+          "early": [
+            "power-playbook",
+            "shady-spectacles",
+            "armored-vest",
+            "vendetta-warrior-s-shout"
+          ],
+          "late": [
+            "nano-cola",
+            "multi-tool",
+            "vendetta-antonio-s-lesson",
+            "phantasmic-flux"
+          ],
+          "flex": [
+            "vendetta-onslaught-amplifier",
+            "phantasmic-flux",
+            "lumerico-fusion-drive",
+            "champion-s-kit"
+          ]
+        },
+        {
+          "name": "Detonation Edge",
+          "description": "Block, swing overhead, and unleash a nonstop cascade of exploding edges using Ability Power.",
+          "powers": [
+            "vendetta-cataclisma",
+            "vendetta-furious-friction",
+            "vendetta-skycut",
+            "vendetta-riposte"
+          ],
+          "early": [
+            "power-playbook",
+            "shady-spectacles",
+            "first-aid-kit",
+            "vendetta-chimera-cross"
+          ],
+          "late": [
+            "multi-tool",
+            "energized-bracers",
+            "vendetta-onslaught-amplifier",
+            "vendetta-ricochet-razor"
+          ],
+          "flex": [
+            "phantasmic-flux",
+            "mark-of-the-kitsune",
+            "lumerico-fusion-drive",
+            "champion-s-kit"
+          ]
+        },
+        {
+          "name": "Unyielding Berserker",
+          "description": "Overhead swing focused pressure that scales through eliminations and refuses to die quietly.",
+          "powers": [
+            "vendetta-rampant-onslaught",
+            "vendetta-undying-fury",
+            "vendetta-riposte",
+            "vendetta-exalted-empress"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "armored-vest",
+            "vendetta-crater-creator"
+          ],
+          "late": [
+            "gloomgauntlet",
+            "vendetta-braced-blade",
+            "wrist-wraps",
+            "weapon-jammer"
+          ],
+          "flex": [
+            "vendetta-talon-trinket",
+            "phantasmic-flux",
+            "nebula-conduit",
+            "divine-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "winston",
+      "name": "Winston",
+      "wikiPage": "Winston/Stadium",
+      "lastPatchDate": "2026-06-16",
+      "statInteractions": [
+        {
+          "ability": "Tesla Cannon",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Tesla Cannon Alt Fire",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Jump Pack",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Barrier Projector",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Primal Rage",
+          "stats": [
+            "weaponPower",
+            "abilityPower",
+            "attackSpeed",
+            "meleeDamage",
+            "weaponLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Shocking Threat",
+          "description": "Electrocute and melt your enemies. Strong Weapon Power build up will increase the threat level.",
+          "powers": [
+            "winston-circuit-breaker",
+            "winston-electro-cluster",
+            "winston-pocket-projector",
+            "winston-tesla-field"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "siphon-gloves",
+            "talon-modification-module"
+          ],
+          "late": [
+            "technoleech",
+            "aftermarket-firing-pin",
+            "weapon-jammer",
+            "the-closer"
+          ],
+          "flex": [
+            "winston-gibraltar-generator",
+            "kitsune-charm",
+            "martian-mender",
+            "nebula-conduit"
+          ]
+        },
+        {
+          "name": "Gorilla Punch",
+          "description": "Jump, stomp and smash your foes while Winston is covered with armor and using Ability Power.",
+          "powers": [
+            "winston-primal-slam",
+            "winston-primal-punch",
+            "winston-moon-landing",
+            "winston-lucheng-launchers"
+          ],
+          "early": [
+            "compensator",
+            "power-playbook",
+            "siphon-gloves",
+            "winston-zero-g-suit"
+          ],
+          "late": [
+            "meka-z-series",
+            "multi-tool",
+            "gloomgauntlet",
+            "superflexor"
+          ],
+          "flex": [
+            "three-tap-tommygun",
+            "winston-premium-peanut-butter",
+            "winston-horizon-expander",
+            "winston-fortified-jump-pack"
+          ]
+        },
+        {
+          "name": "Arc Surge",
+          "description": "Zap your enemies from far, providing poking assistant to your team using Weapon Power.",
+          "powers": [
+            "winston-lightning-rod",
+            "winston-volatile-volt",
+            "winston-circuit-breaker",
+            "winston-primal-punch"
+          ],
+          "early": [
+            "compensator",
+            "plasma-converter",
+            "siphon-gloves",
+            "winston-current-convertor"
+          ],
+          "late": [
+            "winston-harold-s-glasses",
+            "talon-modification-module",
+            "the-closer",
+            "eye-of-the-spider"
+          ],
+          "flex": [
+            "phantasmic-flux",
+            "ogundimu-reduction-field",
+            "nebula-conduit",
+            "weapon-jammer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wuyang",
+      "name": "Wuyang",
+      "wikiPage": "Wuyang/Stadium",
+      "lastPatchDate": "2026-07-14",
+      "statInteractions": [
+        {
+          "ability": "Xuanwu Staff",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Restorative Stream",
+          "stats": [
+            "weaponPower",
+            "abilityPower",
+            "attackSpeed"
+          ]
+        },
+        {
+          "ability": "Rushing Torrent",
+          "stats": [
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Guardian Wave",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction",
+            "abilityLifesteal"
+          ]
+        },
+        {
+          "ability": "Tidal Blast",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Water Machine Gun",
+          "description": "Blast away your primary fire using Weapon Power while sliding around on your [Rushing Torrent].",
+          "powers": [
+            "wuyang-paindrops",
+            "wuyang-undertow",
+            "wuyang-ripple-sense",
+            "wuyang-current-confluence"
+          ],
+          "early": [
+            "compensator",
+            "plasma-converter",
+            "first-aid-kit",
+            "wuyang-tidefill-basin"
+          ],
+          "late": [
+            "wuyang-hydrocache",
+            "talon-modification-module",
+            "wuyang-wave-lance",
+            "the-closer"
+          ],
+          "flex": [
+            "jet-skates",
+            "wuyang-hydro-mender",
+            "wuyang-wuxing-waveriders",
+            "nebula-conduit"
+          ]
+        },
+        {
+          "name": "Guardian of the Tides",
+          "description": "Heal your team with powerful waves that can mend their wounds instantly, using Ability Power.",
+          "powers": [
+            "wuyang-waveshatter",
+            "wuyang-splash-strike",
+            "wuyang-ebb-and-flow",
+            "wuyang-tidal-save"
+          ],
+          "early": [
+            "power-playbook",
+            "charged-plating",
+            "armored-vest",
+            "wuyang-aerial-surf"
+          ],
+          "late": [
+            "nano-cola",
+            "multi-tool",
+            "wuyang-waterfall-wetsuit",
+            "sonic-recharger"
+          ],
+          "flex": [
+            "champion-s-kit",
+            "phantasmic-flux",
+            "cybervenom",
+            "liquid-nitrogen"
+          ]
+        },
+        {
+          "name": "Water Bending Master",
+          "description": "Poke your enemies from far and keep the backline safe. Surf around and heal your allies with Weapon Power while shooting empowered water orbs.",
+          "powers": [
+            "wuyang-bifurcation",
+            "wuyang-tidal-save",
+            "wuyang-undertow",
+            "wuyang-current-confluence"
+          ],
+          "early": [
+            "compensator",
+            "plasma-converter",
+            "first-aid-kit",
+            "wuyang-tidefill-basin"
+          ],
+          "late": [
+            "wuyang-hydrocache",
+            "wuyang-tidekeeper-s-connector",
+            "wuyang-aquajet-amplifier",
+            "jet-skates"
+          ],
+          "flex": [
+            "amari-s-antidote",
+            "sundering-vial",
+            "wuyang-wave-lance",
+            "nebula-conduit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zarya",
+      "name": "Zarya",
+      "wikiPage": "Zarya/Stadium",
+      "lastPatchDate": "2026-06-25",
+      "statInteractions": [
+        {
+          "ability": "Particle Cannon",
+          "stats": [
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Particle Cannon Alt Fire",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Particle Barrier",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Projected Barrier",
+          "stats": [
+            "abilityPower",
+            "cooldownReduction"
+          ]
+        },
+        {
+          "ability": "Graviton Surge",
+          "stats": [
+            "abilityPower",
+            "abilityLifesteal"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Volskayan Experiment",
+          "description": "Disrupt the enemy with damaging Barriers upgraded by Ability Power and with increased crowd control!",
+          "powers": [
+            "zarya-volskaya-vortex",
+            "zarya-major-flex",
+            "zarya-graviton-anomaly",
+            "zarya-pre-workout"
+          ],
+          "early": [
+            "power-playbook",
+            "shady-spectacles",
+            "first-aid-kit",
+            "zarya-jumper-cables"
+          ],
+          "late": [
+            "multi-tool",
+            "nano-cola",
+            "superflexor",
+            "zarya-superconductor"
+          ],
+          "flex": [
+            "reinforced-titanium",
+            "necrotic-repellant",
+            "cybervenom",
+            "zarya-lynx-s-datadrive"
+          ]
+        },
+        {
+          "name": "Limit Breaker",
+          "description": "Beam down your enemies with huge amounts of Energy, Lifesteal, and Weapon Power!",
+          "powers": [
+            "zarya-charged-link",
+            "zarya-pre-workout",
+            "zarya-no-limits",
+            "zarya-containment-shield"
+          ],
+          "early": [
+            "compensator",
+            "plasma-converter",
+            "first-aid-kit",
+            "zarya-hybrid-battery"
+          ],
+          "late": [
+            "talon-modification-module",
+            "zarya-piercing-beam",
+            "nebula-conduit",
+            "the-closer"
+          ],
+          "flex": [
+            "super-serum",
+            "reinforced-titanium",
+            "salvaged-slugs",
+            "codebreaker"
+          ]
+        },
+        {
+          "name": "Projected Projector",
+          "description": "Support your allies with multiple Projected Barriers that heal and provide Overhealth!",
+          "powers": [
+            "zarya-fission-field",
+            "zarya-here-to-spot-you",
+            "zarya-containment-shield",
+            "zarya-barrier-benefits"
+          ],
+          "early": [
+            "power-playbook",
+            "plasma-converter",
+            "first-aid-kit",
+            "zarya-jumper-cables"
+          ],
+          "late": [
+            "zarya-beyond-barrier",
+            "multi-tool",
+            "zarya-lynx-s-datadrive",
+            "lumerico-fusion-drive"
+          ],
+          "flex": [
+            "refresher",
+            "reinforced-titanium",
+            "divine-intervention",
+            "martian-mender"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zenyatta",
+      "name": "Zenyatta",
+      "wikiPage": "Zenyatta/Stadium",
+      "lastPatchDate": "2026-07-14",
+      "statInteractions": [
+        {
+          "ability": "Orb of Destruction",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Orb of Destruction Alt Fire",
+          "stats": [
+            "weaponPower",
+            "attackSpeed",
+            "maxAmmo",
+            "weaponLifesteal",
+            "reloadSpeed"
+          ]
+        },
+        {
+          "ability": "Orb of Harmony",
+          "stats": [
+            "abilityPower"
+          ]
+        },
+        {
+          "ability": "Orb of Discord",
+          "stats": []
+        },
+        {
+          "ability": "Transcendence",
+          "stats": [
+            "abilityPower"
+          ]
+        },
+        {
+          "ability": "Snap Kick",
+          "stats": [
+            "weaponPower",
+            "weaponLifesteal",
+            "meleeDamage",
+            "attackSpeed"
+          ]
+        }
+      ],
+      "passives": [],
+      "exampleBuilds": [
+        {
+          "name": "Orbliteration",
+          "description": "Heal your allies while devastating your enemies with Orbs of Destruction, using Weapon Power.",
+          "powers": [
+            "zenyatta-it-s-orbin-time",
+            "zenyatta-sharpened-focus",
+            "zenyatta-enlightenment",
+            "zenyatta-inner-peace"
+          ],
+          "early": [
+            "weapon-grease",
+            "compensator",
+            "first-aid-kit",
+            "zenyatta-transference-protocol"
+          ],
+          "late": [
+            "advanced-nanobiotics",
+            "talon-modification-module",
+            "zenyatta-haste-subroutine",
+            "zenyatta-seeking-salvation"
+          ],
+          "flex": [
+            "super-serum",
+            "salvaged-slugs",
+            "volskaya-ordnance",
+            "nebula-conduit"
+          ]
+        },
+        {
+          "name": "The Iris Consumes",
+          "description": "Punish your enemies with Discord Orb, using Ability Power.",
+          "powers": [
+            "zenyatta-discord-fever",
+            "zenyatta-circle-of-strife",
+            "zenyatta-soul-control",
+            "zenyatta-discord-inferno"
+          ],
+          "early": [
+            "power-playbook",
+            "shady-spectacles",
+            "first-aid-kit",
+            "wrist-wraps"
+          ],
+          "late": [
+            "custom-stock",
+            "nano-cola",
+            "zenyatta-orb-of-perception",
+            "liquid-nitrogen"
+          ],
+          "flex": [
+            "repulsion-greaves",
+            "zenyatta-mondatta-s-mantra",
+            "cybervenom",
+            "zenyatta-mind-shaper"
+          ]
+        },
+        {
+          "name": "Golden Monk",
+          "description": "Armor up and fly-kick your enemies, using Weapon Power.",
+          "powers": [
+            "zenyatta-flying-kick",
+            "zenyatta-instant-karma",
+            "zenyatta-inner-peace",
+            "zenyatta-enlightenment"
+          ],
+          "early": [
+            "compensator",
+            "weapon-grease",
+            "armored-vest",
+            "zenyatta-keepsake-of-chaos"
+          ],
+          "late": [
+            "vital-e-tee",
+            "zenyatta-golden-monk",
+            "gloomgauntlet",
+            "crusader-hydraulics"
+          ],
+          "flex": [
+            "iron-eyes",
+            "jet-skates",
+            "ogundimu-reduction-field",
+            "volskaya-ordnance"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "items": {
+    "reinhardt-wilhelmwagen": {
+      "rarity": "epic",
+      "reason": "stadium_rarity missing on the wiki (2026-12-08); listed under the Epic comment, costs 9500."
+    }
+  }
+}
