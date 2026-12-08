@@ -57,7 +57,7 @@ Dockerfile, docker-compose.yml
 5. **Plan d'achat** : une recherche sur les manches (beam search) sous contraintes : budget de chaque manche, nombre d'emplacements, revente.
    - Le nombre de manches est un **maximum** : une partie rapide peut finir en 3 manches, une compétitive en 4. Chaque manche est donc pondérée par sa **probabilité d'être jouée** (le calcul part de 50/50 par manche et pourra être affiné avec mes parties). Un objet acheté tard « rapporte » moins s'il y a de fortes chances que la partie soit déjà finie.
    - Manches à pouvoir (wiki, vérifié le 2026-12-08) : 1, 2, 3, 5 en partie rapide ; 1, 2, 4, 6 en compétitif, soit 4 pouvoirs dans les deux modes. Le dernier pouvoir compte moins, car sa manche n'est pas toujours jouée.
-   - Conséquence : en partie rapide, l'algorithme privilégie ce qui est rentable tout de suite ; en compétitif, il peut économiser pour des objets épiques.
+   - La revente se fait au prix d'achat (wiki) : économiser ne rapporte donc rien, on achète le meilleur build possible à chaque manche et on revend plus tard. La recherche garde quand même des plans « avec économies » au cas où la revente serait inférieure au prix (`sellRefund` dans `rules.json`).
 6. **Ajustement personnel** : le winrate de mes parties enregistrées corrige les scores, avec un lissage bayésien pour que 3 parties ne faussent pas tout.
 7. **Explications** : chaque choix garde ses raisons principales pour les afficher.
 

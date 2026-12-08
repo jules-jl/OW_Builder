@@ -1,0 +1,182 @@
+import type { Power } from "../data/schema";
+import { BuildEvaluator, bestBuild, type BuildLimits } from "./build";
+import { TUNING } from "./constants";
+import { computeNeeds } from "./context";
+import { type GameData, type Indexed, indexData } from "./data";
+import { getMode, type ModeId, roundCompletionCash } from "./modes";
+import { choosePowers } from "./powers";
+import { roundProbabilities, type Score } from "./probability";
+import type { Context, Reason, Valued } from "./value";
+
+export interface PlanInput {
+  hero: string;
+  /** Enemy hero ids (usually 5). */
+  enemies: string[];
+  /** Allied hero ids, optional. */
+  allies?: string[];
+  mode: ModeId;
+  /** Match in progress: the round about to start (in the Armory), cash, items and powers held, score. */
+  state?: { round: number; cash: number; items: string[]; powers: string[]; score?: Score };
+  /** Chance to win each round; 0.5 by default. */
+  winChance?: number;
+}
+
+export interface Pick {
+  id: string;
+  points: number;
+  reasons: Reason[];
+}
+
+export interface RoundPlan {
+  round: number;
+  /** Probability that this round is played at all. */
+  probability: number;
+  /** Cash in the Armory before buying. */
+  cashAvailable: number;
+  power: Pick | null;
+  buy: Pick[];
+  sell: string[];
+  /** Items held during the round. */
+  items: string[];
+  /** Cash left after the Armory. */
+  cashLeft: number;
+  /** Value of the build during this round, every held item with its reasons. */
+  value: number;
+  details: Pick[];
+}
+
+export interface Plan {
+  hero: string;
+  mode: ModeId;
+  rounds: RoundPlan[];
+  /** Sum over rounds of probability × build value: what the search maximises. */
+  expectedValue: number;
+}
+
+interface BeamState {
+  items: string[];
+  cash: number;
+  expected: number;
+  rounds: RoundPlan[];
+}
+
+function makeContext(data: Indexed, input: PlanInput): Context {
+  const profile = data.profiles[input.hero];
+  if (!profile) throw new Error(`No profile for hero "${input.hero}"`);
+  return {
+    data,
+    hero: input.hero,
+    profile,
+    needs: computeNeeds(data, input),
+    healsAllies: (data.heroTags(input.hero).tags.healer ?? 0) > 0,
+  };
+}
+
+const toPick = (id: string, v: Valued): Pick => ({ id, points: v.points, reasons: [...v.reasons].sort((a, b) => b.points - a.points) });
+
+/**
+ * Plan of a match, round by round: the power to take at each power round, and the
+ * items to buy and sell in the Armory. Each round's build counts as much as the
+ * round is likely to be played. A beam search keeps several plans per round
+ * (spending all the cash, or saving part of it), which matters when items sell
+ * below their price.
+ */
+export function planMatch(gameData: GameData | Indexed, input: PlanInput): Plan {
+  const data = "item" in gameData ? gameData : indexData(gameData);
+  const { rules } = data;
+  const mode = getMode(rules, input.mode);
+  const ctx = makeContext(data, input);
+
+  const start = input.state ?? { round: 1, cash: rules.startingCash, items: [], powers: [] };
+  const score = input.state?.score ?? { us: 0, them: 0 };
+  if (score.us + score.them !== start.round - 1) {
+    throw new Error(`Score ${score.us}-${score.them} does not match round ${start.round}`);
+  }
+  const probabilities = roundProbabilities(mode, score, input.winChance ?? TUNING.roundWinChance);
+  const rounds = [...probabilities.keys()];
+
+  // Powers: the ones held, then the best ones for the power rounds still to come.
+  const slotsLeft = Math.max(0, rules.maxPowers - start.powers.length);
+  const nextPowerRounds = slotsLeft ? mode.powerRounds.filter((r) => r >= start.round).slice(-slotsLeft) : [];
+  const picks = choosePowers(ctx, nextPowerRounds, start.powers);
+  const powersAt = (round: number): Power[] => [
+    ...start.powers.map((id) => data.power(id)),
+    ...picks.filter((p) => p.round <= round).map((p) => data.power(p.power)),
+  ];
+
+  const limitsFor = (cash: number): BuildLimits => ({
+    cash,
+    maxItems: rules.maxItems,
+    maxGadgets: rules.maxGadgets,
+    sellRefund: rules.sellRefund,
+  });
+  const income = (round: number) => roundCompletionCash(rules, input.mode, round) + rules.modes[input.mode].estimatedPerformanceCash;
+
+  let beam: BeamState[] = [{ items: [...start.items].sort(), cash: start.cash, expected: 0, rounds: [] }];
+  for (const round of rounds) {
+    const p = probabilities.get(round)!;
+    const ev = new BuildEvaluator(ctx, powersAt(round));
+    // Value of a credit kept for later rounds: average value per credit of a full build.
+    const later = rounds.filter((r) => r > round).reduce((a, r) => a + probabilities.get(r)!, 0);
+    const pick = picks.find((x) => x.round === round);
+
+    const next: (BeamState & { rank: number })[] = [];
+    const seen = new Set<string>();
+    for (const state of beam) {
+      for (const share of [1, 0.6, 0.3, 0]) {
+        const build = bestBuild(ev, state.items, limitsFor(state.cash * share));
+        const items = build.items;
+        const cashLeft = state.cash - (state.cash * share - build.cash);
+        const key = `${items.join(",")}|${Math.round(cashLeft)}`;
+        if (seen.has(key)) continue;
+        seen.add(key);
+
+        const details = ev.details(items);
+        const plan: RoundPlan = {
+          round,
+          probability: p,
+          cashAvailable: state.cash,
+          power: pick ? toPick(pick.power, pick.value) : null,
+          buy: items.filter((id) => !state.items.includes(id)).map((id) => toPick(id, details.items.get(id)!)),
+          sell: state.items.filter((id) => !items.includes(id)),
+          items,
+          cashLeft,
+          value: details.total,
+          details: items.map((id) => toPick(id, details.items.get(id)!)),
+        };
+        const expected = state.expected + p * details.total;
+        const cashAfter = cashLeft + income(round);
+        next.push({
+          items,
+          cash: cashAfter,
+          expected,
+          rounds: [...state.rounds, plan],
+          // Optimistic rank: the build stays, and saved cash buys value at the reference rate.
+          rank: expected + later * (details.total + cashAfter * referenceRate(ev, rules.maxItems)),
+        });
+      }
+    }
+    next.sort((a, b) => b.rank - a.rank || b.expected - a.expected);
+    beam = next.slice(0, TUNING.beamWidth);
+  }
+
+  const best = [...beam].sort((a, b) => b.expected - a.expected)[0]!;
+  return { hero: input.hero, mode: input.mode, rounds: best.rounds, expectedValue: best.expected };
+}
+
+const rates = new WeakMap<BuildEvaluator, number>();
+
+/** Value per credit of the best items, taken one by one: a cautious price for cash kept for later. */
+function referenceRate(ev: BuildEvaluator, maxItems: number): number {
+  let rate = rates.get(ev);
+  if (rate === undefined) {
+    const top = ev.candidates
+      .map((i) => ({ value: ev.baseOf(i.id).points, cost: i.cost }))
+      .sort((a, b) => b.value - a.value)
+      .slice(0, maxItems);
+    const cost = top.reduce((a, t) => a + t.cost, 0);
+    rate = cost ? (top.reduce((a, t) => a + t.value, 0) / cost) * 0.5 : 0;
+    rates.set(ev, rate);
+  }
+  return rate;
+}
