@@ -1,0 +1,104 @@
+{
+  "items": {
+    "d-va-vesuvius-protocol": {
+      "reason": "Removed in the 2026-08-11 patch.",
+      "patch": "2026-08-11",
+      "removed": true
+    },
+    "d-va-solo-spec": {
+      "reason": "Removed in the 2026-08-11 patch.",
+      "patch": "2026-08-11",
+      "removed": true
+    },
+    "wuyang-hydro-mender": {
+      "reason": "Removed in the 2026-08-11 patch.",
+      "patch": "2026-08-11",
+      "removed": true
+    },
+    "jetpack-cat-recycling-rounds": {
+      "reason": "Added 20% [Purr] Cooldown Reduction.",
+      "patch": "2026-08-11",
+      "buffs": [
+        {
+          "stat": "attackSpeed",
+          "label": "Attack Speed",
+          "value": 15,
+          "unit": "percent"
+        },
+        {
+          "stat": "cooldownReduction",
+          "label": "Cooldown Reduction",
+          "value": 20,
+          "unit": "percent",
+          "ability": "Purr"
+        }
+      ]
+    },
+    "jetpack-cat-purr-imeter-expander": {
+      "reason": "Cost increased to 11000 (Up from 10000).",
+      "patch": "2026-08-11",
+      "cost": 11000
+    },
+    "jetpack-cat-fuel-pod": {
+      "reason": "Cost reduced to 5000 (Down from 10000); listed as a Rare Survival Hero Item.",
+      "patch": "2026-08-11",
+      "cost": 5000,
+      "rarity": "rare"
+    },
+    "wuyang-aquajet-amplifier": {
+      "reason": "Cost reduced to 10000 (Down from 12000).",
+      "patch": "2026-08-11",
+      "cost": 10000
+    },
+    "wuyang-tidekeeper-s-connector": {
+      "reason": "Cost increased to 11000 (Up from 10000); added 10% Ability Power. The cooldown reduction effect also changed (description not updated).",
+      "patch": "2026-08-11",
+      "cost": 11000,
+      "buffs": [
+        {
+          "stat": "weaponPower",
+          "label": "Weapon Power",
+          "value": 10,
+          "unit": "percent"
+        },
+        {
+          "stat": "increasedHealingEffectDuration",
+          "label": "Increased Healing Effect Duration",
+          "ability": "Guardian Wave",
+          "value": 50,
+          "unit": "percent"
+        },
+        {
+          "stat": "abilityPower",
+          "label": "Ability Power",
+          "value": 10,
+          "unit": "percent"
+        }
+      ]
+    },
+    "wuyang-wave-lance": {
+      "reason": "Cost increased to 12000 (Up from 10000); Weapon Power increased to 20% (Up from 10%).",
+      "patch": "2026-08-11",
+      "cost": 12000,
+      "buffs": [
+        {
+          "stat": "weaponPower",
+          "label": "Weapon Power",
+          "value": 20,
+          "unit": "percent"
+        }
+      ]
+    },
+    "wuyang-oceanic-ointment": {
+      "reason": "Cost reduced to 3750 (Down from 4000).",
+      "patch": "2026-08-11",
+      "cost": 3750
+    },
+    "zarya-blastproof-boots": {
+      "reason": "Cost increased to 9000 (Up from 3750); listed as an Epic Survival Hero Item.",
+      "patch": "2026-08-11",
+      "cost": 9000,
+      "rarity": "epic"
+    }
+  }
+}

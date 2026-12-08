@@ -1,0 +1,39 @@
+{
+  "items": {
+    "biolight-overflow": {
+      "reason": "Removed in the 2026-10-06 patch.",
+      "patch": "2026-10-06",
+      "removed": true
+    },
+    "divine-intervention": {
+      "reason": "Shields increased to 75 (Up from 50).",
+      "patch": "2026-10-06",
+      "buffs": [
+        {
+          "stat": "shields",
+          "label": "Shields",
+          "value": 75,
+          "unit": "flat"
+        }
+      ]
+    },
+    "nebula-conduit": {
+      "reason": "Health increased to 75 (Up from 50).",
+      "patch": "2026-10-06",
+      "buffs": [
+        {
+          "stat": "health",
+          "label": "Health",
+          "value": 75,
+          "unit": "flat"
+        },
+        {
+          "stat": "weaponPower",
+          "label": "Weapon Power",
+          "value": 5,
+          "unit": "percent"
+        }
+      ]
+    }
+  }
+}

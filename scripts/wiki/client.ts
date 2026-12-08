@@ -1,9 +1,8 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
+import { politeGet } from "../http";
 
 const API = "https://overwatch.fandom.com/api.php";
-const USER_AGENT = "ow-stadium-builder/0.1 (personal non-commercial project)";
-const DELAY_MS = 1500;
 
 export const RAW_DIR = join(import.meta.dirname, "..", "..", "data", "raw", "wiki");
 
@@ -19,16 +18,9 @@ export interface ClientOptions {
   refresh: boolean;
 }
 
-let lastRequest = 0;
-
 async function apiGet(params: Record<string, string>): Promise<unknown> {
-  const wait = lastRequest + DELAY_MS - Date.now();
-  if (wait > 0) await new Promise((r) => setTimeout(r, wait));
-  lastRequest = Date.now();
-
   const url = `${API}?${new URLSearchParams({ ...params, format: "json", formatversion: "2" })}`;
-  const res = await fetch(url, { headers: { "User-Agent": USER_AGENT } });
-  if (!res.ok) throw new Error(`Wiki API ${res.status} for ${url}`);
+  const res = await politeGet(url);
   const json = (await res.json()) as { error?: { info: string } };
   if (json.error) throw new Error(`Wiki API error: ${json.error.info} (${url})`);
   return json;

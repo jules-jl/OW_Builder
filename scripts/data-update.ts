@@ -1,5 +1,7 @@
 /**
- * Builds public/data/{items,powers,heroes}.json from the Overwatch Fandom wiki.
+ * Builds public/data/{items,powers,heroes}.json from the Overwatch Fandom wiki,
+ * applies data/overrides/, and compares the wiki with the official patch notes
+ * (data/reports/stale.md).
  *
  *   npm run data:update              # uses data/raw/ cache when present
  *   npm run data:update -- --refresh # fetches every page again
@@ -16,7 +18,10 @@ import {
   type Power,
   PowersFile,
 } from "../src/data/schema";
-import { applyOverrides, loadOverrides } from "./overrides";
+import { applyOverrides, loadOverrides, overrideRefs } from "./overrides";
+import { fetchMonth, monthRange, monthUrl } from "./patchnotes/client";
+import { type PatchNote, parsePatchNotes } from "./patchnotes/parse";
+import { analyzeStaleness, renderStaleReport } from "./patchnotes/stale";
 import { type CachedPage, fetchPage, listCategory } from "./wiki/client";
 import {
   lastPatchDate,
@@ -27,6 +32,7 @@ import {
 } from "./wiki/stadium";
 
 const OUT_DIR = join(import.meta.dirname, "..", "public", "data");
+const REPORT_FILE = join(import.meta.dirname, "..", "data", "reports", "stale.md");
 const ITEMS_PAGE = "Stadium/Items";
 const HERO_CATEGORY = "Stadium_hero_pages";
 
@@ -64,6 +70,7 @@ async function writeJson<T>(file: string, schema: z.ZodType<T>, data: T): Promis
 
 async function main(): Promise<void> {
   const opts = { refresh: process.argv.includes("--refresh") };
+  const now = new Date();
 
   const heroTitles = (await listCategory(HERO_CATEGORY, opts)).filter((t) => t.endsWith("/Stadium"));
   const pages: CachedPage[] = [];
@@ -77,7 +84,7 @@ async function main(): Promise<void> {
   const general = parseAbilityPage(itemsPage.wikitext, null);
   const items: Item[] = [...general.items];
   const powers: Power[] = [];
-  const heroes: Hero[] = [];
+  const heroes: Omit<Hero, "staleSince">[] = [];
   const warnings: string[] = [];
 
   for (const page of heroPages) {
@@ -111,28 +118,68 @@ async function main(): Promise<void> {
   ensureUniqueIds(items, "item");
   ensureUniqueIds(powers, "power");
 
+  const overrides = await loadOverrides();
   let finalItems = items;
   let finalPowers = powers;
-  for (const o of await loadOverrides()) {
+  for (const o of overrides) {
     finalItems = applyOverrides(finalItems, o.items, "item");
     finalPowers = applyOverrides(finalPowers, o.powers, "power");
   }
   warnings.push(...priceWarnings(finalItems));
+
+  // Official patch notes, from the month of the oldest wiki update to now.
+  const itemsPageDate = lastPatchDate(itemsPage.wikitext);
+  const wikiDates = [itemsPageDate, ...heroes.map((h) => h.lastPatchDate)].filter((d): d is string => !!d).sort();
+  const patches: PatchNote[] = [];
+  for (const month of monthRange((wikiDates[0] ?? "2025-04").slice(0, 7), now.toISOString().slice(0, 7))) {
+    patches.push(...parsePatchNotes(await fetchMonth(month, { refresh: opts.refresh, now }), monthUrl(month)));
+  }
+  const report = analyzeStaleness({
+    patches,
+    heroes,
+    // Before overrides: an entry removed by an override must still be recognised.
+    entities: [...items.map((i) => ({ ...i, kind: "item" as const })), ...powers.map((p) => ({ ...p, kind: "power" as const }))],
+    itemsPageDate,
+    overrides: overrideRefs(overrides),
+  });
+  await mkdir(join(REPORT_FILE, ".."), { recursive: true });
+  await writeFile(REPORT_FILE, renderStaleReport(report, now.toISOString()));
 
   const meta: DataMeta = {
     generatedAt: pages.map((p) => p.fetchedAt).sort().at(-1)!,
     source: "https://overwatch.fandom.com/wiki/Stadium",
     license: "CC BY-SA 3.0 — Overwatch Wiki contributors (overwatch.fandom.com)",
     revisions: Object.fromEntries(pages.map((p) => [p.title, p.revid])),
+    patch: { wiki: wikiDates.at(-1) ?? null, official: report.latestPatch },
   };
 
+  const finalIds = new Set([...finalItems, ...finalPowers].map((e) => e.id));
   await mkdir(OUT_DIR, { recursive: true });
   await writeJson("items.json", ItemsFile, { meta, items: finalItems });
   await writeJson("powers.json", PowersFile, { meta, powers: finalPowers });
-  await writeJson("heroes.json", HeroesFile, { meta, heroes });
+  await writeJson("heroes.json", HeroesFile, {
+    meta,
+    heroes: heroes.map((h) => ({
+      ...h,
+      // Overrides may remove entries the wiki's example builds still list.
+      exampleBuilds: h.exampleBuilds.map((b) => ({
+        ...b,
+        powers: b.powers.filter((id) => finalIds.has(id)),
+        early: b.early.filter((id) => finalIds.has(id)),
+        late: b.late.filter((id) => finalIds.has(id)),
+        flex: b.flex.filter((id) => finalIds.has(id)),
+      })),
+      staleSince: report.staleSince[h.id] ?? null,
+    })),
+  });
 
   for (const w of warnings) console.warn(`warning: ${w}`);
   console.log(`${heroes.length} heroes, ${finalPowers.length} powers, ${finalItems.length} items written to public/data/`);
+  const staleCount = Object.keys(report.staleSince).length;
+  console.log(
+    `Patch notes up to ${report.latestPatch?.date ?? "?"}: ${staleCount} heroes behind the wiki, ` +
+      `${report.unknownHeroes.length} heroes missing from it. See data/reports/stale.md`,
+  );
 }
 
 main().catch((e: unknown) => {

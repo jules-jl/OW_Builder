@@ -37,6 +37,13 @@
       "Wuyang/Stadium": 379587,
       "Zarya/Stadium": 379495,
       "Zenyatta/Stadium": 379530
+    },
+    "patch": {
+      "wiki": "2026-07-14",
+      "official": {
+        "date": "2026-12-08",
+        "title": "Overwatch Retail Patch Notes – December 8, 2026"
+      }
     }
   },
   "heroes": [
@@ -175,7 +182,8 @@
             "nebula-conduit"
           ]
         }
-      ]
+      ],
+      "staleSince": "2026-08-11"
     },
     {
       "id": "ashe",
@@ -313,7 +321,8 @@
             "phantasmic-flux"
           ]
         }
-      ]
+      ],
+      "staleSince": "2026-08-11"
     },
     {
       "id": "brigitte",
@@ -456,7 +465,8 @@
             "divine-intervention"
           ]
         }
-      ]
+      ],
+      "staleSince": null
     },
     {
       "id": "cassidy",
@@ -592,7 +602,8 @@
             "the-closer"
           ]
         }
-      ]
+      ],
+      "staleSince": "2026-11-03"
     },
     {
       "id": "d-va",
@@ -719,8 +730,7 @@
           "early": [
             "compensator",
             "weapon-grease",
-            "armored-vest",
-            "d-va-solo-spec"
+            "armored-vest"
           ],
           "late": [
             "icy-coolant",
@@ -735,7 +745,8 @@
             "the-closer"
           ]
         }
-      ]
+      ],
+      "staleSince": "2026-08-11"
     },
     {
       "id": "doomfist",
@@ -873,7 +884,8 @@
             "ogundimu-reduction-field"
           ]
         }
-      ]
+      ],
+      "staleSince": null
     },
     {
       "id": "freja",
@@ -1005,7 +1017,8 @@
             "el-sa-ka-suppressor"
           ]
         }
-      ]
+      ],
+      "staleSince": "2026-12-08"
     },
     {
       "id": "genji",
@@ -1145,7 +1158,8 @@
             "el-sa-ka-suppressor"
           ]
         }
-      ]
+      ],
+      "staleSince": "2026-09-08"
     },
     {
       "id": "hazard",
@@ -1280,7 +1294,8 @@
             "hazard-touch-up-s-touch-up"
           ]
         }
-      ]
+      ],
+      "staleSince": null
     },
     {
       "id": "jetpack-cat",
@@ -1331,7 +1346,8 @@
           "description": "Gains 20% less Health, Armor, and Shields from items and cash."
         }
       ],
-      "exampleBuilds": []
+      "exampleBuilds": [],
+      "staleSince": "2026-08-11"
     },
     {
       "id": "junker-queen",
@@ -1466,7 +1482,8 @@
             "junker-queen-undying-loyalty"
           ]
         }
-      ]
+      ],
+      "staleSince": "2026-09-08"
     },
     {
       "id": "junkrat",
@@ -1600,7 +1617,8 @@
             "sonic-recharger"
           ]
         }
-      ]
+      ],
+      "staleSince": "2026-08-11"
     },
     {
       "id": "juno",
@@ -1732,7 +1750,8 @@
             "sundering-vial"
           ]
         }
-      ]
+      ],
+      "staleSince": null
     },
     {
       "id": "kiriko",
@@ -1860,7 +1879,8 @@
             "booster-jets"
           ]
         }
-      ]
+      ],
+      "staleSince": "2026-08-11"
     },
     {
       "id": "lucio",
@@ -1991,7 +2011,8 @@
             "cybervenom"
           ]
         }
-      ]
+      ],
+      "staleSince": null
     },
     {
       "id": "mei",
@@ -2127,7 +2148,8 @@
             "nebula-conduit"
           ]
         }
-      ]
+      ],
+      "staleSince": null
     },
     {
       "id": "mercy",
@@ -2271,7 +2293,8 @@
             "nebula-conduit"
           ]
         }
-      ]
+      ],
+      "staleSince": null
     },
     {
       "id": "moira",
@@ -2403,7 +2426,8 @@
             "sonic-recharger"
           ]
         }
-      ]
+      ],
+      "staleSince": null
     },
     {
       "id": "orisa",
@@ -2536,7 +2560,8 @@
             "liquid-nitrogen"
           ]
         }
-      ]
+      ],
+      "staleSince": "2026-08-11"
     },
     {
       "id": "pharah",
@@ -2672,7 +2697,8 @@
             "divine-intervention"
           ]
         }
-      ]
+      ],
+      "staleSince": null
     },
     {
       "id": "reaper",
@@ -2804,7 +2830,8 @@
             "el-sa-ka-suppressor"
           ]
         }
-      ]
+      ],
+      "staleSince": null
     },
     {
       "id": "reinhardt",
@@ -2935,7 +2962,8 @@
             "cybervenom"
           ]
         }
-      ]
+      ],
+      "staleSince": null
     },
     {
       "id": "sigma",
@@ -3063,7 +3091,8 @@
             "rustung-von-wilhelm"
           ]
         }
-      ]
+      ],
+      "staleSince": null
     },
     {
       "id": "sojourn",
@@ -3197,7 +3226,8 @@
             "overdrive-core"
           ]
         }
-      ]
+      ],
+      "staleSince": "2026-11-03"
     },
     {
       "id": "soldier-76",
@@ -3325,7 +3355,8 @@
             "divine-intervention"
           ]
         }
-      ]
+      ],
+      "staleSince": null
     },
     {
       "id": "torbjorn",
@@ -3471,7 +3502,8 @@
             "el-sa-ka-suppressor"
           ]
         }
-      ]
+      ],
+      "staleSince": null
     },
     {
       "id": "tracer",
@@ -3600,7 +3632,8 @@
             "mark-of-the-kitsune"
           ]
         }
-      ]
+      ],
+      "staleSince": "2026-08-11"
     },
     {
       "id": "vendetta",
@@ -3739,7 +3772,8 @@
             "divine-intervention"
           ]
         }
-      ]
+      ],
+      "staleSince": "2026-09-08"
     },
     {
       "id": "winston",
@@ -3879,7 +3913,8 @@
             "weapon-jammer"
           ]
         }
-      ]
+      ],
+      "staleSince": "2026-11-03"
     },
     {
       "id": "wuyang",
@@ -3951,7 +3986,6 @@
           ],
           "flex": [
             "jet-skates",
-            "wuyang-hydro-mender",
             "wuyang-wuxing-waveriders",
             "nebula-conduit"
           ]
@@ -4012,7 +4046,8 @@
             "nebula-conduit"
           ]
         }
-      ]
+      ],
+      "staleSince": "2026-08-11"
     },
     {
       "id": "zarya",
@@ -4147,7 +4182,8 @@
             "martian-mender"
           ]
         }
-      ]
+      ],
+      "staleSince": null
     },
     {
       "id": "zenyatta",
@@ -4287,7 +4323,8 @@
             "volskaya-ordnance"
           ]
         }
-      ]
+      ],
+      "staleSince": null
     }
   ]
 }

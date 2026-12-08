@@ -5,9 +5,16 @@ import { Item, Power } from "../src/data/schema";
 
 /**
  * Manual corrections applied on top of the wiki data.
- * Every entry must say why it exists, so it can be dropped once the wiki is fixed.
+ * Every entry must say why it exists, so it can be dropped once the wiki is fixed,
+ * and, when it comes from a patch, which one (the stale report then knows it is covered).
  */
-const reason = { reason: z.string().min(1) };
+const reason = {
+  reason: z.string().min(1),
+  /** Official patch the correction comes from (YYYY-MM-DD). */
+  patch: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+  /** The patch removed this entry from the game. */
+  removed: z.literal(true).optional(),
+};
 const ItemOverride = Item.omit({ id: true }).partial().extend(reason).strict();
 const PowerOverride = Power.omit({ id: true }).partial().extend(reason).strict();
 
@@ -34,10 +41,12 @@ export async function loadOverrides(dir = OVERRIDES_DIR): Promise<OverridesFile[
   );
 }
 
-/** Returns a copy of `entries` with the overrides merged in. Unknown ids are an error. */
+type OverrideMeta = { reason: string; patch?: string; removed?: true };
+
+/** Returns a copy of `entries` with the overrides merged in, removed entries dropped. Unknown ids are an error. */
 export function applyOverrides<T extends { id: string }>(
   entries: T[],
-  overrides: Record<string, { reason: string }> | undefined,
+  overrides: Record<string, OverrideMeta> | undefined,
   kind: string,
 ): T[] {
   if (!overrides) return entries;
@@ -45,10 +54,19 @@ export function applyOverrides<T extends { id: string }>(
   for (const id of Object.keys(overrides)) {
     if (!ids.has(id)) throw new Error(`Override for unknown ${kind} "${id}"`);
   }
-  return entries.map((e) => {
+  return entries.flatMap((e) => {
     const o = overrides[e.id];
-    if (!o) return e;
-    const { reason: _reason, ...patch } = o;
-    return { ...e, ...patch };
+    if (!o) return [e];
+    if (o.removed) return [];
+    const { reason: _reason, patch: _patch, removed: _removed, ...values } = o;
+    return [{ ...e, ...values }];
   });
+}
+
+/** Every override, flattened, for the stale report. */
+export function overrideRefs(files: OverridesFile[]): { kind: "item" | "power"; id: string; patch?: string }[] {
+  return files.flatMap((f) => [
+    ...Object.entries(f.items ?? {}).map(([id, o]) => ({ kind: "item" as const, id, patch: o.patch })),
+    ...Object.entries(f.powers ?? {}).map(([id, o]) => ({ kind: "power" as const, id, patch: o.patch })),
+  ]);
 }

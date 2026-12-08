@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { applyOverrides, loadOverrides, OverridesFile } from "./overrides";
+import { applyOverrides, loadOverrides, OverridesFile, overrideRefs } from "./overrides";
 
 describe("overrides", () => {
   const items = [
@@ -14,6 +14,26 @@ describe("overrides", () => {
       { id: "b", cost: 4000, rarity: "rare" },
     ]);
     expect(items[0]?.rarity).toBe("");
+  });
+
+  it("drops entries removed by a patch and does not copy override metadata", () => {
+    const out = applyOverrides(
+      items,
+      { a: { removed: true, patch: "2026-10-06", reason: "removed" }, b: { cost: 4500, patch: "2026-10-06", reason: "patch" } as never },
+      "item",
+    );
+    expect(out).toEqual([{ id: "b", cost: 4500, rarity: "rare" }]);
+  });
+
+  it("lists overrides for the stale report", () => {
+    const file = OverridesFile.parse({
+      items: { a: { cost: 1, reason: "x", patch: "2026-10-06" } },
+      powers: { p: { reason: "y", removed: true } },
+    });
+    expect(overrideRefs([file])).toEqual([
+      { kind: "item", id: "a", patch: "2026-10-06" },
+      { kind: "power", id: "p", patch: undefined },
+    ]);
   });
 
   it("fails on an override for an unknown id", () => {

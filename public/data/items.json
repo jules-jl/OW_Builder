@@ -37,6 +37,13 @@
       "Wuyang/Stadium": 379587,
       "Zarya/Stadium": 379495,
       "Zenyatta/Stadium": 379530
+    },
+    "patch": {
+      "wiki": "2026-07-14",
+      "official": {
+        "date": "2026-12-08",
+        "title": "Overwatch Retail Patch Notes – December 8, 2026"
+      }
     }
   },
   "items": [
@@ -701,31 +708,6 @@
       ],
       "description": "",
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_General_Custom_Stock.png"
-    },
-    {
-      "id": "biolight-overflow",
-      "name": "Biolight Overflow",
-      "hero": null,
-      "category": "ability",
-      "rarity": "rare",
-      "cost": 4000,
-      "buffs": [
-        {
-          "stat": "health",
-          "label": "Health",
-          "value": 25,
-          "unit": "flat"
-        },
-        {
-          "stat": "abilityPower",
-          "label": "Ability Power",
-          "value": 5,
-          "unit": "percent"
-        }
-      ],
-      "description": "When you spend your Ultimate Charge, cleanse yourself and grant nearby allies 75 Overhealth for 3s.",
-      "details": "* Overhealth is granted to you as well.",
-      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_General_Biolight_Overflow.png"
     },
     {
       "id": "energized-bracers",
@@ -1507,7 +1489,7 @@
         {
           "stat": "shields",
           "label": "Shields",
-          "value": 50,
+          "value": 75,
           "unit": "flat"
         }
       ],
@@ -1759,7 +1741,7 @@
         {
           "stat": "health",
           "label": "Health",
-          "value": 50,
+          "value": 75,
           "unit": "flat"
         },
         {
@@ -3153,25 +3135,6 @@
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_D.Va_Mastermind's_Mitigator.png"
     },
     {
-      "id": "d-va-vesuvius-protocol",
-      "name": "Vesuvius Protocol",
-      "hero": "d-va",
-      "category": "ability",
-      "rarity": "rare",
-      "cost": 4000,
-      "buffs": [
-        {
-          "stat": "abilityPower",
-          "label": "Ability Power",
-          "value": 10,
-          "unit": "percent"
-        }
-      ],
-      "description": "Using [Self-Destruct] drops lava nearby that deals 80 damage every 1s.",
-      "affectedAbility": "Self-Destruct",
-      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_D.Va_Vesuvius_Protocol.png"
-    },
-    {
       "id": "d-va-busan-blaster",
       "name": "Busan Blaster",
       "hero": "d-va",
@@ -3273,25 +3236,6 @@
       "details": "* Damage reduced is counted as damage mitigated by Defense Matrix.",
       "affectedAbility": "Defense Matrix",
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_D.Va_Plot_Armor.png"
-    },
-    {
-      "id": "d-va-solo-spec",
-      "name": "Solo Spec",
-      "hero": "d-va",
-      "category": "survival",
-      "rarity": "rare",
-      "cost": 4000,
-      "buffs": [
-        {
-          "stat": "armor",
-          "label": "Armor",
-          "value": 25,
-          "unit": "flat"
-        }
-      ],
-      "description": "While [Defense Matrix] is active, gain Shields equal to 10% of the damage mitigated, up to 100. Resets when your [Mech] is destroyed.",
-      "affectedAbility": "Defense Matrix",
-      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_D.Va_Solo_Spec.png"
     },
     {
       "id": "d-va-galvanized-core",
@@ -4316,6 +4260,13 @@
           "label": "Attack Speed",
           "value": 15,
           "unit": "percent"
+        },
+        {
+          "stat": "cooldownReduction",
+          "label": "Cooldown Reduction",
+          "ability": "Purr",
+          "value": 20,
+          "unit": "percent"
         }
       ],
       "description": "While [Purr] is active, restore 20% Max Ammo every 1s.",
@@ -4351,7 +4302,7 @@
       "hero": "jetpack-cat",
       "category": "ability",
       "rarity": "epic",
-      "cost": 10000,
+      "cost": 11000,
       "buffs": [
         {
           "stat": "abilityPower",
@@ -4418,8 +4369,8 @@
       "name": "Fuel Pod",
       "hero": "jetpack-cat",
       "category": "survival",
-      "rarity": "epic",
-      "cost": 10000,
+      "rarity": "rare",
+      "cost": 5000,
       "buffs": [
         {
           "stat": "shields",
@@ -8845,12 +8796,12 @@
       "hero": "wuyang",
       "category": "weapon",
       "rarity": "epic",
-      "cost": 10000,
+      "cost": 12000,
       "buffs": [
         {
           "stat": "weaponPower",
           "label": "Weapon Power",
-          "value": 10,
+          "value": 20,
           "unit": "percent"
         }
       ],
@@ -8864,7 +8815,7 @@
       "hero": "wuyang",
       "category": "weapon",
       "rarity": "epic",
-      "cost": 12000,
+      "cost": 10000,
       "buffs": [
         {
           "stat": "weaponPower",
@@ -8889,7 +8840,7 @@
       "hero": "wuyang",
       "category": "weapon",
       "rarity": "epic",
-      "cost": 10000,
+      "cost": 11000,
       "buffs": [
         {
           "stat": "weaponPower",
@@ -8902,6 +8853,12 @@
           "label": "Increased Healing Effect Duration",
           "ability": "Guardian Wave",
           "value": 50,
+          "unit": "percent"
+        },
+        {
+          "stat": "abilityPower",
+          "label": "Ability Power",
+          "value": 10,
           "unit": "percent"
         }
       ],
@@ -8962,7 +8919,7 @@
       "hero": "wuyang",
       "category": "survival",
       "rarity": "rare",
-      "cost": 4000,
+      "cost": 3750,
       "buffs": [
         {
           "stat": "health",
@@ -8973,24 +8930,6 @@
       ],
       "description": "Empowered [Water Orb]'s explosion and [Guardian Wave] can remove Burn.",
       "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Wuyang_Oceanic_Ointment.png"
-    },
-    {
-      "id": "wuyang-hydro-mender",
-      "name": "Hydro Mender",
-      "hero": "wuyang",
-      "category": "survival",
-      "rarity": "rare",
-      "cost": 4000,
-      "buffs": [
-        {
-          "stat": "shields",
-          "label": "Shields",
-          "value": 25,
-          "unit": "flat"
-        }
-      ],
-      "description": "While [Rushing Torrent] is active, restore 20% of your Shields every second.",
-      "image": "https://overwatch.fandom.com/wiki/Special:FilePath/Item_Wuyang_Hydro_Mender.png"
     },
     {
       "id": "wuyang-aerial-surf",
@@ -9203,8 +9142,8 @@
       "name": "Blastproof Boots",
       "hero": "zarya",
       "category": "survival",
-      "rarity": "rare",
-      "cost": 3750,
+      "rarity": "epic",
+      "cost": 9000,
       "buffs": [
         {
           "stat": "health",

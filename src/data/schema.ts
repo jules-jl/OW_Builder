@@ -62,6 +62,8 @@ export const Hero = z.object({
   /** Stadium-only passive rules ("Stadium Passive" entries). */
   passives: z.array(z.object({ name: z.string(), description: z.string() })),
   exampleBuilds: z.array(ExampleBuild),
+  /** Date of the oldest official patch that changed this hero after its wiki page; null when up to date. */
+  staleSince: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).nullable(),
 });
 
 export const DataMeta = z.object({
@@ -70,6 +72,12 @@ export const DataMeta = z.object({
   license: z.string(),
   /** Wiki revision id of every page used, keyed by page title. */
   revisions: z.record(z.string(), z.number()),
+  patch: z.object({
+    /** Latest balance change date found on the wiki pages. */
+    wiki: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).nullable(),
+    /** Latest official patch read when the data was generated. */
+    official: z.object({ date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), title: z.string() }).nullable(),
+  }),
 });
 
 export const ItemsFile = z.object({ meta: DataMeta, items: z.array(Item) });
