@@ -37,5 +37,107 @@
     "Catnapper": 0.07,
     "Frenetic Flight": 0.02
   },
-  "styles": []
+  "styles": [
+    {
+      "id": "purr-machine",
+      "name": "Purr Machine",
+      "description": "Purr prolongé et renforcé : zone de soin qui blesse les ennemis proches et donne de l'overhealth. Puissance de capacité et recharge.",
+      "stats": {
+        "weaponPower": 0.35,
+        "abilityPower": 0.55,
+        "cooldownReduction": 0.45,
+        "abilityLifesteal": 0.12
+      },
+      "abilities": {
+        "Biotic Pawjectiles": 0.33,
+        "Purr": 0.35,
+        "Lifeline": 0.15,
+        "Catnapper": 0.1,
+        "Frenetic Flight": 0.07
+      },
+      "powers": [
+        "jetpack-cat-purr-sistence",
+        "jetpack-cat-lindholm-inspiration",
+        "jetpack-cat-territorial",
+        "jetpack-cat-tomcat-reserves"
+      ],
+      "matchups": {
+        "burst": 0.02,
+        "dive": 0.01,
+        "melee": 0.01,
+        "longRange": -0.01,
+        "crit": -0.01,
+        "flying": 0.005
+      },
+      "sources": "Style écrit à la main d'après les pouvoirs et objets du héros (wiki Jetpack Cat/Stadium). Matchups : estimations, en cohérence avec Counterwatch (Jetpack Cat domine les compos sans hitscan, souffre contre Ashe, Soldat: 76, Cassidy, Juno)."
+    },
+    {
+      "id": "lifeline-link",
+      "name": "Lifeline Link",
+      "description": "Soigneuse d'arme : Pawjectiles qui rebondissent, Lifeline sur deux alliés, vitesse et carburant. Puissance d'arme.",
+      "stats": {
+        "weaponPower": 0.5,
+        "abilityPower": 0.35,
+        "cooldownReduction": 0.3,
+        "attackSpeed": 0.45
+      },
+      "abilities": {
+        "Biotic Pawjectiles": 0.5,
+        "Lifeline": 0.25,
+        "Purr": 0.15,
+        "Catnapper": 0.05,
+        "Frenetic Flight": 0.05
+      },
+      "powers": [
+        "jetpack-cat-battle-fur-mation",
+        "jetpack-cat-bouncing-biscuits",
+        "jetpack-cat-tow-beans",
+        "jetpack-cat-ambidex-fur-ous"
+      ],
+      "matchups": {
+        "burst": 0.015,
+        "dive": 0.015,
+        "flying": 0.01,
+        "cc": -0.01,
+        "longRange": -0.005
+      },
+      "sources": "Style écrit à la main d'après les pouvoirs et objets du héros (wiki Jetpack Cat/Stadium). Matchups : estimations, en cohérence avec Counterwatch (Jetpack Cat domine les compos sans hitscan, souffre contre Ashe, Soldat: 76, Cassidy, Juno)."
+    },
+    {
+      "id": "kamikaze-kitty",
+      "name": "Kamikaze Kitty",
+      "description": "Plongeon explosif : Bell Bomb, Zoomies, Catnapper qui ralentit et Frenzy. Puissance de capacité et recharge, pour tuer plutôt que soigner.",
+      "stats": {
+        "weaponPower": 0.3,
+        "abilityPower": 0.55,
+        "cooldownReduction": 0.5,
+        "abilityLifesteal": 0.1
+      },
+      "abilities": {
+        "Biotic Pawjectiles": 0.3,
+        "Catnapper": 0.25,
+        "Lifeline": 0.2,
+        "Frenetic Flight": 0.12,
+        "Purr": 0.13
+      },
+      "powers": [
+        "jetpack-cat-bell-bomb",
+        "jetpack-cat-zoomies",
+        "jetpack-cat-scratch-ageddon",
+        "jetpack-cat-frenzy"
+      ],
+      "matchups": {
+        "barrier": 0.015,
+        "deployables": 0.015,
+        "melee": 0.015,
+        "healer": 0.01,
+        "flying": 0.01,
+        "longRange": -0.015,
+        "crit": -0.02,
+        "burst": -0.015,
+        "cc": -0.015
+      },
+      "sources": "Style écrit à la main d'après les pouvoirs et objets du héros (wiki Jetpack Cat/Stadium). Matchups : estimations, en cohérence avec Counterwatch (Jetpack Cat domine les compos sans hitscan, souffre contre Ashe, Soldat: 76, Cassidy, Juno)."
+    }
+  ]
 }

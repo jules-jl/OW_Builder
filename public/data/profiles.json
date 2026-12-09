@@ -1250,7 +1250,109 @@
       "Catnapper": 0.07,
       "Frenetic Flight": 0.02
     },
-    "styles": []
+    "styles": [
+      {
+        "id": "purr-machine",
+        "name": "Purr Machine",
+        "description": "Purr prolongé et renforcé : zone de soin qui blesse les ennemis proches et donne de l'overhealth. Puissance de capacité et recharge.",
+        "stats": {
+          "weaponPower": 0.35,
+          "abilityPower": 0.55,
+          "cooldownReduction": 0.45,
+          "abilityLifesteal": 0.12
+        },
+        "abilities": {
+          "Biotic Pawjectiles": 0.33,
+          "Purr": 0.35,
+          "Lifeline": 0.15,
+          "Catnapper": 0.1,
+          "Frenetic Flight": 0.07
+        },
+        "powers": [
+          "jetpack-cat-purr-sistence",
+          "jetpack-cat-lindholm-inspiration",
+          "jetpack-cat-territorial",
+          "jetpack-cat-tomcat-reserves"
+        ],
+        "matchups": {
+          "burst": 0.02,
+          "dive": 0.01,
+          "melee": 0.01,
+          "longRange": -0.01,
+          "crit": -0.01,
+          "flying": 0.005
+        },
+        "sources": "Style écrit à la main d'après les pouvoirs et objets du héros (wiki Jetpack Cat/Stadium). Matchups : estimations, en cohérence avec Counterwatch (Jetpack Cat domine les compos sans hitscan, souffre contre Ashe, Soldat: 76, Cassidy, Juno)."
+      },
+      {
+        "id": "lifeline-link",
+        "name": "Lifeline Link",
+        "description": "Soigneuse d'arme : Pawjectiles qui rebondissent, Lifeline sur deux alliés, vitesse et carburant. Puissance d'arme.",
+        "stats": {
+          "weaponPower": 0.5,
+          "abilityPower": 0.35,
+          "cooldownReduction": 0.3,
+          "attackSpeed": 0.45
+        },
+        "abilities": {
+          "Biotic Pawjectiles": 0.5,
+          "Lifeline": 0.25,
+          "Purr": 0.15,
+          "Catnapper": 0.05,
+          "Frenetic Flight": 0.05
+        },
+        "powers": [
+          "jetpack-cat-battle-fur-mation",
+          "jetpack-cat-bouncing-biscuits",
+          "jetpack-cat-tow-beans",
+          "jetpack-cat-ambidex-fur-ous"
+        ],
+        "matchups": {
+          "burst": 0.015,
+          "dive": 0.015,
+          "flying": 0.01,
+          "cc": -0.01,
+          "longRange": -0.005
+        },
+        "sources": "Style écrit à la main d'après les pouvoirs et objets du héros (wiki Jetpack Cat/Stadium). Matchups : estimations, en cohérence avec Counterwatch (Jetpack Cat domine les compos sans hitscan, souffre contre Ashe, Soldat: 76, Cassidy, Juno)."
+      },
+      {
+        "id": "kamikaze-kitty",
+        "name": "Kamikaze Kitty",
+        "description": "Plongeon explosif : Bell Bomb, Zoomies, Catnapper qui ralentit et Frenzy. Puissance de capacité et recharge, pour tuer plutôt que soigner.",
+        "stats": {
+          "weaponPower": 0.3,
+          "abilityPower": 0.55,
+          "cooldownReduction": 0.5,
+          "abilityLifesteal": 0.1
+        },
+        "abilities": {
+          "Biotic Pawjectiles": 0.3,
+          "Catnapper": 0.25,
+          "Lifeline": 0.2,
+          "Frenetic Flight": 0.12,
+          "Purr": 0.13
+        },
+        "powers": [
+          "jetpack-cat-bell-bomb",
+          "jetpack-cat-zoomies",
+          "jetpack-cat-scratch-ageddon",
+          "jetpack-cat-frenzy"
+        ],
+        "matchups": {
+          "barrier": 0.015,
+          "deployables": 0.015,
+          "melee": 0.015,
+          "healer": 0.01,
+          "flying": 0.01,
+          "longRange": -0.015,
+          "crit": -0.02,
+          "burst": -0.015,
+          "cc": -0.015
+        },
+        "sources": "Style écrit à la main d'après les pouvoirs et objets du héros (wiki Jetpack Cat/Stadium). Matchups : estimations, en cohérence avec Counterwatch (Jetpack Cat domine les compos sans hitscan, souffre contre Ashe, Soldat: 76, Cassidy, Juno)."
+      }
+    ]
   },
   "junker-queen": {
     "hero": "junker-queen",
@@ -2599,7 +2701,116 @@
       "Ravenous Vortex": 0.08,
       "Annihilation": 0.04
     },
-    "styles": []
+    "styles": [
+      {
+        "id": "double-vortex",
+        "name": "Double Vortex",
+        "description": "Ravenous Vortex en rafale : plus grand, plus rapide à relancer, qui ignore l'armure, avec soin dans la forme Nemesis. Puissance de capacité et recharge.",
+        "stats": {
+          "weaponPower": 0.4,
+          "abilityPower": 0.55,
+          "cooldownReduction": 0.5,
+          "abilityLifesteal": 0.1
+        },
+        "abilities": {
+          "Void Accelerator": 0.3,
+          "Ravenous Vortex": 0.3,
+          "Pummel": 0.1,
+          "Annihilation": 0.1,
+          "Nemesis Form": 0.08,
+          "Void Barrier": 0.06,
+          "Block": 0.06
+        },
+        "powers": [
+          "ramattra-insatiable-spiral",
+          "ramattra-ravaging-vortex",
+          "ramattra-second-phase",
+          "ramattra-final-form"
+        ],
+        "matchups": {
+          "armor": 0.02,
+          "dive": 0.02,
+          "melee": 0.015,
+          "deployables": 0.01,
+          "barrier": 0.01,
+          "healer": 0.01,
+          "cc": -0.015,
+          "flying": -0.01,
+          "longRange": -0.01
+        },
+        "sources": "Style écrit à la main d'après les pouvoirs et objets du héros (wiki Ramattra/Stadium) et la compilation de matchups du 2026-12-09 (vortex qui ignorent l'armure, bon contre les tanks de plongeon, faible contre les volants et le poke). Matchups : estimations."
+      },
+      {
+        "id": "nemesis-brawler",
+        "name": "Nemesis Brawler",
+        "description": "Au corps à corps en forme Nemesis : Pummel, dash du Breakout, Annihilation allongée et soin du Block. Puissance d'arme et vitesse d'attaque.",
+        "stats": {
+          "weaponPower": 0.6,
+          "abilityPower": 0.3,
+          "attackSpeed": 0.5,
+          "weaponLifesteal": 0.12
+        },
+        "abilities": {
+          "Pummel": 0.3,
+          "Void Accelerator": 0.2,
+          "Annihilation": 0.2,
+          "Nemesis Form": 0.1,
+          "Block": 0.1,
+          "Ravenous Vortex": 0.1
+        },
+        "powers": [
+          "ramattra-dreadknight",
+          "ramattra-breakout",
+          "ramattra-conversion-protocol",
+          "ramattra-retaliation"
+        ],
+        "matchups": {
+          "melee": 0.02,
+          "dive": 0.02,
+          "mobile": 0.005,
+          "cc": 0.01,
+          "flying": -0.025,
+          "longRange": -0.025
+        },
+        "sources": "Style écrit à la main d'après les pouvoirs et objets du héros (wiki Ramattra/Stadium) et la compilation de matchups du 2026-12-09 (vortex qui ignorent l'armure, bon contre les tanks de plongeon, faible contre les volants et le poke). Matchups : estimations."
+      },
+      {
+        "id": "void-rampart",
+        "name": "Void Rampart",
+        "description": "Poke derrière la barrière : charge de barrière en plus, projectiles renforcés en la traversant, nanites et rafales. Puissance d'arme.",
+        "stats": {
+          "weaponPower": 0.85,
+          "abilityPower": 0.15,
+          "attackSpeed": 0.7,
+          "cooldownReduction": 0.2
+        },
+        "abilities": {
+          "Void Accelerator": 0.6,
+          "Void Barrier": 0.15,
+          "Pummel": 0.08,
+          "Block": 0.05,
+          "Nemesis Form": 0.05,
+          "Ravenous Vortex": 0.04,
+          "Annihilation": 0.03
+        },
+        "powers": [
+          "ramattra-ramparts",
+          "ramattra-recursion-relay",
+          "ramattra-void-blight",
+          "ramattra-void-surge"
+        ],
+        "matchups": {
+          "longRange": 0.015,
+          "flying": 0.015,
+          "barrier": 0.02,
+          "burst": 0.015,
+          "healer": 0.01,
+          "dive": -0.015,
+          "melee": -0.015
+        },
+        "sources": "Style écrit à la main d'après les pouvoirs et objets du héros (wiki Ramattra/Stadium) et la compilation de matchups du 2026-12-09 (vortex qui ignorent l'armure, bon contre les tanks de plongeon, faible contre les volants et le poke). Matchups : estimations."
+      }
+    ]
   },
   "reaper": {
     "hero": "reaper",

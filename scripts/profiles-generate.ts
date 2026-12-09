@@ -6,7 +6,7 @@
  */
 import { readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
-import { HeroesFile, ItemsFile, PowersFile, Profile, StyleMatchupsFile } from "../src/data/schema";
+import { HeroesFile, ItemsFile, PowersFile, Profile, StyleMatchupsFile, CustomStylesFile } from "../src/data/schema";
 import { generateProfile } from "./profiles/generate";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -18,6 +18,7 @@ async function main(): Promise<void> {
   const { powers } = PowersFile.parse(await read("public/data/powers.json"));
   const powerIds = new Set(powers.map((p) => p.id));
   const styleMatchups = StyleMatchupsFile.parse(await read("data/style-matchups.json"));
+  const custom = CustomStylesFile.parse(await read("data/custom-styles.json"));
   const roles = (await read("data/tags/heroes.json")) as Record<string, { role: "tank" | "damage" | "support" }>;
 
   let written = 0;
@@ -31,7 +32,7 @@ async function main(): Promise<void> {
     }
     const role = roles[hero.id]?.role;
     if (!role) throw new Error(`data/tags/heroes.json has no role for "${hero.id}"`);
-    await writeFile(file, JSON.stringify(generateProfile(hero, role, items, powerIds, styleMatchups), null, 2) + "\n");
+    await writeFile(file, JSON.stringify(generateProfile(hero, role, items, powerIds, styleMatchups, custom), null, 2) + "\n");
     written++;
   }
   console.log(`${written} profiles generated, ${kept} reviewed ones kept.`);

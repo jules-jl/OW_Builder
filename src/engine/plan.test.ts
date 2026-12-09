@@ -183,8 +183,8 @@ describe("planMatch: Junkrat's styles", () => {
   });
 
   it("has no style for a hero whose profile has none", () => {
-    // Jetpack Cat has no example build on the wiki, so its generated profile has no style.
-    const plan = planMatch(data, { hero: "jetpack-cat", mode: "quickplay", enemies: ["ana"] });
+    const bare = { ...data, profiles: { ...data.profiles, junkrat: { ...data.profiles.junkrat!, styles: [] } } };
+    const plan = planMatch(bare, { hero: "junkrat", mode: "quickplay", enemies: ["ana"] });
     expect(plan.style).toBeNull();
     expect(plan.styles).toEqual([]);
   });

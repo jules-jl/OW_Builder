@@ -53,6 +53,15 @@ describe("public/data", () => {
     }
   });
 
+  it("gives Jetpack Cat and Ramattra, which have no example build, hand-written styles", () => {
+    const profiles = ProfilesFile.parse(profilesJson);
+    for (const hero of ["jetpack-cat", "ramattra"]) {
+      const styles = profiles[hero]!.styles;
+      expect(styles.length, hero).toBe(3);
+      for (const s of styles) expect(s.powers.length, `${hero}/${s.id}`).toBe(4);
+    }
+  });
+
   it("only references known ids", () => {
     const heroIds = new Set(heroes.map((h) => h.id));
     const ids = new Set([...items, ...powers].map((e) => e.id));

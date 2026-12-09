@@ -272,3 +272,7 @@ export const StyleMatchupsFile = z.object({
   styles: z.record(z.string(), z.record(z.string(), z.object({ matchups: z.partialRecord(HeroTag, z.number()), why: z.string() }))),
 });
 export type StyleMatchupsFile = z.infer<typeof StyleMatchupsFile>;
+
+/** data/custom-styles.json: styles written by hand, added to the ones generated from the wiki's example builds. */
+export const CustomStylesFile = z.object({ sources: z.string(), styles: z.record(z.string(), z.array(Style)) });
+export type CustomStylesFile = z.infer<typeof CustomStylesFile>;

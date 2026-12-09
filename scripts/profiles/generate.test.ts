@@ -99,6 +99,13 @@ describe("generateProfile", () => {
     expect(other!.matchups).toEqual({});
   });
 
+  it("adds the hand-written styles after the generated ones", () => {
+    const written = { id: "mine", name: "Mine", description: "", stats: {}, abilities: {}, powers: [], matchups: {}, sources: "" };
+    const build = { name: "A", description: "", powers: [], early: [], late: [], flex: [] };
+    const profile = generateProfile(hero({ exampleBuilds: [build] }), "damage", [], undefined, undefined, { sources: "", styles: { h: [written] } });
+    expect(profile.styles.map((s) => s.id)).toEqual(["a", "mine"]);
+  });
+
   it("is marked as not reviewed and has one style per example build", () => {
     const p = generateProfile(hero({ exampleBuilds: [{ name: "A", description: "", powers: [], early: [], late: [], flex: [] }] }), "support", []);
     expect(p.reviewed).toBe(false);
