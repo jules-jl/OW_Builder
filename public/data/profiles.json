@@ -2874,11 +2874,13 @@
           "dive": 0.015,
           "melee": 0.01,
           "flying": -0.02,
-          "longRange": -0.02,
-          "cc": -0.015,
-          "burst": -0.01
+          "longRange": -0.01,
+          "cc": -0.005,
+          "burst": 0,
+          "healer": 0.01
         },
-        "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Matchups : estimations (Death Blossom après Shadow Step : zone de choc, vulnérable au contrôle), voir data/style-matchups.json."
+        "burst": 0.8,
+        "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Matchups : estimations (Death Blossom après Shadow Step : dégâts de zone très rapides, qui tuent avant d'être tué (le burst adverse ne le pénalise plus) ; le contrôle peut interrompre Shadow Step, et la longue portée reste hors d'atteinte), voir data/style-matchups.json."
       },
       {
         "id": "shotgun-reaping",
@@ -2921,7 +2923,7 @@
           "reaper-wall-of-life-and-death"
         ],
         "matchups": {
-          "burst": 0.02,
+          "burst": 0.01,
           "cc": 0.005,
           "dive": 0.01,
           "flying": -0.015,
@@ -2960,6 +2962,7 @@
           "flying": -0.02,
           "cc": -0.01
         },
+        "burst": 0.6,
         "sources": "Style écrit à la main d'après un build populaire cité par le joueur (Shrouded Shrapnel, Wraith Renewal, Spirited to Slay ; quatrième pouvoir : Bloodletters, pour la portée, à vérifier). Matchups : estimations ; il vise l'arrière-garde quand la barrière bloque le front."
       }
     ]

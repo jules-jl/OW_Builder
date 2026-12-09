@@ -245,7 +245,8 @@
      "flying": -0.02,
      "cc": -0.01
     },
-    "sources": "Style écrit à la main d'après un build populaire cité par le joueur (Shrouded Shrapnel, Wraith Renewal, Spirited to Slay ; quatrième pouvoir : Bloodletters, pour la portée, à vérifier). Matchups : estimations ; il vise l'arrière-garde quand la barrière bloque le front."
+    "sources": "Style écrit à la main d'après un build populaire cité par le joueur (Shrouded Shrapnel, Wraith Renewal, Spirited to Slay ; quatrième pouvoir : Bloodletters, pour la portée, à vérifier). Matchups : estimations ; il vise l'arrière-garde quand la barrière bloque le front.",
+    "burst": 0.6
    }
   ]
  }

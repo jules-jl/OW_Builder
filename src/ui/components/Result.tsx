@@ -19,6 +19,11 @@ function Styles({ data, plan, forced, onForce }: { data: Indexed; plan: Plan; fo
     <li key={s.id} class={s.id === chosen.id ? "chosen" : ""}>
       <div class="style-head">
         <strong>{s.name}</strong>
+        {(data.profiles[plan.hero]?.styles.find((x) => x.id === s.id)?.burst ?? 0) >= 0.5 && (
+          <span class="cat weapon" title="Style qui mise sur des dégâts très rapides plutôt que sur la survie">
+            Burst
+          </span>
+        )}
         <span class="score">
           {Math.round(s.score)} <small>(valeur {Math.round(s.expectedValue)} × matchup {s.fit.factor.toFixed(2)}{s.personal !== 1 ? ` × tes parties ${s.personal.toFixed(2)}` : ""})</small>
         </span>

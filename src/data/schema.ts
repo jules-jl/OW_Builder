@@ -217,6 +217,11 @@ export const Style = z.object({
   powers: z.array(z.string()),
   /** Change of effectiveness per enemy tag level: barrier -0.02 means each barrier level costs 2 %. */
   matchups: z.partialRecord(HeroTag, z.number()),
+  /**
+   * 0 to 1: how much the style trades staying power for damage dealt fast (fights end quickly).
+   * Damage stats weigh more, survival and lifesteal weigh less (see TUNING.burst).
+   */
+  burst: z.number().min(0).max(1).optional(),
   /** Where the matchups come from. */
   sources: z.string(),
 });
@@ -271,7 +276,7 @@ export type Matchups = z.infer<typeof MatchupsFile>;
 export const StyleMatchupsFile = z.object({
   sources: z.string(),
   /** hero id → style id → matchups, with a short reason. */
-  styles: z.record(z.string(), z.record(z.string(), z.object({ matchups: z.partialRecord(HeroTag, z.number()), why: z.string() }))),
+  styles: z.record(z.string(), z.record(z.string(), z.object({ matchups: z.partialRecord(HeroTag, z.number()), why: z.string(), burst: z.number().min(0).max(1).optional() }))),
 });
 export type StyleMatchupsFile = z.infer<typeof StyleMatchupsFile>;
 

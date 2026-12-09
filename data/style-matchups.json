@@ -623,11 +623,13 @@
      "dive": 0.015,
      "melee": 0.01,
      "flying": -0.02,
-     "longRange": -0.02,
-     "cc": -0.015,
-     "burst": -0.01
+     "longRange": -0.01,
+     "cc": -0.005,
+     "burst": 0,
+     "healer": 0.01
     },
-    "why": "Death Blossom après Shadow Step : zone de choc, vulnérable au contrôle"
+    "why": "Death Blossom après Shadow Step : dégâts de zone très rapides, qui tuent avant d'être tué (le burst adverse ne le pénalise plus) ; le contrôle peut interrompre Shadow Step, et la longue portée reste hors d'atteinte",
+    "burst": 0.8
    },
    "shotgun-reaping": {
     "matchups": {
@@ -642,7 +644,7 @@
    },
    "death-never-dies": {
     "matchups": {
-     "burst": 0.02,
+     "burst": 0.01,
      "cc": 0.005,
      "dive": 0.01,
      "flying": -0.015,

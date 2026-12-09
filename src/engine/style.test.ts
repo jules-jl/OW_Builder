@@ -27,6 +27,21 @@ describe("styledProfile", () => {
     expect(styledProfile(base, style({})).abilities).toEqual(base.abilities);
     expect(styledProfile(base, null)).toBe(base);
   });
+
+  it("burst raises the damage weights and lowers the survival ones, in proportion", () => {
+    const base = fixture().profiles.me!;
+    const none = styledProfile(base, style({}));
+    const half = styledProfile(base, style({ burst: 0.5 }));
+    const full = styledProfile(base, style({ burst: 1 }));
+    const { damageGain, sustainLoss } = TUNING.burst;
+    expect(full.stats.weaponPower).toBeCloseTo(base.stats.weaponPower! * (1 + damageGain));
+    expect(full.stats.health).toBeCloseTo(base.stats.health! * (1 - sustainLoss));
+    expect(half.stats.weaponPower).toBeCloseTo(base.stats.weaponPower! * (1 + damageGain / 2));
+    expect(none.stats).toEqual(base.stats);
+    // Stats outside both groups do not change.
+    const other = styledProfile({ ...base, stats: { ...base.stats, moveSpeed: 0.2 } }, style({ burst: 1 }));
+    expect(other.stats.moveSpeed).toBe(0.2);
+  });
 });
 
 describe("enemyTags", () => {

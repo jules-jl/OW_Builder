@@ -161,7 +161,7 @@ export function generateProfile(hero: Hero, role: Role, items: Item[], powerIds?
     const style = styleFromBuild(hero, { ...b, powers: powerIds ? b.powers.filter((id) => powerIds.has(id)) : b.powers }, base, byId);
     const written = styleMatchups?.styles[hero.id]?.[style.id];
     if (!written) return style;
-    return { ...style, matchups: written.matchups, sources: `Build d'exemple Blizzard (wiki ${hero.wikiPage}). Matchups : estimations (${written.why}), voir data/style-matchups.json.` };
+    return { ...style, matchups: written.matchups, ...(written.burst !== undefined ? { burst: written.burst } : {}), sources: `Build d'exemple Blizzard (wiki ${hero.wikiPage}). Matchups : estimations (${written.why}), voir data/style-matchups.json.` };
   });
   return { ...base, styles: [...styles, ...(custom?.styles[hero.id] ?? [])] };
 }

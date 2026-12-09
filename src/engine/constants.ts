@@ -43,6 +43,8 @@ export const TUNING = {
    * and the style's score is multiplied by 1 + (rate - 0.5) × gain, within `range`.
    */
   personal: { priorGames: 10, gain: 0.5, range: [0.9, 1.1] },
+  /** A style with `burst` 1 weighs damage stats this much more, and survival and lifesteal this much less. */
+  burst: { damageGain: 0.4, sustainLoss: 0.4 },
   /** Chance to win each round when nothing else is known. */
   roundWinChance: 0.5,
   /** Plans kept at each round of the beam search. */
