@@ -6,23 +6,55 @@
   "sellRefund": 1,
   "mvpBonus": 1000,
   "bonusHealth": {
-    "cashPerHealth": { "tank": 500, "damage": 1000, "support": 1000 },
+    "cashPerHealth": {
+      "tank": 500,
+      "damage": 1000,
+      "support": 1000
+    },
     "max": 300
   },
   "modes": {
     "quickplay": {
       "maxRounds": 5,
       "winsNeeded": 3,
-      "powerRounds": [1, 2, 3, 5],
-      "roundCompletionCash": [7500, 5000, 4250],
-      "estimatedPerformanceCash": 3500
+      "powerRounds": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "roundCompletionCash": [
+        7500,
+        5000,
+        4250
+      ],
+      "estimatedPerformanceCash": 3500,
+      "roleLimits": {
+        "tank": 1,
+        "damage": 2,
+        "support": 3
+      }
     },
     "competitive": {
       "maxRounds": 7,
       "winsNeeded": 4,
-      "powerRounds": [1, 2, 4, 6],
-      "roundCompletionCash": [5000, 4000, 3500],
-      "estimatedPerformanceCash": 2500
+      "powerRounds": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "roundCompletionCash": [
+        5000,
+        4000,
+        3500
+      ],
+      "estimatedPerformanceCash": 2500,
+      "roleLimits": {
+        "tank": 1,
+        "damage": 2,
+        "support": 2
+      }
     }
   },
   "sources": {
@@ -37,7 +69,9 @@
     "modes.competitive.powerRounds": "Wiki Stadium, patch 2026-02-10 : pouvoirs aux manches 1, 2, 4 et 6",
     "modes.competitive.roundCompletionCash": "Wiki Stadium, patch 2025-10-30 : manche 1 5000, manche 2 4000, ensuite 3500",
     "modes.quickplay.roundCompletionCash": "Estimation : valeurs du format « partie rapide » appliquées au compétitif le 2025-10-14 (7500 / 5000 / 4250)",
-    "estimatedPerformanceCash": "Estimation : crédits gagnés par manche via dégâts, soins, éliminations (varie selon le héros et la partie)"
+    "estimatedPerformanceCash": "Estimation : crédits gagnés par manche via dégâts, soins, éliminations (varie selon le héros et la partie)",
+    "modes.quickplay.roleLimits": "Patchnotes officielles 2026-10-06 (Stadium) : « Quick Play is now Open Queue but with role limits of 1 Tank, 2 Damage, and 3 Supports. 1 Tank is required. »",
+    "modes.competitive.roleLimits": "Wiki Stadium : file par rôle, 1 tank, 2 dégâts, 2 soutiens ; patchnote 2026-10-06 : le changement de format « does not affect Competitive »"
   },
   "verify": [
     "modes.quickplay.roundCompletionCash : bonus de fin de manche en partie rapide (le wiki dit seulement « économie accélérée »)",

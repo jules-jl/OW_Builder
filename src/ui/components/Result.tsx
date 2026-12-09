@@ -141,9 +141,39 @@ function Round({ data, round }: { data: Indexed; round: RoundPlan }) {
   );
 }
 
+/** Duels against each enemy hero (Counterwatch ratings), and what they change in the build. */
+function Duels({ data, plan }: { data: Indexed; plan: Plan }) {
+  const { threats, prey, survivalFactor } = plan.pressure;
+  if (threats.length === 0 && prey.length === 0) return null;
+  const list = (entries: { enemy: string; rating: number }[]) =>
+    entries.map((e) => `${data.hero(e.enemy).name} (${Math.abs(e.rating).toFixed(1).replace(".", ",")})`).join(", ");
+  const shift = Math.round((survivalFactor - 1) * 100);
+  return (
+    <section class="card duels">
+      <h2>Duels contre {data.hero(plan.hero).name}</h2>
+      {threats.length > 0 && (
+        <p class="bad">
+          <strong>Te contrent :</strong> {list(threats)}
+        </p>
+      )}
+      {prey.length > 0 && (
+        <p class="good">
+          <strong>Tu contres :</strong> {list(prey)}
+        </p>
+      )}
+      <p class="hint">
+        {shift > 0 && `Matchup difficile : la survie compte ${shift} % de plus dans le build.`}
+        {shift < 0 && `Matchup favorable : la survie compte ${-shift} % de moins, les dégâts passent devant.`}
+        {shift === 0 && "Matchup équilibré."} Source : Counterwatch Stadium (indice de counter, pas un win rate).
+      </p>
+    </section>
+  );
+}
+
 export function Result({ data, plan, forced, onForce }: { data: Indexed; plan: Plan; forced: string | null; onForce: (id: string | null) => void }) {
   return (
     <div class="result">
+      <Duels data={data} plan={plan} />
       <Styles data={data} plan={plan} forced={forced} onForce={onForce} />
       <ol class="timeline">
         {plan.rounds.map((r) => (

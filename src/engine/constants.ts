@@ -34,6 +34,11 @@ export const TUNING = {
   /** A style's matchup multiplier stays within this range. */
   fitRange: [0.7, 1.3],
   /**
+   * Hero-against-hero ratings: the survival stats' weights are multiplied by 1 + gain × (sum of the
+   * enemies' ratings against the hero), within `range`. +20 in total (a bad matchup) gives +30 %.
+   */
+  pressure: { gain: 0.015, range: [0.85, 1.3] },
+  /**
    * Personal results: a style's win rate is smoothed as if `priorGames` games at 50% came first,
    * and the style's score is multiplied by 1 + (rate - 0.5) × gain, within `range`.
    */

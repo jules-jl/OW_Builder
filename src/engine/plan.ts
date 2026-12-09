@@ -5,6 +5,7 @@ import { computeNeeds, type EnemyPowers } from "./context";
 import { type GameData, type Indexed, indexData } from "./data";
 import { getMode, type ModeId, roundCompletionCash } from "./modes";
 import { type PersonalResults, personalFactor } from "./personal";
+import { matchupPressure, type Pressure, withSurvivalFactor } from "./pressure";
 import { choosePowers } from "./powers";
 import { roundProbabilities, type Score } from "./probability";
 import { type Fit, matchupFit, styledProfile } from "./style";
@@ -76,6 +77,8 @@ export interface Plan {
   /** The style played (null for a hero without styles), and all styles compared, best first. */
   style: StyleSummary | null;
   styles: StyleSummary[];
+  /** How the enemy team matches up against the hero (ratings from Counterwatch), which shifts the build towards survival or damage. */
+  pressure: Pressure;
 }
 
 interface BeamState {
@@ -90,7 +93,7 @@ function makeContext(data: Indexed, input: PlanInput, style: Style | null): Cont
   return {
     data,
     hero: input.hero,
-    profile: styledProfile(profile, style),
+    profile: withSurvivalFactor(styledProfile(profile, style), matchupPressure(data, input.hero, input.enemies).survivalFactor),
     style,
     needs: computeNeeds(data, input),
     healsAllies: (data.heroTags(input.hero).tags.healer ?? 0) > 0,
@@ -138,6 +141,7 @@ export function planMatch(gameData: GameData | Indexed, input: PlanInput): Plan 
   const best = planned[0]!;
   return {
     ...best.plan,
+    pressure: matchupPressure(data, input.hero, input.enemies),
     style: best.summary,
     styles: planned.flatMap((p) => (p.summary ? [p.summary] : [])),
   };
@@ -148,7 +152,7 @@ export function planMatch(gameData: GameData | Indexed, input: PlanInput): Plan 
  * to be played. A beam search keeps several plans per round (spending all the
  * cash, or saving part of it), which matters when items sell below their price.
  */
-function planStyle(data: Indexed, input: PlanInput, style: Style | null): Omit<Plan, "style" | "styles"> {
+function planStyle(data: Indexed, input: PlanInput, style: Style | null): Omit<Plan, "style" | "styles" | "pressure"> {
   const { rules } = data;
   const mode = getMode(rules, input.mode);
   const ctx = makeContext(data, input, style);

@@ -18,10 +18,12 @@ import {
   ItemsFile,
   type Power,
   PowersFile,
+  MatchupsFile,
   ProfilesFile,
   Rules,
   TagsFile,
 } from "../src/data/schema";
+import { checkMatchups, resolveMatchups } from "./matchups";
 import { checkManualData, loadManualData, resolveItemTags, resolvePowerTags } from "./manual-data";
 import { loadItemTags } from "./tags/items-file";
 import { loadPowerTags } from "./tags/powers-file";
@@ -220,8 +222,10 @@ async function main(): Promise<void> {
     heroTags: manual.heroTags,
     profiles: manual.profiles,
   });
-  if (checks.errors.length) throw new Error(checks.errors.join("\n"));
-  warnings.push(...checks.warnings);
+  const matchupChecks = checkMatchups(manual.matchups, finalHeroes.map((h) => h.id));
+  const errors = [...checks.errors, ...matchupChecks.errors];
+  if (errors.length) throw new Error(errors.join("\n"));
+  warnings.push(...checks.warnings, ...matchupChecks.warnings);
   const itemTags = resolveItemTags(finalItems, itemTagSource);
   if (itemTags.missing.length) {
     warnings.push(`${itemTags.missing.length} items have no entry in data/tags/items.json (run npm run tags:suggest)`);
@@ -237,6 +241,7 @@ async function main(): Promise<void> {
     heroes: manual.heroTags,
     counters: manual.counters,
   });
+  await writeJson("matchups.json", MatchupsFile, resolveMatchups(manual.matchups));
   await writeJson("profiles.json", ProfilesFile, Object.fromEntries(manual.profiles.map((p) => [p.hero, p])));
 
   for (const w of warnings) console.warn(`warning: ${w}`);

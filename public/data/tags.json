@@ -2669,7 +2669,8 @@
         "dive": 2,
         "flying": 1,
         "mobile": 2,
-        "burst": 1
+        "burst": 1,
+        "cc": 2
       },
       "provides": []
     },
@@ -2689,7 +2690,7 @@
       "role": "tank",
       "tags": {
         "dive": 2,
-        "cc": 2,
+        "cc": 1,
         "melee": 2,
         "barrier": 1,
         "selfSustain": 1
@@ -2702,7 +2703,7 @@
         "selfSustain": 3,
         "melee": 2,
         "overhealth": 2,
-        "cc": 1,
+        "cc": 3,
         "burst": 1
       },
       "provides": []
@@ -2743,7 +2744,7 @@
       "role": "tank",
       "tags": {
         "barrier": 3,
-        "cc": 2,
+        "cc": 1,
         "overhealth": 2,
         "burst": 1,
         "longRange": 1
@@ -2757,7 +2758,8 @@
         "barrier": 2,
         "armor": 2,
         "flying": 1,
-        "mobile": 2
+        "mobile": 2,
+        "cc": 1
       },
       "provides": []
     },
@@ -2777,7 +2779,8 @@
         "crit": 3,
         "burst": 2,
         "deployables": 1,
-        "longRange": 3
+        "longRange": 3,
+        "cc": 3
       },
       "provides": []
     },
@@ -2786,7 +2789,7 @@
       "tags": {
         "crit": 3,
         "burst": 2,
-        "cc": 1,
+        "cc": 2,
         "longRange": 2
       },
       "provides": []
@@ -2810,7 +2813,8 @@
         "mobile": 3,
         "burst": 2,
         "crit": 2,
-        "flying": 1
+        "flying": 1,
+        "cc": 2
       },
       "provides": []
     },
@@ -2819,7 +2823,7 @@
       "tags": {
         "burst": 2,
         "deployables": 2,
-        "cc": 1,
+        "cc": 3,
         "flying": 1
       },
       "provides": []
@@ -2849,7 +2853,8 @@
         "melee": 3,
         "burst": 2,
         "selfSustain": 2,
-        "dive": 1
+        "dive": 1,
+        "cc": 1
       },
       "provides": []
     },
@@ -2879,7 +2884,8 @@
       "tags": {
         "deployables": 3,
         "armor": 1,
-        "longRange": 1
+        "longRange": 1,
+        "cc": 1
       },
       "provides": []
     },
@@ -2889,7 +2895,8 @@
         "dive": 3,
         "mobile": 3,
         "burst": 2,
-        "selfSustain": 1
+        "selfSustain": 1,
+        "cc": 1
       },
       "provides": []
     },
@@ -2899,7 +2906,8 @@
         "melee": 3,
         "dive": 2,
         "mobile": 2,
-        "burst": 2
+        "burst": 2,
+        "cc": 1
       },
       "provides": []
     },
@@ -2907,7 +2915,7 @@
       "role": "support",
       "tags": {
         "healer": 3,
-        "cc": 2,
+        "cc": 3,
         "longRange": 2
       },
       "provides": [
@@ -2922,7 +2930,7 @@
         "overhealth": 1,
         "barrier": 1,
         "melee": 2,
-        "cc": 1
+        "cc": 2
       },
       "provides": [
         "antiDive"
@@ -2934,7 +2942,8 @@
         "healer": 2,
         "flying": 3,
         "mobile": 2,
-        "longRange": 1
+        "longRange": 1,
+        "cc": 1
       },
       "provides": []
     },
@@ -2945,7 +2954,8 @@
         "flying": 2,
         "mobile": 2,
         "overhealth": 1,
-        "longRange": 1
+        "longRange": 1,
+        "cc": 1
       },
       "provides": []
     },
@@ -2966,8 +2976,7 @@
       "tags": {
         "healer": 2,
         "mobile": 3,
-        "overhealth": 1,
-        "cc": 1
+        "overhealth": 1
       },
       "provides": [
         "antiDive"
@@ -2987,7 +2996,8 @@
       "tags": {
         "healer": 3,
         "selfSustain": 2,
-        "mobile": 1
+        "mobile": 1,
+        "cc": 3
       },
       "provides": []
     },
@@ -3006,7 +3016,8 @@
       "tags": {
         "healer": 2,
         "burst": 1,
-        "longRange": 2
+        "longRange": 2,
+        "cc": 1
       },
       "provides": []
     }

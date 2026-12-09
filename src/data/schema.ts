@@ -105,6 +105,8 @@ const ModeRules = z.object({
   roundCompletionCash: z.array(z.number().int().nonnegative()).min(1),
   /** Estimated cash earned during a round from damage, healing and eliminations. */
   estimatedPerformanceCash: z.number().nonnegative(),
+  /** Most heroes of each role in a team (the tank is required). */
+  roleLimits: z.object({ tank: z.number().int().positive(), damage: z.number().int().positive(), support: z.number().int().positive() }),
 });
 
 export const Rules = z.object({
@@ -243,3 +245,22 @@ export type HeroTagLevels = z.infer<typeof HeroTagLevels>;
 
 /** public/data/profiles.json, keyed by hero id. */
 export const ProfilesFile = z.record(z.string(), Profile);
+
+/** data/matchups.json, written by hand from Counterwatch's Stadium pages. */
+export const MatchupsSource = z.object({
+  sources: z.string(),
+  convention: z.string(),
+  /** Pairs [a, b] only one of the two pages reports and the other contradicts: their rating counts for half. */
+  unreliable: z.array(z.tuple([z.string(), z.string()])),
+  verify: z.array(z.string()),
+  ratings: z.record(z.string(), z.record(z.string(), z.number())),
+});
+
+/**
+ * public/data/matchups.json, resolved and symmetric: matchups[hero][enemy] is positive when the enemy
+ * counters the hero (about -20 to +20, 0 when unknown), and matchups[enemy][hero] is its opposite.
+ */
+export const MatchupsFile = z.record(z.string(), z.record(z.string(), z.number()));
+
+export type MatchupsSource = z.infer<typeof MatchupsSource>;
+export type Matchups = z.infer<typeof MatchupsFile>;

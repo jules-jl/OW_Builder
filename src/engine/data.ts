@@ -1,4 +1,4 @@
-import type { Hero, HeroTags, Item, ItemTag, Power, PowerTags, Profile, Rules, TagsFile } from "../data/schema";
+import type { Hero, HeroTags, Item, ItemTag, Matchups, Power, PowerTags, Profile, Rules, TagsFile } from "../data/schema";
 
 /** Everything the engine reads, as found in public/data/. */
 export interface GameData {
@@ -8,6 +8,8 @@ export interface GameData {
   tags: TagsFile;
   profiles: Record<string, Profile>;
   rules: Rules;
+  /** Hero against hero ratings (resolved, symmetric). */
+  matchups: Matchups;
 }
 
 /** GameData with lookups, built once. */

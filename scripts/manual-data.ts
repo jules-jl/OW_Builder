@@ -2,7 +2,7 @@
 import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { z } from "zod";
-import { type Hero, HeroTags, type Item, type Power, Profile, Rules, TagsFile } from "../src/data/schema";
+import { type Hero, HeroTags, type Item, MatchupsSource, type Power, Profile, Rules, TagsFile } from "../src/data/schema";
 import { suggestItemTags, suggestPowerTags } from "./tags/suggest";
 import type { ItemTagsSource } from "./tags/items-file";
 import type { PowerTagsSource } from "./tags/powers-file";
@@ -22,6 +22,7 @@ export async function loadManualData(): Promise<{
   heroTags: Record<string, HeroTags>;
   counters: TagsFile["counters"];
   profiles: Profile[];
+  matchups: MatchupsSource;
 }> {
   const profileFiles = (await readdir(join(DATA_DIR, "profiles"))).filter((f) => f.endsWith(".json")).sort();
   return {
@@ -29,6 +30,7 @@ export async function loadManualData(): Promise<{
     heroTags: await readJson("tags/heroes.json", z.record(z.string(), HeroTags)),
     counters: await readJson("tags/counters.json", TagsFile.shape.counters),
     profiles: await Promise.all(profileFiles.map((f) => readJson(`profiles/${f}`, Profile))),
+    matchups: await readJson("matchups.json", MatchupsSource),
   };
 }
 

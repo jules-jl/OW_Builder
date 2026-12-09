@@ -441,3 +441,10 @@ img.icon.epic {
 .matches li.loss .tag {
   color: #f0a8a8;
 }
+
+.duels .good {
+  color: #b8e0a8;
+}
+.duels .bad {
+  color: #f0a8a8;
+}

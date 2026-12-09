@@ -1,11 +1,12 @@
 /** Small hand-made data set for the engine's unit tests. */
 import heroesJson from "../../public/data/heroes.json";
 import itemsJson from "../../public/data/items.json";
+import matchupsJson from "../../public/data/matchups.json";
 import powersJson from "../../public/data/powers.json";
 import profilesJson from "../../public/data/profiles.json";
 import rulesJson from "../../public/data/rules.json";
 import tagsJson from "../../public/data/tags.json";
-import { HeroesFile, type Item, ItemsFile, type Power, PowersFile, ProfilesFile, Rules, TagsFile } from "../data/schema";
+import { HeroesFile, type Item, ItemsFile, MatchupsFile, type Power, PowersFile, ProfilesFile, Rules, TagsFile } from "../data/schema";
 import { computeNeeds } from "./context";
 import { type GameData, type Indexed, indexData } from "./data";
 import type { Context } from "./value";
@@ -19,6 +20,7 @@ export function realData(): Indexed {
     tags: TagsFile.parse(tagsJson),
     profiles: ProfilesFile.parse(profilesJson),
     rules: Rules.parse(rulesJson),
+    matchups: MatchupsFile.parse(matchupsJson),
   });
 }
 
@@ -73,6 +75,7 @@ export function fixture(extra: { items?: Item[]; powers?: Power[] } = {}): GameD
       },
     },
     rules,
+    matchups: {},
   };
 }
 

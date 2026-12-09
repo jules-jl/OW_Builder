@@ -1,0 +1,459 @@
+{
+ "sources": "Compilation « Matchups Overwatch Stadium : ressources par héros » (2026-12-09), elle-même tirée des pages héros de Counterwatch Stadium (oct. à déc. 2026, rangs mélangés). Le rating est un indice, pas un win rate.",
+ "convention": "ratings[hero][enemy] > 0 : l'adversaire contre le héros (mauvais matchup) ; < 0 : le héros contre l'adversaire. Chaque page héros ne donne que ses 5 meilleurs et 5 pires matchups : un duel absent vaut 0 ou se déduit de l'autre page (npm run data:update le fait).",
+ "unreliable": [
+  [
+   "reinhardt",
+   "winston"
+  ],
+  [
+   "winston",
+   "junkrat"
+  ],
+  [
+   "winston",
+   "wuyang"
+  ],
+  [
+   "doomfist",
+   "orisa"
+  ],
+  [
+   "sigma",
+   "mercy"
+  ],
+  [
+   "orisa",
+   "lucio"
+  ],
+  [
+   "orisa",
+   "junker-queen"
+  ],
+  [
+   "hazard",
+   "sigma"
+  ],
+  [
+   "zarya",
+   "mercy"
+  ],
+  [
+   "zarya",
+   "ana"
+  ],
+  [
+   "pharah",
+   "jetpack-cat"
+  ],
+  [
+   "pharah",
+   "vendetta"
+  ],
+  [
+   "genji",
+   "tracer"
+  ],
+  [
+   "moira",
+   "torbjorn"
+  ],
+  [
+   "moira",
+   "lucio"
+  ],
+  [
+   "lucio",
+   "reaper"
+  ]
+ ],
+ "verify": [
+  "Les paires de `unreliable` sont données par une seule des deux pages et l'autre page les contredit en les omettant de ses 5 premiers : leur rating est divisé par 2.",
+  "Reinhardt contre Winston (-13,4 sur la page de Reinhardt) : la page de Winston ne le cite pas, alors qu'il serait son pire matchup.",
+  "Zarya, Torbjörn et Tracer ont peu de joueurs (confiance « Limited » chez Counterwatch)."
+ ],
+ "ratings": {
+  "reinhardt": {
+   "jetpack-cat": 13.1,
+   "pharah": 13.0,
+   "torbjorn": 9.1,
+   "freja": 8.7,
+   "juno": 7.4,
+   "winston": -13.4,
+   "hazard": -11.5,
+   "d-va": -10.3,
+   "sigma": -7.4,
+   "doomfist": -6.3
+  },
+  "winston": {
+   "ramattra": 14.6,
+   "junkrat": 8.7,
+   "freja": 3.6,
+   "moira": 2.2,
+   "mercy": 1.5,
+   "wuyang": -6.6,
+   "ashe": -4.7,
+   "juno": -2.5
+  },
+  "doomfist": {
+   "orisa": 7.4,
+   "reinhardt": 6.5,
+   "juno": 6.0,
+   "zenyatta": 5.1,
+   "junkrat": 5.1,
+   "soldier-76": -5.4,
+   "wuyang": -4.2,
+   "ashe": -3.6,
+   "vendetta": -3.6,
+   "mei": -2.0
+  },
+  "sigma": {
+   "brigitte": 8.6,
+   "reinhardt": 7.4,
+   "moira": 5.7,
+   "mei": 5.5,
+   "mercy": 5.4,
+   "orisa": -6.0,
+   "cassidy": -4.5,
+   "reaper": -3.0,
+   "soldier-76": -2.4,
+   "freja": -2.3
+  },
+  "orisa": {
+   "kiriko": 7.8,
+   "torbjorn": 7.7,
+   "lucio": 6.8,
+   "sigma": 5.6,
+   "mei": 5.0,
+   "zenyatta": 5.0,
+   "hazard": -11.1,
+   "freja": -6.1,
+   "jetpack-cat": -4.1,
+   "junker-queen": -3.9,
+   "vendetta": -3.6
+  },
+  "d-va": {
+   "brigitte": 16.8,
+   "reinhardt": 10.6,
+   "mei": 8.9,
+   "vendetta": 8.5,
+   "ramattra": 6.3,
+   "freja": -19.8,
+   "orisa": -5.0,
+   "mercy": -4.9,
+   "cassidy": -3.8,
+   "juno": -2.6
+  },
+  "hazard": {
+   "orisa": 11.4,
+   "reinhardt": 10.5,
+   "zenyatta": 10.0,
+   "sigma": 8.2,
+   "ramattra": 5.8,
+   "genji": -10.7,
+   "vendetta": -4.8,
+   "mercy": -4.5,
+   "soldier-76": -2.6
+  },
+  "junker-queen": {
+   "mei": 7.1,
+   "moira": 6.6,
+   "junkrat": 5.5,
+   "reinhardt": 4.4,
+   "wuyang": 2.1,
+   "soldier-76": -4.4,
+   "cassidy": -4.3,
+   "mercy": -1.5,
+   "ashe": -1.4,
+   "kiriko": -1.3
+  },
+  "ramattra": {
+   "zenyatta": 6.2,
+   "pharah": 5.4,
+   "jetpack-cat": 5.4,
+   "torbjorn": 5.3,
+   "ana": 5.2,
+   "winston": -14.6,
+   "d-va": -6.2,
+   "genji": -6.1,
+   "hazard": -5.8,
+   "mercy": -5.5,
+   "doomfist": -5.2
+  },
+  "zarya": {
+   "vendetta": 5.1,
+   "kiriko": 2.0,
+   "junkrat": 1.0,
+   "mercy": -6.4,
+   "ana": -3.7,
+   "moira": -3.6,
+   "ashe": -2.7,
+   "reaper": -2.3
+  },
+  "reaper": {
+   "brigitte": 6.7,
+   "vendetta": 4.2,
+   "mei": 3.8,
+   "kiriko": 3.7,
+   "sojourn": 3.1,
+   "pharah": -7.3,
+   "freja": -4.4,
+   "mercy": -4.0,
+   "moira": -3.8,
+   "ashe": -3.6,
+   "juno": -3.6
+  },
+  "junkrat": {
+   "pharah": 8.9,
+   "ashe": 7.5,
+   "freja": 7.1,
+   "jetpack-cat": 7.1,
+   "juno": 5.0,
+   "vendetta": -8.7,
+   "tracer": -8.2,
+   "reinhardt": -6.7,
+   "brigitte": -6.5,
+   "junker-queen": -5.1
+  },
+  "torbjorn": {
+   "ashe": 6.3,
+   "ana": 3.5,
+   "freja": 2.7,
+   "zenyatta": 2.4,
+   "kiriko": 2.2,
+   "reinhardt": -7.8,
+   "orisa": -7.5,
+   "vendetta": -6.0,
+   "ramattra": -5.3,
+   "sigma": -4.4
+  },
+  "pharah": {
+   "juno": 19.2,
+   "ashe": 13.5,
+   "soldier-76": 12.6,
+   "cassidy": 12.4,
+   "jetpack-cat": 11.9,
+   "reinhardt": -13.8,
+   "vendetta": -8.9,
+   "junkrat": -8.8,
+   "brigitte": -8.2,
+   "mei": -8.1
+  },
+  "mei": {
+   "pharah": 8.1,
+   "jetpack-cat": 6.2,
+   "freja": 5.3,
+   "juno": 4.8,
+   "junkrat": 3.9,
+   "d-va": -8.7,
+   "junker-queen": -7.1,
+   "genji": -5.5,
+   "sigma": -5.2,
+   "orisa": -5.2
+  },
+  "vendetta": {
+   "junkrat": 8.7,
+   "torbjorn": 6.2,
+   "zenyatta": 5.3,
+   "reinhardt": 4.7,
+   "hazard": 4.1,
+   "d-va": -7.2,
+   "kiriko": -7.2,
+   "mercy": -7.0,
+   "genji": -6.9,
+   "wuyang": -6.4
+  },
+  "freja": {
+   "d-va": 19.4,
+   "orisa": 5.7,
+   "juno": 4.8,
+   "tracer": 4.8,
+   "reaper": 4.4,
+   "reinhardt": -8.2,
+   "junkrat": -7.2,
+   "brigitte": -6.1,
+   "pharah": -5.9,
+   "mei": -5.3
+  },
+  "ashe": {
+   "winston": 4.7,
+   "tracer": 4.6,
+   "kiriko": 4.1
+  },
+  "cassidy": {
+   "brigitte": 6.1,
+   "kiriko": 5.4,
+   "sigma": 4.8,
+   "junker-queen": 4.3,
+   "wuyang": 4.1,
+   "pharah": -12.4,
+   "jetpack-cat": -10.1,
+   "tracer": -5.9,
+   "juno": -4.6,
+   "mercy": -3.0
+  },
+  "soldier-76": {
+   "brigitte": 5.6,
+   "doomfist": 5.2,
+   "wuyang": 4.4,
+   "junker-queen": 4.3,
+   "vendetta": 4.0,
+   "pharah": -12.8,
+   "jetpack-cat": -11.1,
+   "juno": -8.0,
+   "mercy": -5.6,
+   "moira": -2.8
+  },
+  "genji": {
+   "moira": 11.3,
+   "hazard": 9.2,
+   "brigitte": 6.8,
+   "jetpack-cat": 6.7,
+   "vendetta": 6.5,
+   "sojourn": -5.9,
+   "kiriko": -5.3,
+   "tracer": -4.7,
+   "wuyang": -4.2,
+   "zenyatta": -2.6
+  },
+  "tracer": {
+   "brigitte": 10.3,
+   "junkrat": 8.5,
+   "cassidy": 5.9,
+   "kiriko": 5.4,
+   "soldier-76": 3.1,
+   "freja": -4.8,
+   "ashe": -4.6
+  },
+  "sojourn": {
+   "genji": 6.0,
+   "freja": 4.9,
+   "vendetta": 4.6,
+   "wuyang": 3.8,
+   "moira": 3.7,
+   "reaper": -3.1,
+   "zenyatta": -2.3,
+   "ramattra": -1.9,
+   "orisa": -1.6
+  },
+  "zenyatta": {
+   "kiriko": 6.9,
+   "wuyang": 6.1,
+   "ana": 5.1,
+   "mercy": 4.7,
+   "juno": 4.3,
+   "ramattra": -6.2,
+   "orisa": -4.8,
+   "vendetta": -4.6,
+   "reinhardt": -3.8,
+   "junkrat": -2.7,
+   "hazard": -10.0,
+   "doomfist": -5.1
+  },
+  "brigitte": {
+   "pharah": 8.2,
+   "junkrat": 6.9,
+   "freja": 6.1,
+   "reinhardt": 4.9,
+   "ramattra": 4.7,
+   "tracer": -10.3,
+   "sigma": -9.4,
+   "genji": -7.0,
+   "reaper": -6.7,
+   "soldier-76": -6.3,
+   "d-va": -16.8
+  },
+  "moira": {
+   "torbjorn": 8.5,
+   "lucio": 4.5,
+   "reinhardt": 4.4,
+   "zarya": 4.0,
+   "reaper": 3.9,
+   "genji": -12.1,
+   "junker-queen": -6.7,
+   "sigma": -5.8,
+   "orisa": -4.7,
+   "sojourn": -4.1
+  },
+  "juno": {
+   "ashe": 9.2,
+   "soldier-76": 8.0,
+   "cassidy": 4.5,
+   "lucio": 3.8,
+   "reaper": 3.7,
+   "pharah": -19.5,
+   "jetpack-cat": -9.3,
+   "reinhardt": -7.2,
+   "doomfist": -5.8,
+   "freja": -5.1
+  },
+  "mercy": {
+   "vendetta": 7.1,
+   "soldier-76": 6.1,
+   "ramattra": 5.6,
+   "d-va": 5.4,
+   "hazard": 5.3,
+   "wuyang": -7.8,
+   "pharah": -5.4,
+   "zenyatta": -4.6,
+   "brigitte": -4.4,
+   "junkrat": -3.7
+  },
+  "kiriko": {
+   "vendetta": 7.1,
+   "lucio": 6.7,
+   "genji": 5.0,
+   "winston": 3.4,
+   "doomfist": 2.1,
+   "zenyatta": -8.2,
+   "orisa": -8.0,
+   "cassidy": -5.5,
+   "ramattra": -5.1,
+   "ashe": -5.1
+  },
+  "ana": {
+   "lucio": 6.3,
+   "wuyang": 3.1,
+   "juno": 3.1,
+   "moira": 2.6,
+   "kiriko": 2.3,
+   "pharah": -7.6,
+   "reinhardt": -5.3,
+   "ramattra": -5.2,
+   "zenyatta": -5.1,
+   "hazard": -3.9
+  },
+  "lucio": {
+   "vendetta": 3.2,
+   "reaper": -6.4,
+   "ana": -6.3,
+   "kiriko": -5.6,
+   "mercy": -2.8,
+   "juno": -2.6
+  },
+  "wuyang": {
+   "mercy": 7.6,
+   "jetpack-cat": 6.6,
+   "vendetta": 6.1,
+   "pharah": 4.4,
+   "juno": 3.8,
+   "zenyatta": -5.5,
+   "ana": -4.8,
+   "soldier-76": -4.1,
+   "ramattra": -3.6,
+   "cassidy": -3.3
+  },
+  "jetpack-cat": {
+   "ashe": 12.7,
+   "soldier-76": 12.1,
+   "cassidy": 10.5,
+   "juno": 9.5,
+   "moira": 5.1,
+   "reinhardt": -12.6,
+   "wuyang": -7.2,
+   "genji": -6.6,
+   "junkrat": -6.3,
+   "mei": -6.0
+  }
+ }
+}
