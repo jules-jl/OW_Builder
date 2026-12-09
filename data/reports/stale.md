@@ -1,6 +1,6 @@
 # Données Stadium peut-être obsolètes
 
-Généré le 2026-12-08 par `npm run data:update`. Ne pas éditer : les corrections vont dans `data/overrides/`.
+Généré le 2026-12-09 par `npm run data:update`. Ne pas éditer : les corrections vont dans `data/overrides/`.
 
 Dernier patch officiel lu : 2026-12-08 (Overwatch Retail Patch Notes – December 8, 2026).
 

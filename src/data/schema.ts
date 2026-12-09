@@ -28,7 +28,7 @@ export const Item = z.object({
   description: z.string(),
   details: z.string().optional(),
   affectedAbility: z.string().optional(),
-  image: z.url().optional(),
+  image: z.string().min(1).optional(),
 });
 
 export const Power = z.object({
@@ -38,7 +38,7 @@ export const Power = z.object({
   description: z.string().min(1),
   details: z.string().optional(),
   affectedAbility: z.string().optional(),
-  image: z.url().optional(),
+  image: z.string().min(1).optional(),
 });
 
 export const ExampleBuild = z.object({

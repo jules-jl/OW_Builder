@@ -5,9 +5,9 @@ const DELAY_MS = 1500;
 
 const lastRequest = new Map<string, number>();
 
-export async function politeGet(url: string): Promise<Response> {
+export async function politeGet(url: string, delayMs = DELAY_MS): Promise<Response> {
   const host = new URL(url).host;
-  const wait = (lastRequest.get(host) ?? 0) + DELAY_MS - Date.now();
+  const wait = (lastRequest.get(host) ?? 0) + delayMs - Date.now();
   if (wait > 0) await new Promise((r) => setTimeout(r, wait));
   lastRequest.set(host, Date.now());
 

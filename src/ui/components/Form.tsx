@@ -1,6 +1,7 @@
 import type { Role } from "../../data/schema";
 import type { Indexed } from "../../engine/data";
 import { MODE_LABELS, type ModeId } from "../../engine/modes";
+import { ROLE_LIMITS, fullRoles } from "../roles";
 import { type AppState, MAX_POWERS } from "../state";
 import { type Option, Picker } from "./Picker";
 
@@ -13,7 +14,12 @@ interface Props {
   update: (patch: Partial<AppState>) => void;
 }
 
-function heroOptions(data: Indexed, withProfile = false): Option[] {
+/**
+ * Hero options of one slot. `team` holds the heroes already placed in the other slots of the same team:
+ * a hero whose role is full is disabled.
+ */
+function heroOptions(data: Indexed, withProfile = false, team: (string | null)[] = []): Option[] {
+  const full = fullRoles(team, (id) => data.heroTags(id).role);
   const playable = (id: string) => (!withProfile || data.profiles[id] ? 0 : 1);
   return [...data.heroes]
     .sort((a, b) => {
@@ -23,13 +29,14 @@ function heroOptions(data: Indexed, withProfile = false): Option[] {
       return ra - rb || a.name.localeCompare(b.name);
     })
     .map((h) => {
+      const role = data.heroTags(h.id).role;
       const missing = withProfile && !data.profiles[h.id];
       return {
         id: h.id,
         label: h.name,
-        hint: ROLE_LABELS[data.heroTags(h.id).role],
-        disabled: missing,
-        disabledReason: missing ? "profil pas encore écrit" : undefined,
+        hint: ROLE_LABELS[role],
+        disabled: missing || full.has(role),
+        disabledReason: missing ? "profil pas encore écrit" : full.has(role) ? `${ROLE_LABELS[role]} : ${ROLE_LIMITS[role]} max par équipe` : undefined,
       };
     });
 }
@@ -63,8 +70,8 @@ function setSlot(slots: (string | null)[], index: number, id: string | null): (s
 }
 
 export function Form({ data, state, update }: Props) {
-  const all = heroOptions(data);
-  const mine = heroOptions(data, true);
+  const others = (slots: (string | null)[], index: number) => slots.filter((_, i) => i !== index);
+  const mine = heroOptions(data, true, state.allies);
   const rules = data.rules.modes[state.mode];
 
   const setHero = (hero: string | null) =>
@@ -106,7 +113,7 @@ export function Form({ data, state, update }: Props) {
         <ol class="slots">
           {state.enemies.map((enemy, i) => (
             <li key={i}>
-              <Picker label={`Adversaire ${i + 1}`} placeholder={`Adversaire ${i + 1}`} options={all} value={enemy} onChange={(id) => setEnemy(i, id)} />
+              <Picker label={`Adversaire ${i + 1}`} placeholder={`Adversaire ${i + 1}`} options={heroOptions(data, false, others(state.enemies, i))} value={enemy} onChange={(id) => setEnemy(i, id)} />
               {enemy && (
                 <details>
                   <summary>
@@ -135,7 +142,7 @@ export function Form({ data, state, update }: Props) {
               <Picker
                 label={`Allié ${i + 1}`}
                 placeholder={`Allié ${i + 1}`}
-                options={all}
+                options={heroOptions(data, false, [state.hero, ...others(state.allies, i)])}
                 value={ally}
                 onChange={(id) => update({ allies: setSlot(state.allies, i, id) })}
               />

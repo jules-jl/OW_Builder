@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, stat, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { politeGet } from "../http";
 
@@ -106,45 +106,46 @@ export function fetchPage(title: string, opts: ClientOptions): Promise<CachedPag
   });
 }
 
+/** Icons are shown at 36 px; this keeps them sharp on high-density screens at a fraction of the original size. */
+const ICON_SIZE = 72;
+
 /**
- * Direct (CDN) URLs of wiki files. Special:FilePath redirects are refused to
- * browsers on other sites, the CDN URLs are not. Cached in data/raw/wiki/images.json;
- * only files missing from the cache are asked, 50 per request.
+ * Downloads wiki icons into `dir` (public/icons). The Fandom CDN refuses other sites, so the
+ * files come from the Overwatch wiki on weirdgloop.org, which allows it (same CC BY-SA content).
+ * Files already on disk are kept; files the wiki does not have are listed in
+ * data/raw/wiki/icons-missing.json so they are not asked again. Returns the files now on disk.
  */
-export async function fetchImageUrls(files: string[], opts: ClientOptions): Promise<Map<string, string>> {
-  const cacheFile = join(RAW_DIR, "images.json");
-  let cache: Record<string, string | null> = {};
+export async function downloadIcons(files: string[], dir: string, opts: ClientOptions): Promise<Set<string>> {
+  const missingFile = join(RAW_DIR, "icons-missing.json");
+  let missing = new Set<string>();
   if (!opts.refresh) {
     try {
-      cache = JSON.parse(await readFile(cacheFile, "utf8")) as Record<string, string | null>;
+      missing = new Set(JSON.parse(await readFile(missingFile, "utf8")) as string[]);
     } catch {
-      // no cache yet
+      // nothing recorded yet
     }
   }
-  const missing = [...new Set(files)].filter((f) => !(f in cache)).sort();
-  for (let i = 0; i < missing.length; i += 50) {
-    const batch = missing.slice(i, i + 50);
-    const json = (await apiGet({
-      action: "query",
-      titles: batch.map((f) => `File:${f}`).join("|"),
-      prop: "imageinfo",
-      iiprop: "url",
-    })) as {
-      query: {
-        pages: { title: string; imageinfo?: { url: string }[] }[];
-        normalized?: { from: string; to: string }[];
-      };
-    };
-    const byTitle = new Map(json.query.pages.map((p) => [p.title, p.imageinfo?.[0]?.url ?? null]));
-    const normalized = new Map((json.query.normalized ?? []).map((n) => [n.from, n.to]));
-    for (const file of batch) {
-      const title = normalized.get(`File:${file}`) ?? `File:${file}`;
-      cache[file] = byTitle.get(title) ?? null;
+  await mkdir(dir, { recursive: true });
+  const present = new Set<string>();
+  let fetched = 0;
+  for (const file of [...new Set(files)].sort()) {
+    const path = join(dir, file);
+    if (!opts.refresh && (await stat(path).then(() => true, () => false))) {
+      present.add(file);
+      continue;
+    }
+    if (missing.has(file)) continue;
+    try {
+      const res = await politeGet(`https://overwatch.weirdgloop.org/images/thumb/${encodeURIComponent(file)}/${ICON_SIZE}px-${encodeURIComponent(file)}`, 400);
+      await writeFile(path, Buffer.from(await res.arrayBuffer()));
+      present.add(file);
+      if (++fetched % 50 === 0) console.log(`  icons: ${fetched} downloaded...`);
+    } catch (e) {
+      if (!String(e).includes("HTTP 404")) throw e;
+      missing.add(file);
     }
   }
-  if (missing.length) {
-    await mkdir(RAW_DIR, { recursive: true });
-    await writeFile(cacheFile, JSON.stringify(cache, null, 2) + "\n");
-  }
-  return new Map(Object.entries(cache).filter((e): e is [string, string] => e[1] !== null));
+  await mkdir(RAW_DIR, { recursive: true });
+  await writeFile(missingFile, JSON.stringify([...missing].sort(), null, 2) + "\n");
+  return present;
 }

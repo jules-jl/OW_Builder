@@ -29,7 +29,7 @@ import { applyAllOverrides, loadOverrides, overrideRefs } from "./overrides";
 import { fetchMonth, monthRange, monthUrl } from "./patchnotes/client";
 import { type PatchNote, parsePatchNotes } from "./patchnotes/parse";
 import { analyzeStaleness, renderStaleReport } from "./patchnotes/stale";
-import { type CachedPage, fetchImageUrls, fetchPage, listCategory, listEmbeddedIn } from "./wiki/client";
+import { type CachedPage, downloadIcons, fetchPage, listCategory, listEmbeddedIn } from "./wiki/client";
 import {
   fileOfImageUrl,
   lastPatchDate,
@@ -40,6 +40,7 @@ import {
 } from "./wiki/stadium";
 
 const OUT_DIR = join(import.meta.dirname, "..", "public", "data");
+const ICON_DIR = join(import.meta.dirname, "..", "public", "icons");
 const REPORT_FILE = join(import.meta.dirname, "..", "data", "reports", "stale.md");
 const ITEMS_PAGE = "Stadium/Items";
 const HERO_CATEGORY = "Stadium_hero_pages";
@@ -171,19 +172,18 @@ async function main(): Promise<void> {
     patch: { wiki: wikiDates.at(-1) ?? null, official: report.latestPatch },
   };
 
-  // Icons: the CDN URL of each wiki file; entries whose file does not exist lose their icon.
+  // Icons: downloaded to public/icons; entries whose file the wiki does not have lose their icon.
   const files = [...finalItems, ...finalPowers].map((e) => fileOfImageUrl(e.image)).filter((f): f is string => f !== null);
-  const cdn = await fetchImageUrls(files, opts);
+  const present = await downloadIcons(files, ICON_DIR, opts);
   const withIcon = <T extends { image?: string }>(e: T): T => {
     const file = fileOfImageUrl(e.image);
     if (file === null) return e;
     const { image: _old, ...rest } = e;
-    const url = cdn.get(file);
-    return (url ? { ...rest, image: url } : rest) as T;
+    return (present.has(file) ? { ...rest, image: `/icons/${file}` } : rest) as T;
   };
   finalItems = finalItems.map(withIcon);
   finalPowers = finalPowers.map(withIcon);
-  const missingIcons = files.filter((f) => !cdn.has(f)).length;
+  const missingIcons = files.filter((f) => !present.has(f)).length;
   if (missingIcons) warnings.push(`${missingIcons} icons not found on the wiki`);
 
   const finalIds = new Set([...finalItems, ...finalPowers].map((e) => e.id));
