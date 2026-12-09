@@ -8,6 +8,8 @@ export interface Option {
   disabled?: boolean;
   /** Why the option is disabled. */
   disabledReason?: string;
+  /** Icon shown before the label. */
+  image?: string;
 }
 
 /** Ignores case and accents: "lucio" finds "Lúcio". */
@@ -114,7 +116,10 @@ export function Picker({ options, value, onChange, placeholder, label, resetOnPi
                 pick(o);
               }}
             >
-              <span>{o.label}</span>
+              <span class="picker-label">
+                {o.image && <img class="picker-icon" src={o.image} alt="" loading="lazy" />}
+                {o.label}
+              </span>
               {(o.hint || o.disabledReason) && <small>{o.disabled ? o.disabledReason : o.hint}</small>}
             </li>
           ))}

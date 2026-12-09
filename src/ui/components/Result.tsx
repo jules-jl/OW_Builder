@@ -1,30 +1,11 @@
-import type { Item } from "../../data/schema";
+import { useState } from "preact/hooks";
 import type { Indexed } from "../../engine/data";
 import { explain, formatMatchup } from "../../engine/explain";
 import type { Pick, Plan, RoundPlan, StyleSummary } from "../../engine/plan";
+import { ItemIcon, PowerIcon, Portrait } from "./icons";
 
 const credits = (n: number) => `${Math.round(n).toLocaleString("fr-FR")} crédits`;
 const percent = (p: number) => `${Math.round(p * 100)} %`;
-
-const CATEGORY: Record<Item["category"], [string, string]> = {
-  weapon: ["A", "Arme"],
-  ability: ["C", "Capacité"],
-  survival: ["S", "Survie"],
-  gadget: ["G", "Gadget"],
-};
-const RARITY: Record<Item["rarity"], string> = { common: "commun", rare: "rare", epic: "épique" };
-
-/** Wiki icon (downloaded to /icons); items without one get a badge: rarity colour, category letter. */
-function Badge({ item }: { item: Item }) {
-  const [letter, category] = CATEGORY[item.category];
-  const title = `${category}, ${RARITY[item.rarity]}`;
-  if (item.image) return <img class={`icon ${item.rarity}`} src={item.image} alt="" title={title} loading="lazy" />;
-  return (
-    <span class={`icon badge ${item.rarity}`} title={title}>
-      {letter}
-    </span>
-  );
-}
 
 function Reasons({ data, pick }: { data: Indexed; pick: Pick }) {
   const lines = explain(data, pick.reasons, 3);
@@ -53,9 +34,12 @@ function Styles({ data, plan, forced, onForce }: { data: Indexed; plan: Plan; fo
   );
   return (
     <section class="card styles">
-      <h2>
-        Style conseillé : {chosen.name}
-        {forced && <small> (choisi par toi)</small>}
+      <h2 class="style-title">
+        <Portrait hero={data.hero(plan.hero)} size={44} />
+        <span>
+          Style conseillé : {chosen.name}
+          {forced && <small> (choisi par toi)</small>}
+        </span>
       </h2>
       <p>{chosen.description}</p>
       {plan.styles.length > 1 && <ol>{plan.styles.map(row)}</ol>}
@@ -81,19 +65,16 @@ function Styles({ data, plan, forced, onForce }: { data: Indexed; plan: Plan; fo
 function Round({ data, round }: { data: Indexed; round: RoundPlan }) {
   const power = round.power && data.power(round.power.id);
   return (
-    <li class="round">
-      <header>
-        <h3>Manche {round.round}</h3>
-        <span class="meta">
-          {round.probability < 1 ? `jouée dans ${percent(round.probability)} des cas · ` : ""}
-          {credits(round.cashAvailable)} disponibles
-        </span>
-      </header>
+    <section class="round" role="tabpanel">
+      <p class="meta">
+        {round.probability < 1 ? `Jouée dans ${percent(round.probability)} des cas · ` : ""}
+        {credits(round.cashAvailable)} disponibles
+      </p>
 
       {power && round.power && (
         <div class="power">
           <span class="tag">Pouvoir</span>
-          {power.image && <img class="icon" src={power.image} alt="" loading="lazy" />}
+          <PowerIcon power={power} />
           <div>
             <strong>{power.name}</strong>
             <p class="desc">{power.description}</p>
@@ -104,7 +85,13 @@ function Round({ data, round }: { data: Indexed; round: RoundPlan }) {
 
       {round.sell.length > 0 && (
         <p class="sell">
-          <span class="tag">Revendre</span> {round.sell.map((id) => data.item(id).name).join(", ")}
+          <span class="tag">Revendre</span>
+          {round.sell.map((id) => (
+            <span class="owned-item static" key={id}>
+              <ItemIcon item={data.item(id)} />
+              <span>{data.item(id).name}</span>
+            </span>
+          ))}
         </p>
       )}
 
@@ -114,7 +101,7 @@ function Round({ data, round }: { data: Indexed; round: RoundPlan }) {
             const item = data.item(b.id);
             return (
               <li key={b.id}>
-                <Badge item={item} />
+                <ItemIcon item={item} />
                 <div>
                   <strong>{item.name}</strong> <small class="cost">{credits(item.cost)}</small>
                   {item.description && <p class="desc">{item.description}</p>}
@@ -130,14 +117,41 @@ function Round({ data, round }: { data: Indexed; round: RoundPlan }) {
 
       <footer>
         <span>Build :</span>
-        {round.items.map((id) => (
-          <span class="chip" key={id} title={data.item(id).description}>
-            {data.item(id).name}
-          </span>
-        ))}
+        <span class="build-icons">
+          {round.items.map((id) => (
+            <ItemIcon key={id} item={data.item(id)} />
+          ))}
+        </span>
         {round.cashLeft > 0 && <span class="left">reste {credits(round.cashLeft)}</span>}
       </footer>
-    </li>
+    </section>
+  );
+}
+
+/** One tab per round: the plan changes with the round (power unlocks, purchases). */
+function Rounds({ data, plan }: { data: Indexed; plan: Plan }) {
+  const [tab, setTab] = useState(0);
+  const index = Math.min(tab, plan.rounds.length - 1);
+  const round = plan.rounds[index]!;
+  return (
+    <div class="rounds">
+      <div class="round-tabs" role="tablist">
+        {plan.rounds.map((r, i) => {
+          const power = r.power && data.power(r.power.id);
+          return (
+            <button type="button" role="tab" key={r.round} aria-selected={i === index} class={i === index ? "on" : ""} onClick={() => setTab(i)}>
+              <span>Manche {r.round}</span>
+              <span class="tab-detail">
+                {power && <PowerIcon power={power} />}
+                {r.buy.length > 0 && <small>{r.buy.length} achat{r.buy.length > 1 ? "s" : ""}</small>}
+                {r.probability < 1 && <small>{percent(r.probability)}</small>}
+              </span>
+            </button>
+          );
+        })}
+      </div>
+      <Round data={data} round={round} />
+    </div>
   );
 }
 
@@ -145,20 +159,28 @@ function Round({ data, round }: { data: Indexed; round: RoundPlan }) {
 function Duels({ data, plan }: { data: Indexed; plan: Plan }) {
   const { threats, prey, survivalFactor } = plan.pressure;
   if (threats.length === 0 && prey.length === 0) return null;
-  const list = (entries: { enemy: string; rating: number }[]) =>
-    entries.map((e) => `${data.hero(e.enemy).name} (${Math.abs(e.rating).toFixed(1).replace(".", ",")})`).join(", ");
+  const list = (entries: { enemy: string; rating: number }[], cls: string) => (
+    <span class="duel-list">
+      {entries.map((e) => (
+        <span class={`duel ${cls}`} key={e.enemy} title={`${data.hero(e.enemy).name} : ${Math.abs(e.rating).toFixed(1).replace(".", ",")}`}>
+          <Portrait hero={data.hero(e.enemy)} size={32} />
+          <span>{Math.abs(e.rating).toFixed(1).replace(".", ",")}</span>
+        </span>
+      ))}
+    </span>
+  );
   const shift = Math.round((survivalFactor - 1) * 100);
   return (
     <section class="card duels">
       <h2>Duels contre {data.hero(plan.hero).name}</h2>
       {threats.length > 0 && (
         <p class="bad">
-          <strong>Te contrent :</strong> {list(threats)}
+          <strong>Te contrent</strong> {list(threats, "bad")}
         </p>
       )}
       {prey.length > 0 && (
         <p class="good">
-          <strong>Tu contres :</strong> {list(prey)}
+          <strong>Tu contres</strong> {list(prey, "good")}
         </p>
       )}
       <p class="hint">
@@ -175,11 +197,7 @@ export function Result({ data, plan, forced, onForce }: { data: Indexed; plan: P
     <div class="result">
       <Duels data={data} plan={plan} />
       <Styles data={data} plan={plan} forced={forced} onForce={onForce} />
-      <ol class="timeline">
-        {plan.rounds.map((r) => (
-          <Round key={r.round} data={data} round={r} />
-        ))}
-      </ol>
+      <Rounds data={data} plan={plan} />
     </div>
   );
 }

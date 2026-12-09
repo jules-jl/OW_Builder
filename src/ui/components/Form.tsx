@@ -1,12 +1,11 @@
-import type { Role } from "../../data/schema";
+import { useState } from "preact/hooks";
 import type { Indexed } from "../../engine/data";
 import { MODE_LABELS, type ModeId } from "../../engine/modes";
 import { fullRoles } from "../roles";
 import { type AppState, MAX_POWERS } from "../state";
+import { type HeroChoice, HeroSlot, ROLE_LABELS } from "./HeroSlot";
+import { ItemIcon, PowerIcon } from "./icons";
 import { type Option, Picker } from "./Picker";
-
-const ROLE_LABELS: Record<Role, string> = { tank: "Tank", damage: "Dégâts", support: "Soutien" };
-const ROLE_ORDER: Role[] = ["tank", "damage", "support"];
 
 interface Props {
   data: Indexed;
@@ -15,54 +14,77 @@ interface Props {
 }
 
 /**
- * Hero options of one slot. `team` holds the heroes already placed in the other slots of the same team:
+ * Hero choices of one slot. `team` holds the heroes already placed in the other slots of the same team:
  * a hero whose role is full is disabled.
  */
-function heroOptions(data: Indexed, mode: ModeId, withProfile = false, team: (string | null)[] = []): Option[] {
+function heroChoices(data: Indexed, mode: ModeId, withProfile = false, team: (string | null)[] = []): HeroChoice[] {
   const limits = data.rules.modes[mode].roleLimits;
   const full = fullRoles(team, (id) => data.heroTags(id).role, limits);
-  const playable = (id: string) => (!withProfile || data.profiles[id] ? 0 : 1);
-  return [...data.heroes]
-    .sort((a, b) => {
-      if (playable(a.id) !== playable(b.id)) return playable(a.id) - playable(b.id);
-      const ra = ROLE_ORDER.indexOf(data.heroTags(a.id).role);
-      const rb = ROLE_ORDER.indexOf(data.heroTags(b.id).role);
-      return ra - rb || a.name.localeCompare(b.name);
-    })
-    .map((h) => {
-      const role = data.heroTags(h.id).role;
-      const missing = withProfile && !data.profiles[h.id];
-      return {
-        id: h.id,
-        label: h.name,
-        hint: ROLE_LABELS[role],
-        disabled: missing || full.has(role),
-        disabledReason: missing ? "profil pas encore écrit" : full.has(role) ? `${ROLE_LABELS[role]} : ${limits[role]} max par équipe` : undefined,
-      };
-    });
+  return data.heroes.map((hero) => {
+    const role = data.heroTags(hero.id).role;
+    const missing = withProfile && !data.profiles[hero.id];
+    return {
+      hero,
+      role,
+      disabled: missing || full.has(role),
+      disabledReason: missing ? "profil pas encore écrit" : full.has(role) ? `${ROLE_LABELS[role]} : ${limits[role]} max par équipe` : undefined,
+    };
+  });
 }
 
-/** Checkboxes for up to MAX_POWERS powers of a hero. */
-function PowerChecks({ data, hero, value, onChange }: { data: Indexed; hero: string; value: string[]; onChange: (ids: string[]) => void }) {
+/** Icons of up to MAX_POWERS powers of a hero: click to take or drop one, hover (or tap) to read it. */
+function PowerGrid({ data, hero, value, onChange }: { data: Indexed; hero: string; value: string[]; onChange: (ids: string[]) => void }) {
+  const [info, setInfo] = useState<string | null>(null);
   const powers = data.powers.filter((p) => p.hero === hero);
+  const shown = info ? powers.find((p) => p.id === info) : undefined;
   return (
-    <div class="power-checks">
-      {powers.map((p) => {
-        const checked = value.includes(p.id);
-        const full = !checked && value.length >= MAX_POWERS;
-        return (
-          <label key={p.id} class={full ? "disabled" : ""} title={p.description}>
-            <input
-              type="checkbox"
-              checked={checked}
+    <div class="power-picker">
+      <div class="power-grid">
+        {powers.map((p) => {
+          const checked = value.includes(p.id);
+          const full = !checked && value.length >= MAX_POWERS;
+          return (
+            <button
+              type="button"
+              key={p.id}
+              class={`power-btn ${checked ? "on" : ""}`}
               disabled={full}
-              onChange={() => onChange(checked ? value.filter((id) => id !== p.id) : [...value, p.id])}
-            />
-            {p.name}
-          </label>
-        );
-      })}
+              aria-pressed={checked}
+              title={`${p.name} : ${p.description}`}
+              onMouseEnter={() => setInfo(p.id)}
+              onFocus={() => setInfo(p.id)}
+              onClick={() => {
+                setInfo(p.id);
+                onChange(checked ? value.filter((id) => id !== p.id) : [...value, p.id]);
+              }}
+            >
+              <PowerIcon power={p} />
+            </button>
+          );
+        })}
+      </div>
+      <p class="power-info">
+        {shown ? (
+          <>
+            <strong>{shown.name}</strong> {shown.description}
+          </>
+        ) : (
+          <span class="hint">Survole un pouvoir pour le lire ({MAX_POWERS} max).</span>
+        )}
+      </p>
     </div>
+  );
+}
+
+/** The powers taken so far, as small slots (filled with their icon). */
+function PowerSlots({ data, value }: { data: Indexed; value: string[] }) {
+  return (
+    <span class="power-slots">
+      {Array.from({ length: MAX_POWERS }, (_, i) => {
+        const id = value[i];
+        return id ? <PowerIcon key={i} power={data.power(id)} /> : <span key={i} class="icon slot-empty" />;
+      })}
+    </span>
   );
 }
 
@@ -70,86 +92,109 @@ function setSlot(slots: (string | null)[], index: number, id: string | null): (s
   return slots.map((s, i) => (i === index ? id : s));
 }
 
+function EnemySlot({ data, state, index, update }: { data: Indexed; state: AppState; index: number; update: Props["update"] }) {
+  const [open, setOpen] = useState(false);
+  const enemy = state.enemies[index]!;
+  const others = state.enemies.filter((_, i) => i !== index);
+  const powers = (enemy && state.enemyPowers[enemy]) || [];
+
+  const setEnemy = (id: string | null) => {
+    const enemies = setSlot(state.enemies, index, id);
+    const enemyPowers = { ...state.enemyPowers };
+    if (enemy && !enemies.includes(enemy)) delete enemyPowers[enemy];
+    update({ enemies, enemyPowers });
+    if (!id) setOpen(false);
+  };
+
+  return (
+    <li class="enemy">
+      <HeroSlot label={`Adversaire ${index + 1}`} value={enemy} choices={heroChoices(data, state.mode, false, others)} onChange={setEnemy} />
+      <div class="enemy-info">
+        {enemy ? (
+          <>
+            <strong>{data.hero(enemy).name}</strong>
+            <button type="button" class="power-toggle" aria-expanded={open} title="Pouvoirs qu'il a pris (optionnel)" onClick={() => setOpen(!open)}>
+              <PowerSlots data={data} value={powers} />
+            </button>
+          </>
+        ) : (
+          <span class="hint">Adversaire {index + 1}</span>
+        )}
+      </div>
+      {open && enemy && <PowerGrid data={data} hero={enemy} value={powers} onChange={(ids) => update({ enemyPowers: { ...state.enemyPowers, [enemy]: ids } })} />}
+    </li>
+  );
+}
+
 export function Form({ data, state, update }: Props) {
   const others = (slots: (string | null)[], index: number) => slots.filter((_, i) => i !== index);
-  const mine = heroOptions(data, state.mode, true, state.allies);
   const rules = data.rules.modes[state.mode];
 
   const setHero = (hero: string | null) =>
     // Items, powers and the forced style belong to the previous hero.
     update({ hero, items: [], powers: [], style: null });
 
-  const setEnemy = (index: number, id: string | null) => {
-    const previous = state.enemies[index];
-    const enemies = setSlot(state.enemies, index, id);
-    const enemyPowers = { ...state.enemyPowers };
-    if (previous && !enemies.includes(previous)) delete enemyPowers[previous];
-    update({ enemies, enemyPowers });
-  };
-
   const itemOptions: Option[] = data.items
     .filter((i) => (i.hero === null || i.hero === state.hero) && !state.items.includes(i.id))
-    .map((i) => ({ id: i.id, label: i.name, hint: `${i.cost.toLocaleString("fr-FR")} crédits` }))
+    .map((i) => ({ id: i.id, label: i.name, hint: `${i.cost.toLocaleString("fr-FR")} crédits`, image: i.image }))
     .sort((a, b) => a.label.localeCompare(b.label));
+
+  const me = state.hero ? data.hero(state.hero) : null;
 
   return (
     <form class="form" onSubmit={(e) => e.preventDefault()}>
-      <fieldset class="mode">
-        <legend>Mode</legend>
+      <div class="segmented" role="radiogroup" aria-label="Mode">
         {(Object.keys(MODE_LABELS) as ModeId[]).map((id) => (
-          <label key={id}>
-            <input type="radio" name="mode" checked={state.mode === id} onChange={() => update({ mode: id })} />
-            {MODE_LABELS[id]} <small>({data.rules.modes[id].maxRounds} manches max)</small>
-          </label>
+          <button type="button" key={id} role="radio" aria-checked={state.mode === id} class={state.mode === id ? "on" : ""} onClick={() => update({ mode: id })}>
+            {MODE_LABELS[id]}
+            <small>{data.rules.modes[id].maxRounds} manches max</small>
+          </button>
         ))}
-      </fieldset>
+      </div>
 
-      <fieldset>
+      <fieldset class="team mine">
         <legend>Ton héros</legend>
-        <Picker label="Ton héros" placeholder="Rechercher un héros…" options={mine} value={state.hero} onChange={setHero} />
+        <div class="my-hero">
+          <HeroSlot label="Ton héros" value={state.hero} choices={heroChoices(data, state.mode, true, state.allies)} onChange={setHero} size={72} />
+          <div>
+            {me ? (
+              <>
+                <strong class="hero-name">{me.name}</strong>
+                <div class="hint">{ROLE_LABELS[data.heroTags(me.id).role]}</div>
+              </>
+            ) : (
+              <span class="hint">Choisis ton héros</span>
+            )}
+          </div>
+        </div>
       </fieldset>
 
-      <fieldset>
+      <fieldset class="team enemies">
         <legend>En face</legend>
         <ol class="slots">
-          {state.enemies.map((enemy, i) => (
-            <li key={i}>
-              <Picker label={`Adversaire ${i + 1}`} placeholder={`Adversaire ${i + 1}`} options={heroOptions(data, state.mode, false, others(state.enemies, i))} value={enemy} onChange={(id) => setEnemy(i, id)} />
-              {enemy && (
-                <details>
-                  <summary>
-                    Ses pouvoirs <small>(optionnel{state.enemyPowers[enemy]?.length ? ` : ${state.enemyPowers[enemy]!.length}` : ""})</small>
-                  </summary>
-                  <PowerChecks
-                    data={data}
-                    hero={enemy}
-                    value={state.enemyPowers[enemy] ?? []}
-                    onChange={(ids) => update({ enemyPowers: { ...state.enemyPowers, [enemy]: ids } })}
-                  />
-                </details>
-              )}
-            </li>
+          {state.enemies.map((_, i) => (
+            <EnemySlot key={i} data={data} state={state} index={i} update={update} />
           ))}
         </ol>
+        <p class="hint">Clique les 4 emplacements d'un adversaire pour noter les pouvoirs qu'il a pris.</p>
       </fieldset>
 
-      <fieldset>
+      <fieldset class="team allies">
         <legend>
           Tes alliés <small>(optionnel)</small>
         </legend>
-        <ol class="slots">
+        <div class="ally-row">
           {state.allies.map((ally, i) => (
-            <li key={i}>
-              <Picker
-                label={`Allié ${i + 1}`}
-                placeholder={`Allié ${i + 1}`}
-                options={heroOptions(data, state.mode, false, [state.hero, ...others(state.allies, i)])}
-                value={ally}
-                onChange={(id) => update({ allies: setSlot(state.allies, i, id) })}
-              />
-            </li>
+            <HeroSlot
+              key={i}
+              label={`Allié ${i + 1}`}
+              value={ally}
+              choices={heroChoices(data, state.mode, false, [state.hero, ...others(state.allies, i)])}
+              onChange={(id) => update({ allies: setSlot(state.allies, i, id) })}
+              size={52}
+            />
           ))}
-        </ol>
+        </div>
       </fieldset>
 
       <fieldset>
@@ -198,8 +243,9 @@ export function Form({ data, state, update }: Props) {
                 <div class="owned">
                   <span>Objets possédés :</span>
                   {state.items.map((id) => (
-                    <button type="button" class="chip" key={id} onClick={() => update({ items: state.items.filter((x) => x !== id) })}>
-                      {data.item(id).name} ×
+                    <button type="button" class="owned-item" key={id} title={`${data.item(id).name} : retirer`} onClick={() => update({ items: state.items.filter((x) => x !== id) })}>
+                      <ItemIcon item={data.item(id)} />
+                      <span>{data.item(id).name} ×</span>
                     </button>
                   ))}
                   {state.items.length < data.rules.maxItems && (
@@ -213,10 +259,8 @@ export function Form({ data, state, update }: Props) {
                     />
                   )}
                 </div>
-                <details open={state.powers.length > 0}>
-                  <summary>Pouvoirs déjà pris ({state.powers.length})</summary>
-                  <PowerChecks data={data} hero={state.hero} value={state.powers} onChange={(powers) => update({ powers })} />
-                </details>
+                <p class="hint">Pouvoirs déjà pris ({state.powers.length}/{MAX_POWERS})</p>
+                <PowerGrid data={data} hero={state.hero} value={state.powers} onChange={(powers) => update({ powers })} />
               </>
             ) : (
               <p class="hint">Choisis ton héros pour indiquer tes objets et tes pouvoirs.</p>

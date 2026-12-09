@@ -34,6 +34,7 @@ import { analyzeStaleness, renderStaleReport } from "./patchnotes/stale";
 import { type CachedPage, downloadIcons, fetchPage, listCategory, listEmbeddedIn } from "./wiki/client";
 import {
   fileOfImageUrl,
+  heroIconFile,
   lastPatchDate,
   parseAbilityPage,
   parseExampleBuilds,
@@ -176,7 +177,8 @@ async function main(): Promise<void> {
 
   // Icons: downloaded to public/icons; entries whose file the wiki does not have lose their icon.
   const files = [...finalItems, ...finalPowers].map((e) => fileOfImageUrl(e.image)).filter((f): f is string => f !== null);
-  const present = await downloadIcons(files, ICON_DIR, opts);
+  const heroFiles = new Map(heroes.map((h) => [h.id, heroIconFile(h.id, h.name)]));
+  const present = await downloadIcons([...files, ...heroFiles.values()], ICON_DIR, opts);
   const withIcon = <T extends { image?: string }>(e: T): T => {
     const file = fileOfImageUrl(e.image);
     if (file === null) return e;
@@ -205,6 +207,7 @@ async function main(): Promise<void> {
         flex: b.flex.filter((id) => finalIds.has(id)),
       })),
       staleSince: report.staleSince[h.id] ?? null,
+      ...(present.has(heroFiles.get(h.id)!) ? { image: `/icons/${heroFiles.get(h.id)}` } : {}),
     })),
   });
 

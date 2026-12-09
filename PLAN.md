@@ -98,7 +98,8 @@ Chaque étape se termine par quelque chose de vérifiable et un commit.
 ### Étape 5 — Interface
 - Choix du héros, 5 emplacements adverses (avec recherche), leurs pouvoirs (optionnel), alliés optionnels, réglage 5/7 manches.
 - Affichage du style retenu et de la comparaison des styles, avec leurs matchups.
-- Résultat : une frise des manches, avec les pouvoirs et les objets (icônes, prix, explications).
+- Résultat : un onglet par manche, avec les pouvoirs et les objets (icônes, prix, explications).
+- Sélection : grille de portraits par rôle (recherche incluse) pour les héros, et pouvoirs adverses en icônes (4 emplacements par adversaire).
 - Mode « en cours de partie » : indiquer la manche actuelle, les crédits et les objets possédés, puis recalculer.
 - Partage : l'état complet est encodé dans l'URL.
 
@@ -115,6 +116,6 @@ Chaque étape se termine par quelque chose de vérifiable et un commit.
 ## Points ouverts
 
 - Les valeurs de `rules.json` sont à confirmer en jeu.
-- Icônes : le CDN d'images de Fandom refuse les requêtes venant d'autres sites (Cloudflare). `npm run data:update` télécharge donc les icônes (vignettes 72 px) depuis le wiki Overwatch de weirdgloop.org, qui sert le même contenu CC BY-SA, dans `public/icons/`. Il manque 5 icônes de Mercy, que le wiki n'a pas : l'interface y met un badge (rareté + catégorie).
+- Icônes : le CDN d'images de Fandom refuse les requêtes venant d'autres sites (Cloudflare). `npm run data:update` télécharge donc les icônes (vignettes 72 px) depuis le wiki Overwatch de weirdgloop.org, qui sert le même contenu CC BY-SA, dans `public/icons/`. Les portraits des héros (`Icon-<Héros>.png`) viennent du même wiki (`heroIconFile`, avec deux noms de fichier particuliers : Kiriko, Soldier: 76). Il manque 5 icônes de Mercy, que le wiki n'a pas : l'interface y met un badge (rareté + catégorie).
 - Composition d'équipe : compétitif 1 tank, 2 dégâts, 2 soutiens (wiki, Role Queue) ; partie rapide « Open Queue » avec au plus 1 tank (obligatoire), 2 dégâts et 3 soutiens (patchnotes 2026-10-06). Les limites sont dans `rules.json` (`roleLimits`) et les sélecteurs d'adversaires et d'alliés désactivent un rôle complet.
 - Matchups héros contre héros : `data/matchups.json` (ratings Counterwatch recopiés d'une compilation faite à la main, 2026-12-09). `npm run data:update` les rend symétriques dans `public/data/matchups.json` ; les paires contredites par l'autre page comptent pour moitié (`unreliable`). Le moteur en tire une « pression » : la somme des ratings des adversaires multiplie le poids des stats de survie (×0,85 à ×1,3), et l'interface liste les duels.

@@ -219,3 +219,11 @@ export function parseExampleBuilds(wikitext: string, resolve: (name: string) => 
   }
   return builds;
 }
+
+/** Heroes whose portrait file does not follow the `Icon-<Name>.png` pattern on the wiki. */
+const HERO_ICON_EXCEPTIONS: Record<string, string> = { kiriko: "Icon-kiriko.png", "soldier-76": "Icon-Soldier_76.png" };
+
+/** Wiki file of a hero's portrait. */
+export function heroIconFile(id: string, name: string): string {
+  return HERO_ICON_EXCEPTIONS[id] ?? `Icon-${name.replace(/ /g, "_")}.png`;
+}

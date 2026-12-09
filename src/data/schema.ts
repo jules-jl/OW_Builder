@@ -64,6 +64,8 @@ export const Hero = z.object({
   exampleBuilds: z.array(ExampleBuild),
   /** Date of the oldest official patch that changed this hero after its wiki page; null when up to date. */
   staleSince: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).nullable(),
+  /** Portrait, downloaded to /icons. */
+  image: z.string().min(1).optional(),
 });
 
 export const DataMeta = z.object({
