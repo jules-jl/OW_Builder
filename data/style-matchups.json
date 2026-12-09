@@ -643,12 +643,13 @@
    "death-never-dies": {
     "matchups": {
      "burst": 0.02,
-     "cc": 0.015,
+     "cc": 0.005,
      "dive": 0.01,
      "flying": -0.015,
-     "longRange": -0.015
+     "longRange": -0.015,
+     "barrier": -0.015
     },
-    "why": "Wraith Form renforcée : soin et immunité au contrôle"
+    "why": "Wraith Form renforcée : soin et courte immunité au contrôle, mais en forme spectrale on ne tire pas : une barrière qui bloque le front l'annule"
    }
   },
   "reinhardt": {

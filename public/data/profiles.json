@@ -2922,12 +2922,45 @@
         ],
         "matchups": {
           "burst": 0.02,
-          "cc": 0.015,
+          "cc": 0.005,
           "dive": 0.01,
           "flying": -0.015,
-          "longRange": -0.015
+          "longRange": -0.015,
+          "barrier": -0.015
         },
-        "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Matchups : estimations (Wraith Form renforcée : soin et immunité au contrôle), voir data/style-matchups.json."
+        "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Matchups : estimations (Wraith Form renforcée : soin et courte immunité au contrôle, mais en forme spectrale on ne tire pas : une barrière qui bloque le front l'annule), voir data/style-matchups.json."
+      },
+      {
+        "id": "backline-hunter",
+        "name": "Backline Hunter",
+        "description": "Arme à pleine puissance, tirs prolongés et Dire Triggers à distance : Shadow Step et Wraith Form servent à atteindre l'arrière-garde et à trader avec elle quand la barrière bloque le front.",
+        "stats": {
+          "weaponPower": 0.75,
+          "attackSpeed": 0.3,
+          "maxAmmo": 0.1,
+          "weaponLifesteal": 0.1
+        },
+        "abilities": {
+          "Hellfire Shotguns": 0.7,
+          "Dire Triggers": 0.15,
+          "Shadow Step": 0.08,
+          "Wraith Form": 0.07
+        },
+        "powers": [
+          "reaper-shrouded-shrapnel",
+          "reaper-wraith-renewal",
+          "reaper-spirited-to-slay",
+          "reaper-bloodletters"
+        ],
+        "matchups": {
+          "barrier": 0.01,
+          "longRange": 0.015,
+          "healer": 0.015,
+          "burst": 0.01,
+          "flying": -0.02,
+          "cc": -0.01
+        },
+        "sources": "Style écrit à la main d'après un build populaire cité par le joueur (Shrouded Shrapnel, Wraith Renewal, Spirited to Slay ; quatrième pouvoir : Bloodletters, pour la portée, à vérifier). Matchups : estimations ; il vise l'arrière-garde quand la barrière bloque le front."
       }
     ]
   },
