@@ -112,4 +112,10 @@ describe("public/data hand-written parts", () => {
       for (const t of Object.keys(itemTags)) expect(used.has(t as never), `${enemyTag} → ${t}`).toBe(true);
     }
   });
+
+  it("tags Juno and Moira as ability damage, which Sniper Reaper is built to punish", () => {
+    for (const id of ["juno", "moira"]) expect(tags.heroes[id]?.tags.abilityDamage, id).toBe(3);
+    const sniper = profiles.reaper?.styles.find((s) => s.id === "sniper-reaper");
+    expect(sniper?.matchups.abilityDamage).toBeGreaterThan(0);
+  });
 });

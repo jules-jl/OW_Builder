@@ -229,8 +229,25 @@ summary {
   border-radius: 6px;
   padding: 0.4rem 0.6rem;
 }
+.styles ol > li {
+  position: relative;
+  cursor: pointer;
+}
+.styles ol > li:hover {
+  border-color: var(--accent);
+}
 .styles ol > li.chosen {
   border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+/* Invisible button covering the whole row: one click selects the style. */
+.style-pick {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  background: none;
+  border: 0;
+  cursor: pointer;
 }
 .style-head {
   display: flex;

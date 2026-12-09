@@ -2955,7 +2955,8 @@
         "mobile": 2,
         "overhealth": 1,
         "longRange": 1,
-        "cc": 1
+        "cc": 1,
+        "abilityDamage": 3
       },
       "provides": []
     },
@@ -2997,7 +2998,8 @@
         "healer": 3,
         "selfSustain": 2,
         "mobile": 1,
-        "cc": 3
+        "cc": 3,
+        "abilityDamage": 3
       },
       "provides": []
     },

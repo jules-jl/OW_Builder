@@ -177,6 +177,7 @@
         "longRange": 0.02,
         "healer": 0.015,
         "flying": 0.01,
+        "abilityDamage": 0.02,
         "barrier": -0.005,
         "cc": -0.01,
         "dive": -0.01,
@@ -203,7 +204,7 @@
           "codebreaker"
         ]
       },
-      "sources": "Build populaire cité par le joueur (pouvoirs, objets early / late / flex). Poids du style et matchups : estimations (Dire Triggers à distance, Bloodletters contre les volants et les cibles à plus de 8 m)."
+      "sources": "Build populaire cité par le joueur (pouvoirs, objets early / late / flex). Poids du style et matchups : estimations (Dire Triggers à distance, Bloodletters contre les volants et les cibles à plus de 8 m ; abilityDamage : tire sur Juno et Moira en puissance de capacité depuis la distance, sans visée à leur laisser)."
     }
   ]
 }

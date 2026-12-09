@@ -43,6 +43,13 @@ function Styles({ data, plan, forced, onForce }: { data: Indexed; plan: Plan; fo
   const chosen = plan.style;
   const row = (s: StyleSummary) => (
     <li key={s.id} class={s.id === chosen.id ? "chosen" : ""}>
+      <button
+        type="button"
+        class="style-pick"
+        aria-pressed={s.id === chosen.id}
+        title={s.id === chosen.id ? "Style affiché" : `Afficher le plan ${s.name}`}
+        onClick={() => onForce(s.id)}
+      />
       <div class="style-head">
         <strong>{s.name}</strong>
         {(data.profiles[plan.hero]?.styles.find((x) => x.id === s.id)?.burst ?? 0) >= 0.5 && (
@@ -75,21 +82,13 @@ function Styles({ data, plan, forced, onForce }: { data: Indexed; plan: Plan; fo
       <p>{chosen.description}</p>
       <StyleBuild data={data} plan={plan} styleId={chosen.id} />
       {plan.styles.length > 1 && <ol>{plan.styles.map(row)}</ol>}
-      <div class="style-buttons">
-        {forced ? (
+      {forced && (
+        <div class="style-buttons">
           <button type="button" onClick={() => onForce(null)}>
-            Comparer tous les styles
+            Revenir au style conseillé
           </button>
-        ) : (
-          plan.styles
-            .filter((s) => s.id !== chosen.id)
-            .map((s) => (
-              <button type="button" key={s.id} onClick={() => onForce(s.id)}>
-                Voir le plan {s.name}
-              </button>
-            ))
-        )}
-      </div>
+        </div>
+      )}
     </section>
   );
 }

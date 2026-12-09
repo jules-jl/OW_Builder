@@ -25,11 +25,11 @@
   "ana": {"role": "support", "tags": {"healer": 3, "cc": 3, "longRange": 2}, "provides": ["antiHeal"]},
   "brigitte": {"role": "support", "tags": {"healer": 2, "armor": 2, "overhealth": 1, "barrier": 1, "melee": 2, "cc": 2}, "provides": ["antiDive"]},
   "jetpack-cat": {"role": "support", "tags": {"healer": 2, "flying": 3, "mobile": 2, "longRange": 1, "cc": 1}, "provides": []},
-  "juno": {"role": "support", "tags": {"healer": 3, "flying": 2, "mobile": 2, "overhealth": 1, "longRange": 1, "cc": 1}, "provides": []},
+  "juno": {"role": "support", "tags": {"healer": 3, "flying": 2, "mobile": 2, "overhealth": 1, "longRange": 1, "cc": 1, "abilityDamage": 3}, "provides": []},
   "kiriko": {"role": "support", "tags": {"healer": 3, "mobile": 2, "crit": 1, "longRange": 1}, "provides": ["antiCC"]},
   "lucio": {"role": "support", "tags": {"healer": 2, "mobile": 3, "overhealth": 1}, "provides": ["antiDive"]},
   "mercy": {"role": "support", "tags": {"healer": 3, "flying": 2, "mobile": 2}, "provides": []},
-  "moira": {"role": "support", "tags": {"healer": 3, "selfSustain": 2, "mobile": 1, "cc": 3}, "provides": []},
+  "moira": {"role": "support", "tags": {"healer": 3, "selfSustain": 2, "mobile": 1, "cc": 3, "abilityDamage": 3}, "provides": []},
   "wuyang": {"role": "support", "tags": {"healer": 2, "mobile": 2, "cc": 1, "longRange": 1}, "provides": []},
   "zenyatta": {"role": "support", "tags": {"healer": 2, "burst": 1, "longRange": 2, "cc": 1}, "provides": []}
 }

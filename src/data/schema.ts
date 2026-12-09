@@ -166,6 +166,8 @@ export const HeroTag = z.enum([
   "crit",
   /** Threatens from far away (hitscan, snipers, poke). */
   "longRange",
+  /** Kills with ability damage that needs little aim (Juno, Moira with ability power). */
+  "abilityDamage",
 ]);
 
 export const Role = z.enum(["tank", "damage", "support"]);

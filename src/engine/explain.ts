@@ -19,6 +19,7 @@ const HERO_TAG_LABELS: Record<HeroTag, string> = {
   burst: "le burst",
   crit: "les coups critiques",
   longRange: "la longue portée",
+  abilityDamage: "les dégâts de capacité sans visée (Juno, Moira en puissance de capacité)",
 };
 
 const TAG_LABELS: Record<ItemTag, string> = {
