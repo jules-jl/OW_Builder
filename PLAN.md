@@ -103,8 +103,8 @@ Chaque étape se termine par quelque chose de vérifiable et un commit.
 - Partage : l'état complet est encodé dans l'URL.
 
 ### Étape 6 — Suivi de mes parties
-- Après une partie : victoire/défaite, build réellement joué et compo adverse, stockés dans le `localStorage`, avec export/import JSON.
-- Ces données alimentent l'ajustement du moteur (point 6 du moteur).
+- **Fait.** Après une partie : victoire/défaite, style, build, pouvoirs et compos, stockés dans le `localStorage` (`src/history/` pour la logique, `src/ui/components/Journal.tsx`), avec export/import JSON.
+- Ces données alimentent le moteur (point 7) : le winrate de chaque style du héros, lissé comme si 10 parties à 50 % précédaient, multiplie le score du style (de 0,9 à 1,1, `TUNING.personal`).
 
 ### Étape 7 — Généralisation
 - Profils et styles de tous les héros, avec des profils de base générés puis ajustés.
@@ -114,4 +114,5 @@ Chaque étape se termine par quelque chose de vérifiable et un commit.
 ## Points ouverts
 
 - Les valeurs de `rules.json` sont à confirmer en jeu.
-- Icônes : le CDN d'images du wiki (static.wikia.nocookie.net) refuse les requêtes venant d'autres sites (protection Cloudflare). L'interface affiche un badge (rareté + catégorie) ; les URL des icônes restent dans les données si on trouve un moyen propre de les récupérer.
+- Icônes : le CDN d'images de Fandom refuse les requêtes venant d'autres sites (Cloudflare). `npm run data:update` télécharge donc les icônes (vignettes 72 px) depuis le wiki Overwatch de weirdgloop.org, qui sert le même contenu CC BY-SA, dans `public/icons/`. Il manque 5 icônes de Mercy, que le wiki n'a pas : l'interface y met un badge (rareté + catégorie).
+- Composition d'équipe : 1 tank, 2 dégâts, 2 soutiens (wiki, Role Queue). Les sélecteurs d'adversaires et d'alliés désactivent un rôle complet.

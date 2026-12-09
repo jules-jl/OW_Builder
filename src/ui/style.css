@@ -329,6 +329,7 @@ summary {
   border-radius: 6px;
   background: var(--panel-2);
   object-fit: contain;
+  border: 2px solid transparent;
 }
 .badge {
   display: inline-flex;
@@ -352,6 +353,15 @@ summary {
   color: #e0b3ff;
   border-color: #8b4fc1;
   background: #2e2040;
+}
+img.icon.common {
+  border-color: #5f8a52;
+}
+img.icon.rare {
+  border-color: #3f74b8;
+}
+img.icon.epic {
+  border-color: #8b4fc1;
 }
 .cost {
   color: var(--accent);
@@ -386,4 +396,48 @@ summary {
   margin-top: 2rem;
   font-size: 0.85em;
   color: var(--muted);
+}
+
+.journal {
+  margin-top: 2rem;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem;
+}
+.journal h2 {
+  margin-top: 0;
+}
+.journal .record {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 0.75rem 0;
+}
+.tallies,
+.matches {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0;
+}
+.tallies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+}
+.matches li {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  padding: 0.2rem 0;
+}
+.matches li span:nth-child(2) {
+  flex: 1;
+}
+.matches li.win .tag {
+  color: #b8e0a8;
+}
+.matches li.loss .tag {
+  color: #f0a8a8;
 }

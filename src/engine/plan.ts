@@ -4,6 +4,7 @@ import { TUNING } from "./constants";
 import { computeNeeds, type EnemyPowers } from "./context";
 import { type GameData, type Indexed, indexData } from "./data";
 import { getMode, type ModeId, roundCompletionCash } from "./modes";
+import { type PersonalResults, personalFactor } from "./personal";
 import { choosePowers } from "./powers";
 import { roundProbabilities, type Score } from "./probability";
 import { type Fit, matchupFit, styledProfile } from "./style";
@@ -20,6 +21,8 @@ export interface PlanInput {
   /** Force a style of the hero's profile instead of picking the best one. */
   style?: string;
   mode: ModeId;
+  /** Results of the user's own games with this hero, by style id; nudges the style choice. */
+  personal?: PersonalResults;
   /** Match in progress: the round about to start (in the Armory), cash, items and powers held, score. */
   state?: { round: number; cash: number; items: string[]; powers: string[]; score?: Score };
   /** Chance to win each round; 0.5 by default. */
@@ -58,7 +61,9 @@ export interface StyleSummary {
   expectedValue: number;
   /** How the style fares against this enemy team. */
   fit: Fit;
-  /** expectedValue × fit factor: how styles are compared. */
+  /** Multiplier from the user's own results with this style (1 without any). */
+  personal: number;
+  /** expectedValue × fit factor × personal: how styles are compared. */
   score: number;
 }
 
@@ -116,15 +121,18 @@ export function planMatch(gameData: GameData | Indexed, input: PlanInput): Plan 
   const planned = styles.map((style) => {
     const plan = planStyle(data, input, style);
     const fit = matchupFit(data, style, input.enemies, input.enemyPowers);
+    const personal = style ? personalFactor(input.personal?.[style.id]) : 1;
+    const score = plan.expectedValue * fit.factor * personal;
     const summary: StyleSummary | null = style && {
       id: style.id,
       name: style.name,
       description: style.description,
       expectedValue: plan.expectedValue,
       fit,
-      score: plan.expectedValue * fit.factor,
+      personal,
+      score,
     };
-    return { plan, summary, score: plan.expectedValue * fit.factor };
+    return { plan, summary, score };
   });
   planned.sort((a, b) => b.score - a.score);
   const best = planned[0]!;

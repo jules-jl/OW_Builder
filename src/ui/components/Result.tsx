@@ -14,14 +14,13 @@ const CATEGORY: Record<Item["category"], [string, string]> = {
 };
 const RARITY: Record<Item["rarity"], string> = { common: "commun", rare: "rare", epic: "épique" };
 
-/**
- * Badge in place of the wiki icon: the wiki's image CDN refuses requests from
- * other sites (Cloudflare), so icons are drawn from the item's own data.
- */
+/** Wiki icon (downloaded to /icons); items without one get a badge: rarity colour, category letter. */
 function Badge({ item }: { item: Item }) {
   const [letter, category] = CATEGORY[item.category];
+  const title = `${category}, ${RARITY[item.rarity]}`;
+  if (item.image) return <img class={`icon ${item.rarity}`} src={item.image} alt="" title={title} loading="lazy" />;
   return (
-    <span class={`icon badge ${item.rarity}`} title={`${category}, ${RARITY[item.rarity]}`}>
+    <span class={`icon badge ${item.rarity}`} title={title}>
       {letter}
     </span>
   );
@@ -40,7 +39,7 @@ function Styles({ data, plan, forced, onForce }: { data: Indexed; plan: Plan; fo
       <div class="style-head">
         <strong>{s.name}</strong>
         <span class="score">
-          {Math.round(s.score)} <small>(valeur {Math.round(s.expectedValue)} × matchup {s.fit.factor.toFixed(2)})</small>
+          {Math.round(s.score)} <small>(valeur {Math.round(s.expectedValue)} × matchup {s.fit.factor.toFixed(2)}{s.personal !== 1 ? ` × tes parties ${s.personal.toFixed(2)}` : ""})</small>
         </span>
       </div>
       <ul class="matchups">
@@ -94,6 +93,7 @@ function Round({ data, round }: { data: Indexed; round: RoundPlan }) {
       {power && round.power && (
         <div class="power">
           <span class="tag">Pouvoir</span>
+          {power.image && <img class="icon" src={power.image} alt="" loading="lazy" />}
           <div>
             <strong>{power.name}</strong>
             <p class="desc">{power.description}</p>

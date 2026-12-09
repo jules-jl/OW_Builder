@@ -33,6 +33,11 @@ export const TUNING = {
   powerCounterPoints: 1,
   /** A style's matchup multiplier stays within this range. */
   fitRange: [0.7, 1.3],
+  /**
+   * Personal results: a style's win rate is smoothed as if `priorGames` games at 50% came first,
+   * and the style's score is multiplied by 1 + (rate - 0.5) × gain, within `range`.
+   */
+  personal: { priorGames: 10, gain: 0.5, range: [0.9, 1.1] },
   /** Chance to win each round when nothing else is known. */
   roundWinChance: 0.5,
   /** Plans kept at each round of the beam search. */

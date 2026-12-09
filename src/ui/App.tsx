@@ -1,9 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { type Indexed, indexData } from "../engine/data";
 import type { Plan } from "../engine/plan";
+import { styleResults } from "../history/records";
 import { Form } from "./components/Form";
+import { Journal } from "./components/Journal";
 import { Result } from "./components/Result";
 import { type DataMeta, loadGameData } from "./data";
+import { loadRecords, saveRecords } from "./journal-store";
 import { Planner } from "./planner";
 import { type AppState, decodeState, encodeState, type KnownIds, toPlanInput } from "./state";
 
@@ -44,12 +47,22 @@ function Builder({ data, meta, planner }: Loaded) {
   });
   const [outcome, setOutcome] = useState<Outcome>({ kind: "idle", message: "" });
   const [busy, setBusy] = useState(false);
+  const [records, setRecords] = useState(loadRecords);
+  const [storageFailed, setStorageFailed] = useState(false);
   const [copied, setCopied] = useState(false);
   const timer = useRef<number | undefined>(undefined);
 
   const update = (patch: Partial<AppState>) => setState((s) => ({ ...s, ...patch }));
   const mode = data.rules.modes[state.mode];
   const check = useMemo(() => toPlanInput(state, mode), [state, mode]);
+
+  useEffect(() => {
+    setStorageFailed(!saveRecords(records));
+  }, [records]);
+
+  // Results with this hero's styles nudge the style choice; the key keeps the effect below from re-running for other heroes.
+  const personal = useMemo(() => (state.hero ? styleResults(records, state.hero) : {}), [records, state.hero]);
+  const personalKey = JSON.stringify(personal);
 
   // The URL always holds the current state, ready to share.
   useEffect(() => {
@@ -65,13 +78,13 @@ function Builder({ data, meta, planner }: Loaded) {
     }
     setBusy(true);
     timer.current = window.setTimeout(() => {
-      planner.plan(check.input).then((response) => {
+      planner.plan({ ...check.input, personal }).then((response) => {
         if (!response) return; // a newer request is on its way
         setBusy(false);
         setOutcome(response.ok ? { kind: "plan", plan: response.plan } : { kind: "error", message: response.error });
       });
     }, DEBOUNCE_MS);
-  }, [check, planner]);
+  }, [check, planner, personalKey]);
 
   const share = async () => {
     await navigator.clipboard.writeText(location.href);
@@ -114,6 +127,15 @@ function Builder({ data, meta, planner }: Loaded) {
           )}
         </section>
       </div>
+
+      <Journal
+        data={data}
+        state={state}
+        plan={outcome.kind === "plan" && !busy ? outcome.plan : null}
+        records={records}
+        setRecords={setRecords}
+        storageFailed={storageFailed}
+      />
 
       <footer class="credits">
         <p>
