@@ -1,6 +1,6 @@
 {
   "hero": "mei",
-  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
   "reviewed": false,
   "stats": {
     "weaponPower": 0.52,
@@ -59,8 +59,15 @@
         "mei-deep-chills",
         "mei-coulder"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Mei/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "dive": 0.025,
+        "melee": 0.02,
+        "mobile": 0.01,
+        "barrier": -0.01,
+        "flying": -0.025,
+        "longRange": -0.02
+      },
+      "sources": "Build d'exemple Blizzard (wiki Mei/Stadium). Matchups : estimations (jet givrant long : gèle le contact et la mobilité, rien contre les volants), voir data/style-matchups.json."
     },
     {
       "id": "chilling-climatologist",
@@ -83,8 +90,16 @@
         "mei-iceberg",
         "mei-frost-nova"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Mei/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "dive": 0.015,
+        "melee": 0.015,
+        "barrier": 0.01,
+        "deployables": 0.01,
+        "healer": 0.005,
+        "flying": -0.015,
+        "longRange": -0.015
+      },
+      "sources": "Build d'exemple Blizzard (wiki Mei/Stadium). Matchups : estimations (Blizzard et Cryo-Freeze de capacité : zone de contrôle, sans portée), voir data/style-matchups.json."
     },
     {
       "id": "walled-off",
@@ -107,8 +122,14 @@
         "mei-iceberg",
         "mei-twice-as-ice"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Mei/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "dive": 0.02,
+        "melee": 0.015,
+        "barrier": 0.015,
+        "longRange": 0.01,
+        "flying": -0.02
+      },
+      "sources": "Build d'exemple Blizzard (wiki Mei/Stadium). Matchups : estimations (murs qui isolent : coupe l'équipe adverse, aucun appui contre les volants), voir data/style-matchups.json."
     }
   ]
 }

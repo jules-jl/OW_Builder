@@ -1,6 +1,6 @@
 {
   "hero": "jetpack-cat",
-  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
   "reviewed": false,
   "stats": {
     "weaponPower": 0.52,

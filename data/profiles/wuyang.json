@@ -1,6 +1,6 @@
 {
   "hero": "wuyang",
-  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
   "reviewed": false,
   "stats": {
     "weaponPower": 0.52,
@@ -53,8 +53,16 @@
         "wuyang-ripple-sense",
         "wuyang-current-confluence"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Wuyang/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "healer": 0.01,
+        "flying": 0.005,
+        "longRange": 0.005,
+        "dive": -0.02,
+        "melee": -0.015,
+        "burst": -0.015,
+        "barrier": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Wuyang/Stadium). Matchups : estimations (tir principal d'arme : pression sur les soigneurs, fragile au contact), voir data/style-matchups.json."
     },
     {
       "id": "guardian-of-the-tides",
@@ -71,8 +79,15 @@
         "wuyang-ebb-and-flow",
         "wuyang-tidal-save"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Wuyang/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "burst": 0.02,
+        "dive": 0.01,
+        "cc": 0.01,
+        "mobile": 0.005,
+        "longRange": -0.01,
+        "flying": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Wuyang/Stadium). Matchups : estimations (vagues de soin : annule le burst, aucune portée), voir data/style-matchups.json."
     },
     {
       "id": "water-bending-master",
@@ -89,8 +104,16 @@
         "wuyang-undertow",
         "wuyang-current-confluence"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Wuyang/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "longRange": 0.015,
+        "healer": 0.01,
+        "flying": 0.005,
+        "barrier": 0.005,
+        "dive": -0.015,
+        "melee": -0.015,
+        "burst": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Wuyang/Stadium). Matchups : estimations (orbes d'eau de poke : appui à distance), voir data/style-matchups.json."
     }
   ]
 }

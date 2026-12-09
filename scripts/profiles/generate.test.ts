@@ -90,6 +90,15 @@ describe("generateProfile", () => {
     expect(generateProfile(hero({ exampleBuilds: [build] }), "damage", [], new Set(["h-new"])).styles[0]!.powers).toEqual(["h-new"]);
   });
 
+  it("applies the matchups written for a style and says where they come from", () => {
+    const build = { name: "A", description: "", powers: [], early: [], late: [], flex: [] };
+    const written = { sources: "", styles: { h: { a: { matchups: { flying: -0.02 }, why: "pas d'arme à distance" } } } };
+    const [style, other] = generateProfile(hero({ exampleBuilds: [build, { ...build, name: "B" }] }), "damage", [], undefined, written).styles;
+    expect(style!.matchups).toEqual({ flying: -0.02 });
+    expect(style!.sources).toContain("pas d'arme à distance");
+    expect(other!.matchups).toEqual({});
+  });
+
   it("is marked as not reviewed and has one style per example build", () => {
     const p = generateProfile(hero({ exampleBuilds: [{ name: "A", description: "", powers: [], early: [], late: [], flex: [] }] }), "support", []);
     expect(p.reviewed).toBe(false);

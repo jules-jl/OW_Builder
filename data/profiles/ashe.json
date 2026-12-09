@@ -1,6 +1,6 @@
 {
   "hero": "ashe",
-  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
   "reviewed": false,
   "stats": {
     "weaponPower": 0.52,
@@ -59,8 +59,16 @@
         "ashe-stacked-sticks",
         "ashe-my-business-my-rules"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Ashe/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "barrier": 0.02,
+        "healer": 0.01,
+        "selfSustain": 0.01,
+        "deployables": 0.01,
+        "flying": -0.01,
+        "dive": -0.01,
+        "mobile": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Ashe/Stadium). Matchups : estimations (dynamites qui brûlent autour des boucliers, lent contre les cibles mobiles), voir data/style-matchups.json."
     },
     {
       "id": "full-bore",
@@ -83,8 +91,14 @@
         "ashe-double-barreled",
         "ashe-reload-therapy"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Ashe/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "longRange": 0.015,
+        "flying": 0.015,
+        "barrier": -0.02,
+        "dive": -0.015,
+        "melee": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Ashe/Stadium). Matchups : estimations (Viper à puissance d'arme : tir précis à distance et sur les volants, bloqué par les barrières), voir data/style-matchups.json."
     },
     {
       "id": "b-o-b-operator",
@@ -107,8 +121,15 @@
         "ashe-out-with-a-bang",
         "ashe-my-business-my-rules"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Ashe/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "barrier": 0.015,
+        "deployables": 0.01,
+        "dive": 0.01,
+        "melee": 0.01,
+        "flying": -0.015,
+        "longRange": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Ashe/Stadium). Matchups : estimations (B.O.B. repousse et occupe le contact, peu utile contre les volants), voir data/style-matchups.json."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "hero": "winston",
-  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
   "reviewed": false,
   "stats": {
     "weaponPower": 0.53,
@@ -59,8 +59,15 @@
         "winston-pocket-projector",
         "winston-tesla-field"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Winston/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "flying": 0.015,
+        "melee": 0.01,
+        "dive": 0.01,
+        "deployables": 0.01,
+        "longRange": -0.02,
+        "burst": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Winston/Stadium). Matchups : estimations (Tesla d'arme : verrouille le contact et les volants), voir data/style-matchups.json."
     },
     {
       "id": "gorilla-punch",
@@ -83,8 +90,14 @@
         "winston-moon-landing",
         "winston-lucheng-launchers"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Winston/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "longRange": 0.015,
+        "barrier": 0.015,
+        "burst": 0.005,
+        "flying": -0.015,
+        "cc": -0.015
+      },
+      "sources": "Build d'exemple Blizzard (wiki Winston/Stadium). Matchups : estimations (Jump Pack de capacité : saute sur la ligne arrière, mal contre le contrôle), voir data/style-matchups.json."
     },
     {
       "id": "arc-surge",
@@ -107,8 +120,16 @@
         "winston-circuit-breaker",
         "winston-primal-punch"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Winston/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "flying": 0.015,
+        "healer": 0.01,
+        "deployables": 0.005,
+        "melee": -0.005,
+        "dive": -0.015,
+        "burst": -0.01,
+        "barrier": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Winston/Stadium). Matchups : estimations (Tesla de poke : appui à distance, bloqué par les barrières), voir data/style-matchups.json."
     }
   ]
 }

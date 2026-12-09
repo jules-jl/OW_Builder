@@ -1,6 +1,6 @@
 {
   "hero": "moira",
-  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
   "reviewed": false,
   "stats": {
     "weaponPower": 0.52,
@@ -60,8 +60,16 @@
         "moira-orbsplosion",
         "moira-multiball"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Moira/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "barrier": 0.015,
+        "deployables": 0.01,
+        "longRange": 0.01,
+        "dive": -0.01,
+        "melee": -0.005,
+        "flying": -0.005,
+        "cc": -0.015
+      },
+      "sources": "Build d'exemple Blizzard (wiki Moira/Stadium). Matchups : estimations (Orbes de capacité : zone derrière les barrières, mal contre les debuffs), voir data/style-matchups.json."
     },
     {
       "id": "witch-of-pain",
@@ -84,8 +92,16 @@
         "moira-ethereal-excision",
         "moira-chain-grasp"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Moira/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "dive": 0.02,
+        "melee": 0.015,
+        "healer": 0.015,
+        "barrier": -0.015,
+        "flying": -0.015,
+        "longRange": -0.015,
+        "cc": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Moira/Stadium). Matchups : estimations (rayon et Fade d'arme : poursuit les cibles proches, bloqué par les barrières), voir data/style-matchups.json."
     },
     {
       "id": "hybrid-infusor",
@@ -108,8 +124,14 @@
         "moira-destruction-s-divide",
         "moira-ethereal-excision"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Moira/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "dive": 0.015,
+        "burst": 0.01,
+        "melee": 0.01,
+        "flying": -0.01,
+        "longRange": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Moira/Stadium). Matchups : estimations (hybride avec Fade : bon de près, sans portée), voir data/style-matchups.json."
     }
   ]
 }

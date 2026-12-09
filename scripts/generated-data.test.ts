@@ -5,7 +5,8 @@ import powersJson from "../public/data/powers.json";
 import profilesJson from "../public/data/profiles.json";
 import rulesJson from "../public/data/rules.json";
 import tagsJson from "../public/data/tags.json";
-import { HeroesFile, ItemsFile, PowersFile, ProfilesFile, Rules, TagsFile } from "../src/data/schema";
+import styleMatchupsJson from "../data/style-matchups.json";
+import { HeroesFile, StyleMatchupsFile, ItemsFile, PowersFile, ProfilesFile, Rules, TagsFile } from "../src/data/schema";
 
 /** Checks on the committed output of `npm run data:update`. */
 describe("public/data", () => {
@@ -32,6 +33,23 @@ describe("public/data", () => {
       expect(p, hero.id).toBeDefined();
       expect(p!.stats.health, hero.id).toBeGreaterThan(0);
       expect(Object.values(p!.abilities).reduce((a, b) => a + b, 0), hero.id).toBeCloseTo(1, 0);
+    }
+  });
+
+  it("has matchups for every style of the generated profiles, and none for a style that no longer exists", () => {
+    const profiles = ProfilesFile.parse(profilesJson);
+    const written = StyleMatchupsFile.parse(styleMatchupsJson).styles;
+    for (const [hero, styles] of Object.entries(written)) {
+      for (const [id, entry] of Object.entries(styles)) {
+        const style = profiles[hero]?.styles.find((s) => s.id === id);
+        expect(style, `${hero}/${id} is not a style`).toBeDefined();
+        expect(style!.matchups, `${hero}/${id}`).toEqual(entry.matchups);
+        for (const v of Object.values(entry.matchups)) expect(Math.abs(v!), `${hero}/${id}`).toBeLessThanOrEqual(0.03);
+      }
+    }
+    for (const p of Object.values(profiles)) {
+      if (p.reviewed !== false) continue;
+      for (const style of p.styles) expect(Object.keys(style.matchups).length, `${p.hero}/${style.id}`).toBeGreaterThan(0);
     }
   });
 

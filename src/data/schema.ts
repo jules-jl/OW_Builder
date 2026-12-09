@@ -264,3 +264,11 @@ export const MatchupsFile = z.record(z.string(), z.record(z.string(), z.number()
 
 export type MatchupsSource = z.infer<typeof MatchupsSource>;
 export type Matchups = z.infer<typeof MatchupsFile>;
+
+/** data/style-matchups.json: matchups of the styles npm run profiles:generate writes, kept apart so regenerating does not lose them. */
+export const StyleMatchupsFile = z.object({
+  sources: z.string(),
+  /** hero id → style id → matchups, with a short reason. */
+  styles: z.record(z.string(), z.record(z.string(), z.object({ matchups: z.partialRecord(HeroTag, z.number()), why: z.string() }))),
+});
+export type StyleMatchupsFile = z.infer<typeof StyleMatchupsFile>;

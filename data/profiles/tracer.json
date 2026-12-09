@@ -1,6 +1,6 @@
 {
   "hero": "tracer",
-  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
   "reviewed": false,
   "stats": {
     "weaponPower": 0.53,
@@ -52,8 +52,15 @@
         "tracer-quantum-clip",
         "tracer-temportal"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Tracer/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "healer": 0.015,
+        "armor": -0.02,
+        "barrier": -0.02,
+        "dive": -0.015,
+        "melee": -0.015,
+        "deployables": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Tracer/Stadium). Matchups : estimations (pistolets à puissance d'arme : tue les soigneurs, faible contre armure et boucliers), voir data/style-matchups.json."
     },
     {
       "id": "back-to-the-past",
@@ -70,8 +77,14 @@
         "tracer-bullet-time",
         "tracer-auto-recall"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Tracer/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "burst": 0.02,
+        "cc": 0.01,
+        "melee": 0.005,
+        "armor": -0.01,
+        "longRange": -0.005
+      },
+      "sources": "Build d'exemple Blizzard (wiki Tracer/Stadium). Matchups : estimations (Recall qui soigne : survit au burst, peu de dégâts), voir data/style-matchups.json."
     },
     {
       "id": "bomb-s-tickin",
@@ -88,8 +101,15 @@
         "tracer-auto-recall",
         "tracer-flash-fist"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Tracer/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "barrier": 0.015,
+        "deployables": 0.01,
+        "armor": 0.01,
+        "melee": 0.005,
+        "dive": -0.005,
+        "longRange": -0.005
+      },
+      "sources": "Build d'exemple Blizzard (wiki Tracer/Stadium). Matchups : estimations (Pulse Bomb de capacité : dégâts fixes contre armure et barrières), voir data/style-matchups.json."
     }
   ]
 }

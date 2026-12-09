@@ -1,6 +1,6 @@
 {
   "hero": "freja",
-  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
   "reviewed": false,
   "stats": {
     "weaponPower": 0.52,
@@ -59,8 +59,16 @@
         "freja-mighty-gust",
         "freja-redux"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Freja/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "dive": 0.02,
+        "melee": 0.015,
+        "barrier": 0.015,
+        "armor": 0.01,
+        "mobile": 0.01,
+        "flying": 0.01,
+        "longRange": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Freja/Stadium). Matchups : estimations (Updraft de zone : repousse le plongeon, dégâts de capacité contre l'armure), voir data/style-matchups.json."
     },
     {
       "id": "hired-assassin",
@@ -83,8 +91,16 @@
         "freja-thread-the-needle",
         "freja-cyclone"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Freja/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "longRange": 0.015,
+        "flying": 0.015,
+        "healer": 0.01,
+        "armor": -0.015,
+        "dive": -0.015,
+        "melee": -0.015,
+        "barrier": -0.02
+      },
+      "sources": "Build d'exemple Blizzard (wiki Freja/Stadium). Matchups : estimations (combos à l'arbalète : tue les cibles isolées, bloquée par les barrières), voir data/style-matchups.json."
     },
     {
       "id": "n-rkampsexpert",
@@ -107,8 +123,15 @@
         "freja-volley-a-deux",
         "freja-seekerpoint"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Freja/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "melee": 0.01,
+        "dive": 0.005,
+        "armor": -0.01,
+        "burst": -0.015,
+        "longRange": -0.02,
+        "flying": -0.02
+      },
+      "sources": "Build d'exemple Blizzard (wiki Freja/Stadium). Matchups : estimations (Quick Dash au contact : bon sur les cibles proches, perd à distance), voir data/style-matchups.json."
     }
   ]
 }

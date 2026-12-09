@@ -1,0 +1,1044 @@
+{
+ "sources": "Estimations : kit du héros et description du build d'exemple Blizzard (wiki), en cohérence avec les ratings héros contre héros de Counterwatch (data/matchups.json). Ce sont des écarts entre styles d'un même héros (le matchup global du héros passe par matchups.json) : à confronter à tes parties. Valeur = changement d'efficacité par niveau du tag adverse (0,02 = 2 %).",
+ "styles": {
+  "ana": {
+   "battlefield-medic": {
+    "matchups": {
+     "healer": 0.015,
+     "selfSustain": 0.01,
+     "dive": 0.015,
+     "mobile": 0.005,
+     "longRange": -0.015
+    },
+    "why": "grenade anti-soin et sommeil : punit les soigneurs et défend contre le plongeon, mais peu de portée"
+   },
+   "no-scopes-no-problem": {
+    "matchups": {
+     "dive": 0.01,
+     "melee": 0.01,
+     "longRange": -0.02,
+     "barrier": -0.01,
+     "mobile": -0.005
+    },
+    "why": "tir sans lunette au milieu de l'équipe : bon de près, faible à distance"
+   },
+   "veteran-sniper": {
+    "matchups": {
+     "longRange": 0.015,
+     "healer": 0.01,
+     "flying": 0.01,
+     "dive": -0.02,
+     "melee": -0.02,
+     "mobile": -0.01
+    },
+    "why": "tir à la lunette depuis l'arrière : cueille les cibles, vulnérable aux assauts"
+   }
+  },
+  "ashe": {
+   "hot-dynamite": {
+    "matchups": {
+     "barrier": 0.02,
+     "healer": 0.01,
+     "selfSustain": 0.01,
+     "deployables": 0.01,
+     "flying": -0.01,
+     "dive": -0.01,
+     "mobile": -0.01
+    },
+    "why": "dynamites qui brûlent autour des boucliers, lent contre les cibles mobiles"
+   },
+   "full-bore": {
+    "matchups": {
+     "longRange": 0.015,
+     "flying": 0.015,
+     "barrier": -0.02,
+     "dive": -0.015,
+     "melee": -0.01
+    },
+    "why": "Viper à puissance d'arme : tir précis à distance et sur les volants, bloqué par les barrières"
+   },
+   "b-o-b-operator": {
+    "matchups": {
+     "barrier": 0.015,
+     "deployables": 0.01,
+     "dive": 0.01,
+     "melee": 0.01,
+     "flying": -0.015,
+     "longRange": -0.01
+    },
+    "why": "B.O.B. repousse et occupe le contact, peu utile contre les volants"
+   }
+  },
+  "brigitte": {
+   "crusader-of-retribution": {
+    "matchups": {
+     "melee": 0.015,
+     "burst": 0.005,
+     "flying": -0.02,
+     "longRange": -0.02
+    },
+    "why": "flail à puissance d'arme : tient la mêlée, impuissante contre les volants et le poke"
+   },
+   "lash-and-bash": {
+    "matchups": {
+     "flying": 0.01,
+     "longRange": 0.01,
+     "cc": 0.01,
+     "dive": -0.01,
+     "melee": -0.005
+    },
+    "why": "Whip Shot à puissance de capacité : atteint les cibles distantes, moins bon au contact"
+   },
+   "first-responder": {
+    "matchups": {
+     "burst": 0.02,
+     "dive": 0.01,
+     "cc": -0.015,
+     "flying": -0.01,
+     "longRange": -0.01
+    },
+    "why": "Repair Packs sur toute l'équipe : encaisse le burst, mal contre les debuffs"
+   }
+  },
+  "cassidy": {
+   "vigilante-gunslinger": {
+    "matchups": {
+     "longRange": 0.01,
+     "flying": 0.015,
+     "melee": 0.01,
+     "barrier": -0.015,
+     "burst": -0.01
+    },
+    "why": "duel au revolver : bon contre les volants et à distance moyenne"
+   },
+   "what-time-is-it": {
+    "matchups": {
+     "dive": 0.025,
+     "melee": 0.02,
+     "mobile": 0.01,
+     "burst": 0.01,
+     "flying": -0.02,
+     "longRange": -0.015,
+     "cc": -0.01
+    },
+    "why": "Flashbang et Deadeye : stoppe le plongeon, faible face aux volants et aux tireurs"
+   },
+   "bullet-train": {
+    "matchups": {
+     "melee": 0.02,
+     "dive": 0.02,
+     "armor": -0.01,
+     "flying": -0.015,
+     "longRange": -0.025,
+     "barrier": -0.02
+    },
+    "why": "Fan the Hammer à puissance d'arme : dissuade le corps à corps, aucune portée"
+   }
+  },
+  "d-va": {
+   "tokki-rush": {
+    "matchups": {
+     "longRange": 0.015,
+     "mobile": 0.005,
+     "barrier": -0.015,
+     "melee": -0.01,
+     "burst": -0.01
+    },
+    "why": "Tokki qui fond sur la cible : ferme la distance, bloquée par les barrières"
+   },
+   "ballistics-expert": {
+    "matchups": {
+     "flying": 0.015,
+     "barrier": 0.015,
+     "longRange": 0.01,
+     "deployables": 0.01,
+     "healer": 0.01,
+     "dive": -0.02,
+     "melee": -0.015
+    },
+    "why": "missiles à puissance de capacité : harcèle de loin, vulnérable au plongeon"
+   },
+   "protector-pilot": {
+    "matchups": {
+     "burst": 0.02,
+     "longRange": 0.02,
+     "flying": 0.015,
+     "dive": -0.01,
+     "melee": -0.01,
+     "deployables": -0.01
+    },
+    "why": "Defense Matrix renforcée : annule les projectiles et le burst (Freja, Pharah)"
+   }
+  },
+  "doomfist": {
+   "big-slam-alert": {
+    "matchups": {
+     "flying": 0.02,
+     "barrier": 0.015,
+     "longRange": 0.01,
+     "dive": -0.01,
+     "cc": -0.015
+    },
+    "why": "Seismic Slam à puissance de capacité : bondit par-dessus les barrières, télégraphié donc vulnérable au contrôle"
+   },
+   "many-punch-man": {
+    "matchups": {
+     "longRange": 0.02,
+     "dive": 0.01,
+     "mobile": 0.01,
+     "healer": 0.01,
+     "flying": -0.02,
+     "barrier": -0.02,
+     "cc": -0.015
+    },
+    "why": "enchaînement de coups : traque les cibles à distance, bloqué par les barrières"
+   },
+   "hopefist": {
+    "matchups": {
+     "burst": 0.02,
+     "melee": 0.01,
+     "longRange": -0.01,
+     "flying": -0.01,
+     "selfSustain": -0.01
+    },
+    "why": "soutien en overhealth : tient le burst, peu de pression"
+   }
+  },
+  "freja": {
+   "stormbringer": {
+    "matchups": {
+     "dive": 0.02,
+     "melee": 0.015,
+     "barrier": 0.015,
+     "armor": 0.01,
+     "mobile": 0.01,
+     "flying": 0.01,
+     "longRange": -0.01
+    },
+    "why": "Updraft de zone : repousse le plongeon, dégâts de capacité contre l'armure"
+   },
+   "hired-assassin": {
+    "matchups": {
+     "longRange": 0.015,
+     "flying": 0.015,
+     "healer": 0.01,
+     "armor": -0.015,
+     "dive": -0.015,
+     "melee": -0.015,
+     "barrier": -0.02
+    },
+    "why": "combos à l'arbalète : tue les cibles isolées, bloquée par les barrières"
+   },
+   "n-rkampsexpert": {
+    "matchups": {
+     "melee": 0.01,
+     "dive": 0.005,
+     "armor": -0.01,
+     "burst": -0.015,
+     "longRange": -0.02,
+     "flying": -0.02
+    },
+    "why": "Quick Dash au contact : bon sur les cibles proches, perd à distance"
+   }
+  },
+  "genji": {
+   "dashing-ninja": {
+    "matchups": {
+     "barrier": 0.02,
+     "deployables": 0.01,
+     "melee": -0.015,
+     "dive": -0.01,
+     "cc": -0.02
+    },
+    "why": "Swift Strike à puissance de capacité : traverse les barrières, fragile face au contrôle"
+   },
+   "the-blade": {
+    "matchups": {
+     "longRange": 0.015,
+     "melee": 0.01,
+     "flying": -0.01,
+     "dive": -0.01,
+     "cc": -0.02
+    },
+    "why": "Dragonblade : poursuit à distance, un contrôle interrompt l'ultime"
+   },
+   "shurikenjutsu": {
+    "matchups": {
+     "flying": 0.015,
+     "longRange": 0.01,
+     "barrier": -0.025,
+     "armor": -0.015,
+     "dive": -0.015,
+     "melee": -0.01
+    },
+    "why": "cadence de shurikens : bon contre les volants, mauvais contre barrières et armure"
+   }
+  },
+  "hazard": {
+   "double-fire": {
+    "matchups": {
+     "longRange": 0.015,
+     "healer": 0.005,
+     "barrier": -0.02,
+     "armor": -0.01,
+     "melee": -0.01,
+     "flying": -0.01
+    },
+    "why": "Bonespur à puissance d'arme, mobile : atteint les cibles loin, bloqué par les boucliers"
+   },
+   "wall-of-pain": {
+    "matchups": {
+     "dive": 0.025,
+     "melee": 0.02,
+     "barrier": 0.015,
+     "deployables": 0.01,
+     "longRange": -0.015,
+     "flying": -0.015
+    },
+    "why": "murs et zone : coupe le plongeon et le corps à corps, sans portée"
+   },
+   "needle-business": {
+    "matchups": {
+     "melee": 0.025,
+     "dive": 0.02,
+     "barrier": 0.005,
+     "longRange": -0.025,
+     "flying": -0.025
+    },
+    "why": "épines au contact : punit tout ce qui approche, rien contre ce qui reste loin"
+   }
+  },
+  "junker-queen": {
+   "wasteland-berserker": {
+    "matchups": {
+     "longRange": 0.01,
+     "barrier": 0.01,
+     "dive": -0.005,
+     "flying": -0.02,
+     "cc": -0.015
+    },
+    "why": "Carnage à puissance de capacité : saute sur la ligne arrière, mal contre contrôle et volants"
+   },
+   "shrapnel-shotgunner": {
+    "matchups": {
+     "melee": 0.02,
+     "dive": 0.015,
+     "barrier": -0.01,
+     "armor": -0.01,
+     "longRange": -0.025,
+     "flying": -0.025
+    },
+    "why": "shotgun à puissance d'arme : domine de près, aucune réponse à distance"
+   },
+   "throw-and-pull": {
+    "matchups": {
+     "longRange": 0.02,
+     "mobile": 0.01,
+     "dive": 0.015,
+     "healer": 0.01,
+     "barrier": -0.01,
+     "cc": -0.015
+    },
+    "why": "couteau qui attire : sort les cibles de leur équipe, bloqué par les barrières"
+   }
+  },
+  "juno": {
+   "surgical-astronaut": {
+    "matchups": {
+     "longRange": 0.01,
+     "flying": 0.01,
+     "dive": -0.015,
+     "melee": -0.015,
+     "burst": -0.01
+    },
+    "why": "tirs précis et anneaux : bon à distance et en l'air, fragile au contact"
+   },
+   "pulsars-inbound": {
+    "matchups": {
+     "barrier": 0.02,
+     "deployables": 0.015,
+     "longRange": 0.015,
+     "flying": 0.01,
+     "dive": -0.02,
+     "melee": -0.01,
+     "cc": -0.01
+    },
+    "why": "torpilles à puissance de capacité : harcèlent derrière les barrières, sans défense au contact"
+   },
+   "agressive-gliding": {
+    "matchups": {
+     "mobile": 0.01,
+     "flying": 0.015,
+     "melee": 0.005,
+     "longRange": -0.02,
+     "burst": -0.015,
+     "cc": -0.01
+    },
+    "why": "glisse agressive : bon contre la mobilité, fragile face au burst à distance"
+   }
+  },
+  "kiriko": {
+   "fox-power": {
+    "matchups": {
+     "cc": 0.015,
+     "burst": 0.01,
+     "dive": 0.01,
+     "flying": -0.005,
+     "longRange": -0.005
+    },
+    "why": "capacités et ultime renforcés : Suzu purge les debuffs, protège du burst"
+   },
+   "shrine-maiden": {
+    "matchups": {
+     "burst": 0.015,
+     "melee": 0.005,
+     "cc": 0.005,
+     "longRange": -0.01,
+     "dive": -0.01
+    },
+    "why": "Ofuda renforcés : tient les équipes sous le burst, peu de menace"
+   },
+   "kanezaka-kunoichi": {
+    "matchups": {
+     "longRange": 0.015,
+     "flying": 0.015,
+     "healer": 0.01,
+     "armor": -0.01,
+     "dive": -0.02,
+     "melee": -0.015,
+     "burst": -0.01
+    },
+    "why": "kunai explosifs : élimine à distance, sans soin ni défense de près"
+   }
+  },
+  "lucio": {
+   "super-booper": {
+    "matchups": {
+     "dive": 0.015,
+     "melee": 0.02,
+     "flying": -0.015,
+     "longRange": -0.02,
+     "cc": -0.01,
+     "deployables": -0.005
+    },
+    "why": "Soundwave de capacité : repousse le contact, aucune portée"
+   },
+   "speed-demon": {
+    "matchups": {
+     "longRange": 0.015,
+     "healer": 0.01,
+     "mobile": 0.01,
+     "flying": 0.005,
+     "dive": -0.01,
+     "melee": -0.01,
+     "burst": -0.015,
+     "barrier": -0.01
+    },
+    "why": "mobilité et burst d'arme : prend les flancs, fragile en retour"
+   },
+   "audio-medic": {
+    "matchups": {
+     "burst": 0.02,
+     "dive": 0.01,
+     "cc": 0.005,
+     "longRange": -0.015,
+     "flying": -0.01
+    },
+    "why": "soins et mini-barrières : encaisse le burst, peu de pression"
+   }
+  },
+  "mei": {
+   "get-iced": {
+    "matchups": {
+     "dive": 0.025,
+     "melee": 0.02,
+     "mobile": 0.01,
+     "barrier": -0.01,
+     "flying": -0.025,
+     "longRange": -0.02
+    },
+    "why": "jet givrant long : gèle le contact et la mobilité, rien contre les volants"
+   },
+   "chilling-climatologist": {
+    "matchups": {
+     "dive": 0.015,
+     "melee": 0.015,
+     "barrier": 0.01,
+     "deployables": 0.01,
+     "healer": 0.005,
+     "flying": -0.015,
+     "longRange": -0.015
+    },
+    "why": "Blizzard et Cryo-Freeze de capacité : zone de contrôle, sans portée"
+   },
+   "walled-off": {
+    "matchups": {
+     "dive": 0.02,
+     "melee": 0.015,
+     "barrier": 0.015,
+     "longRange": 0.01,
+     "flying": -0.02
+    },
+    "why": "murs qui isolent : coupe l'équipe adverse, aucun appui contre les volants"
+   }
+  },
+  "mercy": {
+   "the-guardian": {
+    "matchups": {
+     "burst": 0.02,
+     "dive": 0.01,
+     "flying": 0.01,
+     "longRange": 0.005,
+     "cc": -0.01
+    },
+    "why": "Guardian Angel de capacité : fuit le burst, mal contre le contrôle"
+   },
+   "angelic-healer": {
+    "matchups": {
+     "dive": -0.015,
+     "burst": -0.01,
+     "longRange": -0.01,
+     "flying": -0.01,
+     "cc": -0.01
+    },
+    "why": "soin d'arme au maximum : sans mobilité supplémentaire"
+   },
+   "pocket-angel": {
+    "matchups": {
+     "burst": 0.01,
+     "flying": 0.005,
+     "longRange": 0.005,
+     "dive": -0.01,
+     "melee": -0.005
+    },
+    "why": "boost de dégâts : accentue les alliés qui tuent"
+   }
+  },
+  "moira": {
+   "orb-doctor": {
+    "matchups": {
+     "barrier": 0.015,
+     "deployables": 0.01,
+     "longRange": 0.01,
+     "dive": -0.01,
+     "melee": -0.005,
+     "flying": -0.005,
+     "cc": -0.015
+    },
+    "why": "Orbes de capacité : zone derrière les barrières, mal contre les debuffs"
+   },
+   "witch-of-pain": {
+    "matchups": {
+     "dive": 0.02,
+     "melee": 0.015,
+     "healer": 0.015,
+     "barrier": -0.015,
+     "flying": -0.015,
+     "longRange": -0.015,
+     "cc": -0.01
+    },
+    "why": "rayon et Fade d'arme : poursuit les cibles proches, bloqué par les barrières"
+   },
+   "hybrid-infusor": {
+    "matchups": {
+     "dive": 0.015,
+     "burst": 0.01,
+     "melee": 0.01,
+     "flying": -0.01,
+     "longRange": -0.01
+    },
+    "why": "hybride avec Fade : bon de près, sans portée"
+   }
+  },
+  "orisa": {
+   "fortified-colossus": {
+    "matchups": {
+     "burst": 0.02,
+     "cc": 0.015,
+     "dive": 0.015,
+     "longRange": -0.01,
+     "flying": -0.015
+    },
+    "why": "Fortify de soutien : immunisé au contrôle, solide contre le burst"
+   },
+   "overclocked-guardian": {
+    "matchups": {
+     "melee": 0.02,
+     "dive": 0.015,
+     "cc": 0.01,
+     "longRange": -0.02,
+     "flying": -0.02
+    },
+    "why": "Overheat qui brûle : punit le contact, faible à distance"
+   },
+   "spin-to-win": {
+    "matchups": {
+     "longRange": 0.02,
+     "flying": 0.01,
+     "dive": 0.01,
+     "burst": 0.015,
+     "melee": 0.005,
+     "cc": -0.02
+    },
+    "why": "Javelin Spin qui renvoie les projectiles : mal contre un contrôle qui l'interrompt"
+   }
+  },
+  "pharah": {
+   "who-called-in-the-fleet": {
+    "matchups": {
+     "barrier": 0.02,
+     "deployables": 0.015,
+     "flying": 0.01,
+     "dive": -0.01,
+     "cc": -0.01
+    },
+    "why": "mini-roquettes de capacité : zone sur barrières et tourelles"
+   },
+   "that-s-a-streak": {
+    "matchups": {
+     "healer": 0.01,
+     "longRange": 0.01,
+     "flying": 0.01,
+     "barrier": -0.01,
+     "melee": -0.005
+    },
+    "why": "roquettes directes d'arme : tue les cibles sans protection"
+   },
+   "justice-protects-the-skies": {
+    "matchups": {
+     "flying": 0.02,
+     "longRange": 0.015,
+     "dive": -0.005,
+     "barrier": -0.005,
+     "melee": -0.01,
+     "cc": -0.005
+    },
+    "why": "plus de carburant : domine le ciel"
+   }
+  },
+  "reaper": {
+   "die-die-die": {
+    "matchups": {
+     "barrier": 0.015,
+     "dive": 0.015,
+     "melee": 0.01,
+     "flying": -0.02,
+     "longRange": -0.02,
+     "cc": -0.015,
+     "burst": -0.01
+    },
+    "why": "Death Blossom après Shadow Step : zone de choc, vulnérable au contrôle"
+   },
+   "shotgun-reaping": {
+    "matchups": {
+     "melee": 0.02,
+     "dive": 0.02,
+     "armor": -0.015,
+     "barrier": -0.01,
+     "flying": -0.02,
+     "longRange": -0.025
+    },
+    "why": "fusils à puissance d'arme : domine de près, faible contre l'armure"
+   },
+   "death-never-dies": {
+    "matchups": {
+     "burst": 0.02,
+     "cc": 0.015,
+     "dive": 0.01,
+     "flying": -0.015,
+     "longRange": -0.015
+    },
+    "why": "Wraith Form renforcée : soin et immunité au contrôle"
+   }
+  },
+  "reinhardt": {
+   "barrier-bulwark": {
+    "matchups": {
+     "longRange": 0.02,
+     "burst": 0.015,
+     "crit": 0.01,
+     "flying": -0.015,
+     "melee": -0.01,
+     "cc": -0.015
+    },
+    "why": "grande barrière : encaisse le poke et le burst, mal contre les volants"
+   },
+   "berserkerhardt": {
+    "matchups": {
+     "melee": 0.015,
+     "dive": 0.015,
+     "burst": -0.01,
+     "longRange": -0.02,
+     "flying": -0.02
+    },
+    "why": "marteau rapide : domine la mêlée, rien à distance ni en l'air"
+   },
+   "flame-of-justice": {
+    "matchups": {
+     "flying": 0.02,
+     "longRange": 0.015,
+     "barrier": 0.015,
+     "deployables": 0.01,
+     "melee": -0.01,
+     "dive": -0.005,
+     "cc": -0.01
+    },
+    "why": "Fire Strike de portée : touche les volants et les cibles derrière les barrières"
+   }
+  },
+  "sigma": {
+   "infinispheres": {
+    "matchups": {
+     "longRange": 0.015,
+     "healer": 0.01,
+     "melee": -0.015,
+     "dive": -0.01,
+     "barrier": -0.005
+    },
+    "why": "Hyperspheres d'arme : harcèle à distance, mal au contact"
+   },
+   "perfected-barrier": {
+    "matchups": {
+     "burst": 0.015,
+     "longRange": 0.02,
+     "flying": -0.01,
+     "dive": -0.005,
+     "cc": 0.005
+    },
+    "why": "barrière parfaite : encaisse le poke, sans pression"
+   },
+   "orbital-bombardment": {
+    "matchups": {
+     "barrier": 0.02,
+     "deployables": 0.015,
+     "dive": 0.01,
+     "melee": 0.01,
+     "flying": 0.01,
+     "burst": -0.005,
+     "cc": -0.015
+    },
+    "why": "Accretion de capacité : casse les boucliers, vulnérable au contrôle"
+   }
+  },
+  "sojourn": {
+   "canadian-hospitality": {
+    "matchups": {
+     "longRange": 0.015,
+     "flying": 0.015,
+     "healer": 0.015,
+     "armor": 0.01,
+     "dive": -0.02,
+     "melee": -0.015,
+     "barrier": -0.02
+    },
+    "why": "tirs chargés d'arme : élimine à distance et les volants, mauvais contre barrières et contact"
+   },
+   "maximum-disruption": {
+    "matchups": {
+     "dive": 0.02,
+     "mobile": 0.02,
+     "melee": 0.015,
+     "barrier": 0.01,
+     "flying": -0.015,
+     "longRange": -0.01,
+     "cc": -0.015
+    },
+    "why": "Disruptor Shot de zone : ralentit le plongeon et la mobilité"
+   },
+   "powerslide-deep-dive": {
+    "matchups": {
+     "longRange": 0.015,
+     "healer": 0.015,
+     "melee": -0.01,
+     "burst": -0.015,
+     "barrier": -0.01,
+     "cc": -0.02
+    },
+    "why": "slide offensif : plonge dans les soigneurs, mal contre le contrôle"
+   }
+  },
+  "soldier-76": {
+   "visor-super-soldier": {
+    "matchups": {
+     "flying": 0.015,
+     "mobile": 0.015,
+     "longRange": 0.01,
+     "dive": 0.01,
+     "barrier": -0.015,
+     "melee": -0.01,
+     "cc": -0.01
+    },
+    "why": "Visor en continu : touche les cibles mobiles et volantes"
+   },
+   "rocketeer": {
+    "matchups": {
+     "barrier": 0.02,
+     "deployables": 0.015,
+     "flying": 0.01,
+     "dive": 0.01,
+     "longRange": -0.005,
+     "mobile": -0.005
+    },
+    "why": "Helix Rockets de capacité : explose sur les barrières et le contact"
+   },
+   "doctor-76": {
+    "matchups": {
+     "burst": 0.015,
+     "cc": -0.01,
+     "flying": -0.005,
+     "longRange": -0.01
+    },
+    "why": "Biotic Field renforcé : tient son équipe, peu de menace"
+   }
+  },
+  "torbjorn": {
+   "my-babies": {
+    "matchups": {
+     "melee": 0.02,
+     "dive": 0.02,
+     "mobile": 0.005,
+     "barrier": 0.01,
+     "flying": -0.02,
+     "longRange": -0.01,
+     "burst": -0.005
+    },
+    "why": "tourelle de capacité : verrouille le contact et le plongeon"
+   },
+   "hammer-time": {
+    "matchups": {
+     "melee": 0.015,
+     "dive": 0.01,
+     "barrier": -0.015,
+     "flying": -0.02,
+     "longRange": -0.025
+    },
+    "why": "marteau en Overload : domine de près, rien de loin"
+   },
+   "nailed-it": {
+    "matchups": {
+     "longRange": 0.015,
+     "flying": 0.015,
+     "healer": 0.01,
+     "barrier": -0.015,
+     "dive": -0.015,
+     "melee": -0.01,
+     "armor": -0.005
+    },
+    "why": "rivets d'arme : pression à distance et sur les volants"
+   }
+  },
+  "tracer": {
+   "powered-up-pistols": {
+    "matchups": {
+     "healer": 0.015,
+     "armor": -0.02,
+     "barrier": -0.02,
+     "dive": -0.015,
+     "melee": -0.015,
+     "deployables": -0.01
+    },
+    "why": "pistolets à puissance d'arme : tue les soigneurs, faible contre armure et boucliers"
+   },
+   "back-to-the-past": {
+    "matchups": {
+     "burst": 0.02,
+     "cc": 0.01,
+     "melee": 0.005,
+     "armor": -0.01,
+     "longRange": -0.005
+    },
+    "why": "Recall qui soigne : survit au burst, peu de dégâts"
+   },
+   "bomb-s-tickin": {
+    "matchups": {
+     "barrier": 0.015,
+     "deployables": 0.01,
+     "armor": 0.01,
+     "melee": 0.005,
+     "dive": -0.005,
+     "longRange": -0.005
+    },
+    "why": "Pulse Bomb de capacité : dégâts fixes contre armure et barrières"
+   }
+  },
+  "vendetta": {
+   "cyclone-engine": {
+    "matchups": {
+     "burst": 0.015,
+     "dive": 0.01,
+     "melee": 0.01,
+     "barrier": 0.005,
+     "flying": -0.015,
+     "cc": -0.02
+    },
+    "why": "toupie à overhealth : tient le burst, un contrôle l'interrompt"
+   },
+   "detonation-edge": {
+    "matchups": {
+     "longRange": 0.02,
+     "flying": 0.015,
+     "barrier": 0.015,
+     "deployables": 0.01,
+     "dive": -0.01
+    },
+    "why": "lames explosives de capacité : touche à distance et en l'air"
+   },
+   "unyielding-berserker": {
+    "matchups": {
+     "melee": 0.015,
+     "dive": 0.01,
+     "burst": 0.01,
+     "healer": 0.01,
+     "longRange": -0.015,
+     "flying": -0.02,
+     "cc": -0.015
+    },
+    "why": "pression au contact qui monte avec les éliminations : faible à distance"
+   }
+  },
+  "winston": {
+   "shocking-threat": {
+    "matchups": {
+     "flying": 0.015,
+     "melee": 0.01,
+     "dive": 0.01,
+     "deployables": 0.01,
+     "longRange": -0.02,
+     "burst": -0.01
+    },
+    "why": "Tesla d'arme : verrouille le contact et les volants"
+   },
+   "gorilla-punch": {
+    "matchups": {
+     "longRange": 0.015,
+     "barrier": 0.015,
+     "burst": 0.005,
+     "flying": -0.015,
+     "cc": -0.015
+    },
+    "why": "Jump Pack de capacité : saute sur la ligne arrière, mal contre le contrôle"
+   },
+   "arc-surge": {
+    "matchups": {
+     "flying": 0.015,
+     "healer": 0.01,
+     "deployables": 0.005,
+     "melee": -0.005,
+     "dive": -0.015,
+     "burst": -0.01,
+     "barrier": -0.01
+    },
+    "why": "Tesla de poke : appui à distance, bloqué par les barrières"
+   }
+  },
+  "wuyang": {
+   "water-machine-gun": {
+    "matchups": {
+     "healer": 0.01,
+     "flying": 0.005,
+     "longRange": 0.005,
+     "dive": -0.02,
+     "melee": -0.015,
+     "burst": -0.015,
+     "barrier": -0.01
+    },
+    "why": "tir principal d'arme : pression sur les soigneurs, fragile au contact"
+   },
+   "guardian-of-the-tides": {
+    "matchups": {
+     "burst": 0.02,
+     "dive": 0.01,
+     "cc": 0.01,
+     "mobile": 0.005,
+     "longRange": -0.01,
+     "flying": -0.01
+    },
+    "why": "vagues de soin : annule le burst, aucune portée"
+   },
+   "water-bending-master": {
+    "matchups": {
+     "longRange": 0.015,
+     "healer": 0.01,
+     "flying": 0.005,
+     "barrier": 0.005,
+     "dive": -0.015,
+     "melee": -0.015,
+     "burst": -0.01
+    },
+    "why": "orbes d'eau de poke : appui à distance"
+   }
+  },
+  "zarya": {
+   "volskayan-experiment": {
+    "matchups": {
+     "melee": 0.02,
+     "dive": 0.02,
+     "barrier": 0.01,
+     "burst": 0.015,
+     "cc": 0.005,
+     "longRange": -0.015,
+     "flying": -0.02
+    },
+    "why": "bulles qui blessent : domine le contact, rien contre les volants"
+   },
+   "limit-breaker": {
+    "matchups": {
+     "melee": 0.015,
+     "dive": 0.01,
+     "healer": 0.005,
+     "armor": -0.01,
+     "longRange": -0.02,
+     "flying": -0.02
+    },
+    "why": "rayon d'énergie et lifesteal : fort de près, sans portée"
+   },
+   "projected-projector": {
+    "matchups": {
+     "burst": 0.02,
+     "longRange": 0.01,
+     "dive": 0.015,
+     "melee": 0.005,
+     "flying": -0.01,
+     "cc": -0.01
+    },
+    "why": "bulles de protection d'équipe : annule le burst"
+   }
+  },
+  "zenyatta": {
+   "orbliteration": {
+    "matchups": {
+     "flying": 0.015,
+     "longRange": 0.015,
+     "healer": 0.01,
+     "dive": -0.025,
+     "melee": -0.02,
+     "burst": -0.015,
+     "barrier": -0.01
+    },
+    "why": "orbes d'arme : tue à distance et en l'air, fragile au contact"
+   },
+   "the-iris-consumes": {
+    "matchups": {
+     "armor": 0.02,
+     "selfSustain": 0.01,
+     "barrier": 0.01,
+     "dive": -0.01,
+     "melee": -0.01,
+     "cc": -0.02
+    },
+    "why": "Discord de capacité : amplifie les gros tanks, Suzu le purge"
+   },
+   "golden-monk": {
+    "matchups": {
+     "dive": 0.015,
+     "melee": 0.015,
+     "burst": 0.01,
+     "cc": 0.005,
+     "longRange": -0.005,
+     "flying": -0.005
+    },
+    "why": "Flying Kick en armure : gère le plongeon et le contact"
+   }
+  }
+ }
+}

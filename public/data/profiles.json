@@ -1,7 +1,7 @@
 {
   "ana": {
     "hero": "ana",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -61,8 +61,14 @@
           "ana-home-remedy",
           "ana-venomous"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Ana/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "healer": 0.015,
+          "selfSustain": 0.01,
+          "dive": 0.015,
+          "mobile": 0.005,
+          "longRange": -0.015
+        },
+        "sources": "Build d'exemple Blizzard (wiki Ana/Stadium). Matchups : estimations (grenade anti-soin et sommeil : punit les soigneurs et défend contre le plongeon, mais peu de portée), voir data/style-matchups.json."
       },
       {
         "id": "no-scopes-no-problem",
@@ -85,8 +91,14 @@
           "ana-falconer",
           "ana-fountain-of-soothe"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Ana/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "dive": 0.01,
+          "melee": 0.01,
+          "longRange": -0.02,
+          "barrier": -0.01,
+          "mobile": -0.005
+        },
+        "sources": "Build d'exemple Blizzard (wiki Ana/Stadium). Matchups : estimations (tir sans lunette au milieu de l'équipe : bon de près, faible à distance), voir data/style-matchups.json."
       },
       {
         "id": "veteran-sniper",
@@ -109,14 +121,21 @@
           "ana-my-turn",
           "ana-our-turn"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Ana/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.015,
+          "healer": 0.01,
+          "flying": 0.01,
+          "dive": -0.02,
+          "melee": -0.02,
+          "mobile": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Ana/Stadium). Matchups : estimations (tir à la lunette depuis l'arrière : cueille les cibles, vulnérable aux assauts), voir data/style-matchups.json."
       }
     ]
   },
   "ashe": {
     "hero": "ashe",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -175,8 +194,16 @@
           "ashe-stacked-sticks",
           "ashe-my-business-my-rules"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Ashe/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "barrier": 0.02,
+          "healer": 0.01,
+          "selfSustain": 0.01,
+          "deployables": 0.01,
+          "flying": -0.01,
+          "dive": -0.01,
+          "mobile": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Ashe/Stadium). Matchups : estimations (dynamites qui brûlent autour des boucliers, lent contre les cibles mobiles), voir data/style-matchups.json."
       },
       {
         "id": "full-bore",
@@ -199,8 +226,14 @@
           "ashe-double-barreled",
           "ashe-reload-therapy"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Ashe/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.015,
+          "flying": 0.015,
+          "barrier": -0.02,
+          "dive": -0.015,
+          "melee": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Ashe/Stadium). Matchups : estimations (Viper à puissance d'arme : tir précis à distance et sur les volants, bloqué par les barrières), voir data/style-matchups.json."
       },
       {
         "id": "b-o-b-operator",
@@ -223,14 +256,21 @@
           "ashe-out-with-a-bang",
           "ashe-my-business-my-rules"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Ashe/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "barrier": 0.015,
+          "deployables": 0.01,
+          "dive": 0.01,
+          "melee": 0.01,
+          "flying": -0.015,
+          "longRange": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Ashe/Stadium). Matchups : estimations (B.O.B. repousse et occupe le contact, peu utile contre les volants), voir data/style-matchups.json."
       }
     ]
   },
   "brigitte": {
     "hero": "brigitte",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -293,8 +333,13 @@
           "brigitte-burst-aid",
           "brigitte-aura-farming"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Brigitte/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "melee": 0.015,
+          "burst": 0.005,
+          "flying": -0.02,
+          "longRange": -0.02
+        },
+        "sources": "Build d'exemple Blizzard (wiki Brigitte/Stadium). Matchups : estimations (flail à puissance d'arme : tient la mêlée, impuissante contre les volants et le poke), voir data/style-matchups.json."
       },
       {
         "id": "lash-and-bash",
@@ -319,8 +364,14 @@
           "brigitte-skoldkastning",
           "brigitte-packstacker"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Brigitte/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "flying": 0.01,
+          "longRange": 0.01,
+          "cc": 0.01,
+          "dive": -0.01,
+          "melee": -0.005
+        },
+        "sources": "Build d'exemple Blizzard (wiki Brigitte/Stadium). Matchups : estimations (Whip Shot à puissance de capacité : atteint les cibles distantes, moins bon au contact), voir data/style-matchups.json."
       },
       {
         "id": "first-responder",
@@ -345,14 +396,20 @@
           "brigitte-skoldkastning",
           "brigitte-aura-farming"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Brigitte/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "burst": 0.02,
+          "dive": 0.01,
+          "cc": -0.015,
+          "flying": -0.01,
+          "longRange": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Brigitte/Stadium). Matchups : estimations (Repair Packs sur toute l'équipe : encaisse le burst, mal contre les debuffs), voir data/style-matchups.json."
       }
     ]
   },
   "cassidy": {
     "hero": "cassidy",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -411,8 +468,14 @@
           "cassidy-silver-bullet",
           "cassidy-bullseye"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Cassidy/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.01,
+          "flying": 0.015,
+          "melee": 0.01,
+          "barrier": -0.015,
+          "burst": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Cassidy/Stadium). Matchups : estimations (duel au revolver : bon contre les volants et à distance moyenne), voir data/style-matchups.json."
       },
       {
         "id": "what-time-is-it",
@@ -435,8 +498,16 @@
           "cassidy-hot-potato",
           "cassidy-think-flasht"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Cassidy/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "dive": 0.025,
+          "melee": 0.02,
+          "mobile": 0.01,
+          "burst": 0.01,
+          "flying": -0.02,
+          "longRange": -0.015,
+          "cc": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Cassidy/Stadium). Matchups : estimations (Flashbang et Deadeye : stoppe le plongeon, faible face aux volants et aux tireurs), voir data/style-matchups.json."
       },
       {
         "id": "bullet-train",
@@ -459,14 +530,21 @@
           "cassidy-buck-wild",
           "cassidy-bullseye"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Cassidy/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "melee": 0.02,
+          "dive": 0.02,
+          "armor": -0.01,
+          "flying": -0.015,
+          "longRange": -0.025,
+          "barrier": -0.02
+        },
+        "sources": "Build d'exemple Blizzard (wiki Cassidy/Stadium). Matchups : estimations (Fan the Hammer à puissance d'arme : dissuade le corps à corps, aucune portée), voir data/style-matchups.json."
       }
     ]
   },
   "d-va": {
     "hero": "d-va",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -519,8 +597,14 @@
           "d-va-tokki-slam",
           "d-va-ignition-burst"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki D.Va/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.015,
+          "mobile": 0.005,
+          "barrier": -0.015,
+          "melee": -0.01,
+          "burst": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki D.Va/Stadium). Matchups : estimations (Tokki qui fond sur la cible : ferme la distance, bloquée par les barrières), voir data/style-matchups.json."
       },
       {
         "id": "ballistics-expert",
@@ -544,8 +628,16 @@
           "d-va-countermeasures",
           "d-va-stat-boost"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki D.Va/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "flying": 0.015,
+          "barrier": 0.015,
+          "longRange": 0.01,
+          "deployables": 0.01,
+          "healer": 0.01,
+          "dive": -0.02,
+          "melee": -0.015
+        },
+        "sources": "Build d'exemple Blizzard (wiki D.Va/Stadium). Matchups : estimations (missiles à puissance de capacité : harcèle de loin, vulnérable au plongeon), voir data/style-matchups.json."
       },
       {
         "id": "protector-pilot",
@@ -562,14 +654,21 @@
           "d-va-facetanking",
           "d-va-stat-boost"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki D.Va/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "burst": 0.02,
+          "longRange": 0.02,
+          "flying": 0.015,
+          "dive": -0.01,
+          "melee": -0.01,
+          "deployables": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki D.Va/Stadium). Matchups : estimations (Defense Matrix renforcée : annule les projectiles et le burst (Freja, Pharah)), voir data/style-matchups.json."
       }
     ]
   },
   "doomfist": {
     "hero": "doomfist",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -631,8 +730,14 @@
           "doomfist-seismic-rally",
           "doomfist-jetforce-jab"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Doomfist/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "flying": 0.02,
+          "barrier": 0.015,
+          "longRange": 0.01,
+          "dive": -0.01,
+          "cc": -0.015
+        },
+        "sources": "Build d'exemple Blizzard (wiki Doomfist/Stadium). Matchups : estimations (Seismic Slam à puissance de capacité : bondit par-dessus les barrières, télégraphié donc vulnérable au contrôle), voir data/style-matchups.json."
       },
       {
         "id": "many-punch-man",
@@ -656,8 +761,16 @@
           "doomfist-the-bestest-defense",
           "doomfist-helping-hand"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Doomfist/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.02,
+          "dive": 0.01,
+          "mobile": 0.01,
+          "healer": 0.01,
+          "flying": -0.02,
+          "barrier": -0.02,
+          "cc": -0.015
+        },
+        "sources": "Build d'exemple Blizzard (wiki Doomfist/Stadium). Matchups : estimations (enchaînement de coups : traque les cibles à distance, bloqué par les barrières), voir data/style-matchups.json."
       },
       {
         "id": "hopefist",
@@ -681,14 +794,20 @@
           "doomfist-helping-hand",
           "doomfist-asteroid-smash"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Doomfist/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "burst": 0.02,
+          "melee": 0.01,
+          "longRange": -0.01,
+          "flying": -0.01,
+          "selfSustain": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Doomfist/Stadium). Matchups : estimations (soutien en overhealth : tient le burst, peu de pression), voir data/style-matchups.json."
       }
     ]
   },
   "freja": {
     "hero": "freja",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -747,8 +866,16 @@
           "freja-mighty-gust",
           "freja-redux"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Freja/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "dive": 0.02,
+          "melee": 0.015,
+          "barrier": 0.015,
+          "armor": 0.01,
+          "mobile": 0.01,
+          "flying": 0.01,
+          "longRange": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Freja/Stadium). Matchups : estimations (Updraft de zone : repousse le plongeon, dégâts de capacité contre l'armure), voir data/style-matchups.json."
       },
       {
         "id": "hired-assassin",
@@ -771,8 +898,16 @@
           "freja-thread-the-needle",
           "freja-cyclone"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Freja/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.015,
+          "flying": 0.015,
+          "healer": 0.01,
+          "armor": -0.015,
+          "dive": -0.015,
+          "melee": -0.015,
+          "barrier": -0.02
+        },
+        "sources": "Build d'exemple Blizzard (wiki Freja/Stadium). Matchups : estimations (combos à l'arbalète : tue les cibles isolées, bloquée par les barrières), voir data/style-matchups.json."
       },
       {
         "id": "n-rkampsexpert",
@@ -795,14 +930,21 @@
           "freja-volley-a-deux",
           "freja-seekerpoint"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Freja/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "melee": 0.01,
+          "dive": 0.005,
+          "armor": -0.01,
+          "burst": -0.015,
+          "longRange": -0.02,
+          "flying": -0.02
+        },
+        "sources": "Build d'exemple Blizzard (wiki Freja/Stadium). Matchups : estimations (Quick Dash au contact : bon sur les cibles proches, perd à distance), voir data/style-matchups.json."
       }
     ]
   },
   "genji": {
     "hero": "genji",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.53,
@@ -862,8 +1004,14 @@
           "genji-hanamura-healing",
           "genji-spirit-of-sojiro"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Genji/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "barrier": 0.02,
+          "deployables": 0.01,
+          "melee": -0.015,
+          "dive": -0.01,
+          "cc": -0.02
+        },
+        "sources": "Build d'exemple Blizzard (wiki Genji/Stadium). Matchups : estimations (Swift Strike à puissance de capacité : traverse les barrières, fragile face au contrôle), voir data/style-matchups.json."
       },
       {
         "id": "the-blade",
@@ -886,8 +1034,14 @@
           "genji-dragon-s-breath",
           "genji-hanamura-healing"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Genji/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.015,
+          "melee": 0.01,
+          "flying": -0.01,
+          "dive": -0.01,
+          "cc": -0.02
+        },
+        "sources": "Build d'exemple Blizzard (wiki Genji/Stadium). Matchups : estimations (Dragonblade : poursuit à distance, un contrôle interrompt l'ultime), voir data/style-matchups.json."
       },
       {
         "id": "shurikenjutsu",
@@ -910,14 +1064,21 @@
           "genji-hashimoto-s-bane",
           "genji-forged-under-fire"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Genji/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "flying": 0.015,
+          "longRange": 0.01,
+          "barrier": -0.025,
+          "armor": -0.015,
+          "dive": -0.015,
+          "melee": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Genji/Stadium). Matchups : estimations (cadence de shurikens : bon contre les volants, mauvais contre barrières et armure), voir data/style-matchups.json."
       }
     ]
   },
   "hazard": {
     "hero": "hazard",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.53,
@@ -977,8 +1138,15 @@
           "hazard-twin-fang",
           "hazard-juiced"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Hazard/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.015,
+          "healer": 0.005,
+          "barrier": -0.02,
+          "armor": -0.01,
+          "melee": -0.01,
+          "flying": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Hazard/Stadium). Matchups : estimations (Bonespur à puissance d'arme, mobile : atteint les cibles loin, bloqué par les boucliers), voir data/style-matchups.json."
       },
       {
         "id": "wall-of-pain",
@@ -1001,8 +1169,15 @@
           "hazard-juiced",
           "hazard-bunny-hop"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Hazard/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "dive": 0.025,
+          "melee": 0.02,
+          "barrier": 0.015,
+          "deployables": 0.01,
+          "longRange": -0.015,
+          "flying": -0.015
+        },
+        "sources": "Build d'exemple Blizzard (wiki Hazard/Stadium). Matchups : estimations (murs et zone : coupe le plongeon et le corps à corps, sans portée), voir data/style-matchups.json."
       },
       {
         "id": "needle-business",
@@ -1025,14 +1200,20 @@
           "hazard-needle-storm",
           "hazard-off-the-wall"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Hazard/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "melee": 0.025,
+          "dive": 0.02,
+          "barrier": 0.005,
+          "longRange": -0.025,
+          "flying": -0.025
+        },
+        "sources": "Build d'exemple Blizzard (wiki Hazard/Stadium). Matchups : estimations (épines au contact : punit tout ce qui approche, rien contre ce qui reste loin), voir data/style-matchups.json."
       }
     ]
   },
   "jetpack-cat": {
     "hero": "jetpack-cat",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -1073,7 +1254,7 @@
   },
   "junker-queen": {
     "hero": "junker-queen",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.53,
@@ -1132,8 +1313,14 @@
           "junker-queen-reckoner-s-roar",
           "junker-queen-bloodcrazed"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Junker Queen/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.01,
+          "barrier": 0.01,
+          "dive": -0.005,
+          "flying": -0.02,
+          "cc": -0.015
+        },
+        "sources": "Build d'exemple Blizzard (wiki Junker Queen/Stadium). Matchups : estimations (Carnage à puissance de capacité : saute sur la ligne arrière, mal contre contrôle et volants), voir data/style-matchups.json."
       },
       {
         "id": "shrapnel-shotgunner",
@@ -1156,8 +1343,15 @@
           "junker-queen-thrill-of-battle",
           "junker-queen-bow-down"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Junker Queen/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "melee": 0.02,
+          "dive": 0.015,
+          "barrier": -0.01,
+          "armor": -0.01,
+          "longRange": -0.025,
+          "flying": -0.025
+        },
+        "sources": "Build d'exemple Blizzard (wiki Junker Queen/Stadium). Matchups : estimations (shotgun à puissance d'arme : domine de près, aucune réponse à distance), voir data/style-matchups.json."
       },
       {
         "id": "throw-and-pull",
@@ -1180,8 +1374,15 @@
           "junker-queen-cut-em-gracie",
           "junker-queen-let-s-go-win"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Junker Queen/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.02,
+          "mobile": 0.01,
+          "dive": 0.015,
+          "healer": 0.01,
+          "barrier": -0.01,
+          "cc": -0.015
+        },
+        "sources": "Build d'exemple Blizzard (wiki Junker Queen/Stadium). Matchups : estimations (couteau qui attire : sort les cibles de leur équipe, bloqué par les barrières), voir data/style-matchups.json."
       }
     ]
   },
@@ -1337,7 +1538,7 @@
   },
   "juno": {
     "hero": "juno",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.53,
@@ -1396,8 +1597,14 @@
           "juno-heal-formation",
           "juno-marswalking"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Juno/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.01,
+          "flying": 0.01,
+          "dive": -0.015,
+          "melee": -0.015,
+          "burst": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Juno/Stadium). Matchups : estimations (tirs précis et anneaux : bon à distance et en l'air, fragile au contact), voir data/style-matchups.json."
       },
       {
         "id": "pulsars-inbound",
@@ -1420,8 +1627,16 @@
           "juno-medicinal-missiles",
           "juno-stellar-focus"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Juno/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "barrier": 0.02,
+          "deployables": 0.015,
+          "longRange": 0.015,
+          "flying": 0.01,
+          "dive": -0.02,
+          "melee": -0.01,
+          "cc": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Juno/Stadium). Matchups : estimations (torpilles à puissance de capacité : harcèlent derrière les barrières, sans défense au contact), voir data/style-matchups.json."
       },
       {
         "id": "agressive-gliding",
@@ -1444,14 +1659,21 @@
           "juno-stellar-focus",
           "juno-torpedo-glide"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Juno/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "mobile": 0.01,
+          "flying": 0.015,
+          "melee": 0.005,
+          "longRange": -0.02,
+          "burst": -0.015,
+          "cc": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Juno/Stadium). Matchups : estimations (glisse agressive : bon contre la mobilité, fragile face au burst à distance), voir data/style-matchups.json."
       }
     ]
   },
   "kiriko": {
     "hero": "kiriko",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.51,
@@ -1504,8 +1726,14 @@
           "kiriko-cleansing-charge",
           "kiriko-our-bikes"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Kiriko/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "cc": 0.015,
+          "burst": 0.01,
+          "dive": 0.01,
+          "flying": -0.005,
+          "longRange": -0.005
+        },
+        "sources": "Build d'exemple Blizzard (wiki Kiriko/Stadium). Matchups : estimations (capacités et ultime renforcés : Suzu purge les debuffs, protège du burst), voir data/style-matchups.json."
       },
       {
         "id": "shrine-maiden",
@@ -1521,8 +1749,14 @@
           "kiriko-self-care",
           "kiriko-clone-conjuration"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Kiriko/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "burst": 0.015,
+          "melee": 0.005,
+          "cc": 0.005,
+          "longRange": -0.01,
+          "dive": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Kiriko/Stadium). Matchups : estimations (Ofuda renforcés : tient les équipes sous le burst, peu de menace), voir data/style-matchups.json."
       },
       {
         "id": "kanezaka-kunoichi",
@@ -1539,14 +1773,22 @@
           "kiriko-clone-conjuration",
           "kiriko-keen-kunai"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Kiriko/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.015,
+          "flying": 0.015,
+          "healer": 0.01,
+          "armor": -0.01,
+          "dive": -0.02,
+          "melee": -0.015,
+          "burst": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Kiriko/Stadium). Matchups : estimations (kunai explosifs : élimine à distance, sans soin ni défense de près), voir data/style-matchups.json."
       }
     ]
   },
   "lucio": {
     "hero": "lucio",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.53,
@@ -1604,8 +1846,15 @@
           "lucio-crowd-pleaser",
           "lucio-fast-forward"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Lúcio/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "dive": 0.015,
+          "melee": 0.02,
+          "flying": -0.015,
+          "longRange": -0.02,
+          "cc": -0.01,
+          "deployables": -0.005
+        },
+        "sources": "Build d'exemple Blizzard (wiki Lúcio/Stadium). Matchups : estimations (Soundwave de capacité : repousse le contact, aucune portée), voir data/style-matchups.json."
       },
       {
         "id": "speed-demon",
@@ -1621,8 +1870,17 @@
           "lucio-vivace",
           "lucio-reverb"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Lúcio/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.015,
+          "healer": 0.01,
+          "mobile": 0.01,
+          "flying": 0.005,
+          "dive": -0.01,
+          "melee": -0.01,
+          "burst": -0.015,
+          "barrier": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Lúcio/Stadium). Matchups : estimations (mobilité et burst d'arme : prend les flancs, fragile en retour), voir data/style-matchups.json."
       },
       {
         "id": "audio-medic",
@@ -1645,14 +1903,20 @@
           "lucio-megaphone",
           "lucio-hip-hop"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Lúcio/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "burst": 0.02,
+          "dive": 0.01,
+          "cc": 0.005,
+          "longRange": -0.015,
+          "flying": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Lúcio/Stadium). Matchups : estimations (soins et mini-barrières : encaisse le burst, peu de pression), voir data/style-matchups.json."
       }
     ]
   },
   "mei": {
     "hero": "mei",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -1711,8 +1975,15 @@
           "mei-deep-chills",
           "mei-coulder"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Mei/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "dive": 0.025,
+          "melee": 0.02,
+          "mobile": 0.01,
+          "barrier": -0.01,
+          "flying": -0.025,
+          "longRange": -0.02
+        },
+        "sources": "Build d'exemple Blizzard (wiki Mei/Stadium). Matchups : estimations (jet givrant long : gèle le contact et la mobilité, rien contre les volants), voir data/style-matchups.json."
       },
       {
         "id": "chilling-climatologist",
@@ -1735,8 +2006,16 @@
           "mei-iceberg",
           "mei-frost-nova"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Mei/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "dive": 0.015,
+          "melee": 0.015,
+          "barrier": 0.01,
+          "deployables": 0.01,
+          "healer": 0.005,
+          "flying": -0.015,
+          "longRange": -0.015
+        },
+        "sources": "Build d'exemple Blizzard (wiki Mei/Stadium). Matchups : estimations (Blizzard et Cryo-Freeze de capacité : zone de contrôle, sans portée), voir data/style-matchups.json."
       },
       {
         "id": "walled-off",
@@ -1759,14 +2038,20 @@
           "mei-iceberg",
           "mei-twice-as-ice"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Mei/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "dive": 0.02,
+          "melee": 0.015,
+          "barrier": 0.015,
+          "longRange": 0.01,
+          "flying": -0.02
+        },
+        "sources": "Build d'exemple Blizzard (wiki Mei/Stadium). Matchups : estimations (murs qui isolent : coupe l'équipe adverse, aucun appui contre les volants), voir data/style-matchups.json."
       }
     ]
   },
   "mercy": {
     "hero": "mercy",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.51,
@@ -1830,8 +2115,14 @@
           "mercy-double-dose",
           "mercy-supply-surge"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Mercy/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "burst": 0.02,
+          "dive": 0.01,
+          "flying": 0.01,
+          "longRange": 0.005,
+          "cc": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Mercy/Stadium). Matchups : estimations (Guardian Angel de capacité : fuit le burst, mal contre le contrôle), voir data/style-matchups.json."
       },
       {
         "id": "angelic-healer",
@@ -1856,8 +2147,14 @@
           "mercy-angelic-acrobatics",
           "mercy-serenity"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Mercy/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "dive": -0.015,
+          "burst": -0.01,
+          "longRange": -0.01,
+          "flying": -0.01,
+          "cc": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Mercy/Stadium). Matchups : estimations (soin d'arme au maximum : sans mobilité supplémentaire), voir data/style-matchups.json."
       },
       {
         "id": "pocket-angel",
@@ -1882,14 +2179,20 @@
           "mercy-distortion",
           "mercy-first-responder"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Mercy/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "burst": 0.01,
+          "flying": 0.005,
+          "longRange": 0.005,
+          "dive": -0.01,
+          "melee": -0.005
+        },
+        "sources": "Build d'exemple Blizzard (wiki Mercy/Stadium). Matchups : estimations (boost de dégâts : accentue les alliés qui tuent), voir data/style-matchups.json."
       }
     ]
   },
   "moira": {
     "hero": "moira",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -1949,8 +2252,16 @@
           "moira-orbsplosion",
           "moira-multiball"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Moira/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "barrier": 0.015,
+          "deployables": 0.01,
+          "longRange": 0.01,
+          "dive": -0.01,
+          "melee": -0.005,
+          "flying": -0.005,
+          "cc": -0.015
+        },
+        "sources": "Build d'exemple Blizzard (wiki Moira/Stadium). Matchups : estimations (Orbes de capacité : zone derrière les barrières, mal contre les debuffs), voir data/style-matchups.json."
       },
       {
         "id": "witch-of-pain",
@@ -1973,8 +2284,16 @@
           "moira-ethereal-excision",
           "moira-chain-grasp"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Moira/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "dive": 0.02,
+          "melee": 0.015,
+          "healer": 0.015,
+          "barrier": -0.015,
+          "flying": -0.015,
+          "longRange": -0.015,
+          "cc": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Moira/Stadium). Matchups : estimations (rayon et Fade d'arme : poursuit les cibles proches, bloqué par les barrières), voir data/style-matchups.json."
       },
       {
         "id": "hybrid-infusor",
@@ -1997,14 +2316,20 @@
           "moira-destruction-s-divide",
           "moira-ethereal-excision"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Moira/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "dive": 0.015,
+          "burst": 0.01,
+          "melee": 0.01,
+          "flying": -0.01,
+          "longRange": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Moira/Stadium). Matchups : estimations (hybride avec Fade : bon de près, sans portée), voir data/style-matchups.json."
       }
     ]
   },
   "orisa": {
     "hero": "orisa",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.53,
@@ -2056,8 +2381,14 @@
           "orisa-restortify",
           "orisa-supercharger"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Orisa/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "burst": 0.02,
+          "cc": 0.015,
+          "dive": 0.015,
+          "longRange": -0.01,
+          "flying": -0.015
+        },
+        "sources": "Build d'exemple Blizzard (wiki Orisa/Stadium). Matchups : estimations (Fortify de soutien : immunisé au contrôle, solide contre le burst), voir data/style-matchups.json."
       },
       {
         "id": "overclocked-guardian",
@@ -2074,8 +2405,14 @@
           "orisa-hooves-of-steel",
           "orisa-restortify"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Orisa/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "melee": 0.02,
+          "dive": 0.015,
+          "cc": 0.01,
+          "longRange": -0.02,
+          "flying": -0.02
+        },
+        "sources": "Build d'exemple Blizzard (wiki Orisa/Stadium). Matchups : estimations (Overheat qui brûle : punit le contact, faible à distance), voir data/style-matchups.json."
       },
       {
         "id": "spin-to-win",
@@ -2092,14 +2429,21 @@
           "orisa-spynstem-update",
           "orisa-oladele-copter-blades"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Orisa/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.02,
+          "flying": 0.01,
+          "dive": 0.01,
+          "burst": 0.015,
+          "melee": 0.005,
+          "cc": -0.02
+        },
+        "sources": "Build d'exemple Blizzard (wiki Orisa/Stadium). Matchups : estimations (Javelin Spin qui renvoie les projectiles : mal contre un contrôle qui l'interrompt), voir data/style-matchups.json."
       }
     ]
   },
   "pharah": {
     "hero": "pharah",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -2154,8 +2498,14 @@
           "pharah-recursion-battery",
           "pharah-launch-vector"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Pharah/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "barrier": 0.02,
+          "deployables": 0.015,
+          "flying": 0.01,
+          "dive": -0.01,
+          "cc": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Pharah/Stadium). Matchups : estimations (mini-roquettes de capacité : zone sur barrières et tourelles), voir data/style-matchups.json."
       },
       {
         "id": "that-s-a-streak",
@@ -2172,8 +2522,14 @@
           "pharah-heat-seekers",
           "pharah-cyclic-salvo"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Pharah/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "healer": 0.01,
+          "longRange": 0.01,
+          "flying": 0.01,
+          "barrier": -0.01,
+          "melee": -0.005
+        },
+        "sources": "Build d'exemple Blizzard (wiki Pharah/Stadium). Matchups : estimations (roquettes directes d'arme : tue les cibles sans protection), voir data/style-matchups.json."
       },
       {
         "id": "justice-protects-the-skies",
@@ -2190,14 +2546,21 @@
           "pharah-cyclic-salvo",
           "pharah-speed-kills"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Pharah/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "flying": 0.02,
+          "longRange": 0.015,
+          "dive": -0.005,
+          "barrier": -0.005,
+          "melee": -0.01,
+          "cc": -0.005
+        },
+        "sources": "Build d'exemple Blizzard (wiki Pharah/Stadium). Matchups : estimations (plus de carburant : domine le ciel), voir data/style-matchups.json."
       }
     ]
   },
   "ramattra": {
     "hero": "ramattra",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -2240,7 +2603,7 @@
   },
   "reaper": {
     "hero": "reaper",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.53,
@@ -2295,8 +2658,16 @@
           "reaper-spirited-to-slay",
           "reaper-wraith-renewal"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "barrier": 0.015,
+          "dive": 0.015,
+          "melee": 0.01,
+          "flying": -0.02,
+          "longRange": -0.02,
+          "cc": -0.015,
+          "burst": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Matchups : estimations (Death Blossom après Shadow Step : zone de choc, vulnérable au contrôle), voir data/style-matchups.json."
       },
       {
         "id": "shotgun-reaping",
@@ -2313,8 +2684,15 @@
           "reaper-harvest-fest",
           "reaper-trigger-finger"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "melee": 0.02,
+          "dive": 0.02,
+          "armor": -0.015,
+          "barrier": -0.01,
+          "flying": -0.02,
+          "longRange": -0.025
+        },
+        "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Matchups : estimations (fusils à puissance d'arme : domine de près, faible contre l'armure), voir data/style-matchups.json."
       },
       {
         "id": "death-never-dies",
@@ -2331,14 +2709,20 @@
           "reaper-spirited-to-slay",
           "reaper-wall-of-life-and-death"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "burst": 0.02,
+          "cc": 0.015,
+          "dive": 0.01,
+          "flying": -0.015,
+          "longRange": -0.015
+        },
+        "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Matchups : estimations (Wraith Form renforcée : soin et immunité au contrôle), voir data/style-matchups.json."
       }
     ]
   },
   "reinhardt": {
     "hero": "reinhardt",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -2397,8 +2781,15 @@
           "reinhardt-barrier-reconstruction",
           "reinhardt-to-me-my-friends"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Reinhardt/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.02,
+          "burst": 0.015,
+          "crit": 0.01,
+          "flying": -0.015,
+          "melee": -0.01,
+          "cc": -0.015
+        },
+        "sources": "Build d'exemple Blizzard (wiki Reinhardt/Stadium). Matchups : estimations (grande barrière : encaisse le poke et le burst, mal contre les volants), voir data/style-matchups.json."
       },
       {
         "id": "berserkerhardt",
@@ -2421,8 +2812,14 @@
           "reinhardt-to-me-my-friends",
           "reinhardt-barrier-reconstruction"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Reinhardt/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "melee": 0.015,
+          "dive": 0.015,
+          "burst": -0.01,
+          "longRange": -0.02,
+          "flying": -0.02
+        },
+        "sources": "Build d'exemple Blizzard (wiki Reinhardt/Stadium). Matchups : estimations (marteau rapide : domine la mêlée, rien à distance ni en l'air), voir data/style-matchups.json."
       },
       {
         "id": "flame-of-justice",
@@ -2445,14 +2842,22 @@
           "reinhardt-blazing-blitz",
           "reinhardt-vroom-boom-boom"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Reinhardt/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "flying": 0.02,
+          "longRange": 0.015,
+          "barrier": 0.015,
+          "deployables": 0.01,
+          "melee": -0.01,
+          "dive": -0.005,
+          "cc": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Reinhardt/Stadium). Matchups : estimations (Fire Strike de portée : touche les volants et les cibles derrière les barrières), voir data/style-matchups.json."
       }
     ]
   },
   "sigma": {
     "hero": "sigma",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -2511,8 +2916,14 @@
           "sigma-apogee-alignment",
           "sigma-zero-gravity"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Sigma/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.015,
+          "healer": 0.01,
+          "melee": -0.015,
+          "dive": -0.01,
+          "barrier": -0.005
+        },
+        "sources": "Build d'exemple Blizzard (wiki Sigma/Stadium). Matchups : estimations (Hyperspheres d'arme : harcèle à distance, mal au contact), voir data/style-matchups.json."
       },
       {
         "id": "perfected-barrier",
@@ -2535,8 +2946,14 @@
           "sigma-event-horizon",
           "sigma-zero-gravity"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Sigma/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "burst": 0.015,
+          "longRange": 0.02,
+          "flying": -0.01,
+          "dive": -0.005,
+          "cc": 0.005
+        },
+        "sources": "Build d'exemple Blizzard (wiki Sigma/Stadium). Matchups : estimations (barrière parfaite : encaisse le poke, sans pression), voir data/style-matchups.json."
       },
       {
         "id": "orbital-bombardment",
@@ -2559,14 +2976,22 @@
           "sigma-hyperloop",
           "sigma-maestro"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Sigma/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "barrier": 0.02,
+          "deployables": 0.015,
+          "dive": 0.01,
+          "melee": 0.01,
+          "flying": 0.01,
+          "burst": -0.005,
+          "cc": -0.015
+        },
+        "sources": "Build d'exemple Blizzard (wiki Sigma/Stadium). Matchups : estimations (Accretion de capacité : casse les boucliers, vulnérable au contrôle), voir data/style-matchups.json."
       }
     ]
   },
   "sojourn": {
     "hero": "sojourn",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -2625,8 +3050,16 @@
           "sojourn-dynamic-dispatch",
           "sojourn-conductor-chase"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Sojourn/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.015,
+          "flying": 0.015,
+          "healer": 0.015,
+          "armor": 0.01,
+          "dive": -0.02,
+          "melee": -0.015,
+          "barrier": -0.02
+        },
+        "sources": "Build d'exemple Blizzard (wiki Sojourn/Stadium). Matchups : estimations (tirs chargés d'arme : élimine à distance et les volants, mauvais contre barrières et contact), voir data/style-matchups.json."
       },
       {
         "id": "maximum-disruption",
@@ -2649,8 +3082,16 @@
           "sojourn-hard-stuck",
           "sojourn-overcharge"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Sojourn/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "dive": 0.02,
+          "mobile": 0.02,
+          "melee": 0.015,
+          "barrier": 0.01,
+          "flying": -0.015,
+          "longRange": -0.01,
+          "cc": -0.015
+        },
+        "sources": "Build d'exemple Blizzard (wiki Sojourn/Stadium). Matchups : estimations (Disruptor Shot de zone : ralentit le plongeon et la mobilité), voir data/style-matchups.json."
       },
       {
         "id": "powerslide-deep-dive",
@@ -2673,8 +3114,15 @@
           "sojourn-zoom-zoom-zoom",
           "sojourn-fine-tuned-thrusters"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Sojourn/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.015,
+          "healer": 0.015,
+          "melee": -0.01,
+          "burst": -0.015,
+          "barrier": -0.01,
+          "cc": -0.02
+        },
+        "sources": "Build d'exemple Blizzard (wiki Sojourn/Stadium). Matchups : estimations (slide offensif : plonge dans les soigneurs, mal contre le contrôle), voir data/style-matchups.json."
       }
     ]
   },
@@ -2739,8 +3187,16 @@
           "soldier-76-on-me",
           "soldier-76-chaingun"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Soldier: 76/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "flying": 0.015,
+          "mobile": 0.015,
+          "longRange": 0.01,
+          "dive": 0.01,
+          "barrier": -0.015,
+          "melee": -0.01,
+          "cc": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Soldier: 76/Stadium). Matchups : estimations (Visor en continu : touche les cibles mobiles et volantes), voir data/style-matchups.json."
       },
       {
         "id": "rocketeer",
@@ -2757,8 +3213,15 @@
           "soldier-76-hunker-down",
           "soldier-76-aura-cloud"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Soldier: 76/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "barrier": 0.02,
+          "deployables": 0.015,
+          "flying": 0.01,
+          "dive": 0.01,
+          "longRange": -0.005,
+          "mobile": -0.005
+        },
+        "sources": "Build d'exemple Blizzard (wiki Soldier: 76/Stadium). Matchups : estimations (Helix Rockets de capacité : explose sur les barrières et le contact), voir data/style-matchups.json."
       },
       {
         "id": "doctor-76",
@@ -2781,14 +3244,19 @@
           "soldier-76-track-and-field",
           "soldier-76-frontliners"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Soldier: 76/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "burst": 0.015,
+          "cc": -0.01,
+          "flying": -0.005,
+          "longRange": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Soldier: 76/Stadium). Matchups : estimations (Biotic Field renforcé : tient son équipe, peu de menace), voir data/style-matchups.json."
       }
     ]
   },
   "torbjorn": {
     "hero": "torbjorn",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.53,
@@ -2849,8 +3317,16 @@
           "torbjorn-hammer-throw",
           "torbjorn-magmini"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Torbjörn/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "melee": 0.02,
+          "dive": 0.02,
+          "mobile": 0.005,
+          "barrier": 0.01,
+          "flying": -0.02,
+          "longRange": -0.01,
+          "burst": -0.005
+        },
+        "sources": "Build d'exemple Blizzard (wiki Torbjörn/Stadium). Matchups : estimations (tourelle de capacité : verrouille le contact et le plongeon), voir data/style-matchups.json."
       },
       {
         "id": "hammer-time",
@@ -2874,8 +3350,14 @@
           "torbjorn-blacksmith",
           "torbjorn-come-get-yer-armor"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Torbjörn/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "melee": 0.015,
+          "dive": 0.01,
+          "barrier": -0.015,
+          "flying": -0.02,
+          "longRange": -0.025
+        },
+        "sources": "Build d'exemple Blizzard (wiki Torbjörn/Stadium). Matchups : estimations (marteau en Overload : domine de près, rien de loin), voir data/style-matchups.json."
       },
       {
         "id": "nailed-it",
@@ -2899,14 +3381,22 @@
           "torbjorn-clocked",
           "torbjorn-dwarlord"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Torbjörn/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.015,
+          "flying": 0.015,
+          "healer": 0.01,
+          "barrier": -0.015,
+          "dive": -0.015,
+          "melee": -0.01,
+          "armor": -0.005
+        },
+        "sources": "Build d'exemple Blizzard (wiki Torbjörn/Stadium). Matchups : estimations (rivets d'arme : pression à distance et sur les volants), voir data/style-matchups.json."
       }
     ]
   },
   "tracer": {
     "hero": "tracer",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.53,
@@ -2958,8 +3448,15 @@
           "tracer-quantum-clip",
           "tracer-temportal"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Tracer/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "healer": 0.015,
+          "armor": -0.02,
+          "barrier": -0.02,
+          "dive": -0.015,
+          "melee": -0.015,
+          "deployables": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Tracer/Stadium). Matchups : estimations (pistolets à puissance d'arme : tue les soigneurs, faible contre armure et boucliers), voir data/style-matchups.json."
       },
       {
         "id": "back-to-the-past",
@@ -2976,8 +3473,14 @@
           "tracer-bullet-time",
           "tracer-auto-recall"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Tracer/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "burst": 0.02,
+          "cc": 0.01,
+          "melee": 0.005,
+          "armor": -0.01,
+          "longRange": -0.005
+        },
+        "sources": "Build d'exemple Blizzard (wiki Tracer/Stadium). Matchups : estimations (Recall qui soigne : survit au burst, peu de dégâts), voir data/style-matchups.json."
       },
       {
         "id": "bomb-s-tickin",
@@ -2994,14 +3497,21 @@
           "tracer-auto-recall",
           "tracer-flash-fist"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Tracer/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "barrier": 0.015,
+          "deployables": 0.01,
+          "armor": 0.01,
+          "melee": 0.005,
+          "dive": -0.005,
+          "longRange": -0.005
+        },
+        "sources": "Build d'exemple Blizzard (wiki Tracer/Stadium). Matchups : estimations (Pulse Bomb de capacité : dégâts fixes contre armure et barrières), voir data/style-matchups.json."
       }
     ]
   },
   "vendetta": {
     "hero": "vendetta",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -3062,8 +3572,15 @@
           "vendetta-apex-bloodlust",
           "vendetta-defiance-core"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Vendetta/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "burst": 0.015,
+          "dive": 0.01,
+          "melee": 0.01,
+          "barrier": 0.005,
+          "flying": -0.015,
+          "cc": -0.02
+        },
+        "sources": "Build d'exemple Blizzard (wiki Vendetta/Stadium). Matchups : estimations (toupie à overhealth : tient le burst, un contrôle l'interrompt), voir data/style-matchups.json."
       },
       {
         "id": "detonation-edge",
@@ -3087,8 +3604,14 @@
           "vendetta-skycut",
           "vendetta-riposte"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Vendetta/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.02,
+          "flying": 0.015,
+          "barrier": 0.015,
+          "deployables": 0.01,
+          "dive": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Vendetta/Stadium). Matchups : estimations (lames explosives de capacité : touche à distance et en l'air), voir data/style-matchups.json."
       },
       {
         "id": "unyielding-berserker",
@@ -3112,14 +3635,22 @@
           "vendetta-riposte",
           "vendetta-exalted-empress"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Vendetta/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "melee": 0.015,
+          "dive": 0.01,
+          "burst": 0.01,
+          "healer": 0.01,
+          "longRange": -0.015,
+          "flying": -0.02,
+          "cc": -0.015
+        },
+        "sources": "Build d'exemple Blizzard (wiki Vendetta/Stadium). Matchups : estimations (pression au contact qui monte avec les éliminations : faible à distance), voir data/style-matchups.json."
       }
     ]
   },
   "winston": {
     "hero": "winston",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.53,
@@ -3178,8 +3709,15 @@
           "winston-pocket-projector",
           "winston-tesla-field"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Winston/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "flying": 0.015,
+          "melee": 0.01,
+          "dive": 0.01,
+          "deployables": 0.01,
+          "longRange": -0.02,
+          "burst": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Winston/Stadium). Matchups : estimations (Tesla d'arme : verrouille le contact et les volants), voir data/style-matchups.json."
       },
       {
         "id": "gorilla-punch",
@@ -3202,8 +3740,14 @@
           "winston-moon-landing",
           "winston-lucheng-launchers"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Winston/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.015,
+          "barrier": 0.015,
+          "burst": 0.005,
+          "flying": -0.015,
+          "cc": -0.015
+        },
+        "sources": "Build d'exemple Blizzard (wiki Winston/Stadium). Matchups : estimations (Jump Pack de capacité : saute sur la ligne arrière, mal contre le contrôle), voir data/style-matchups.json."
       },
       {
         "id": "arc-surge",
@@ -3226,14 +3770,22 @@
           "winston-circuit-breaker",
           "winston-primal-punch"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Winston/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "flying": 0.015,
+          "healer": 0.01,
+          "deployables": 0.005,
+          "melee": -0.005,
+          "dive": -0.015,
+          "burst": -0.01,
+          "barrier": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Winston/Stadium). Matchups : estimations (Tesla de poke : appui à distance, bloqué par les barrières), voir data/style-matchups.json."
       }
     ]
   },
   "wuyang": {
     "hero": "wuyang",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -3286,8 +3838,16 @@
           "wuyang-ripple-sense",
           "wuyang-current-confluence"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Wuyang/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "healer": 0.01,
+          "flying": 0.005,
+          "longRange": 0.005,
+          "dive": -0.02,
+          "melee": -0.015,
+          "burst": -0.015,
+          "barrier": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Wuyang/Stadium). Matchups : estimations (tir principal d'arme : pression sur les soigneurs, fragile au contact), voir data/style-matchups.json."
       },
       {
         "id": "guardian-of-the-tides",
@@ -3304,8 +3864,15 @@
           "wuyang-ebb-and-flow",
           "wuyang-tidal-save"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Wuyang/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "burst": 0.02,
+          "dive": 0.01,
+          "cc": 0.01,
+          "mobile": 0.005,
+          "longRange": -0.01,
+          "flying": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Wuyang/Stadium). Matchups : estimations (vagues de soin : annule le burst, aucune portée), voir data/style-matchups.json."
       },
       {
         "id": "water-bending-master",
@@ -3322,14 +3889,22 @@
           "wuyang-undertow",
           "wuyang-current-confluence"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Wuyang/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "longRange": 0.015,
+          "healer": 0.01,
+          "flying": 0.005,
+          "barrier": 0.005,
+          "dive": -0.015,
+          "melee": -0.015,
+          "burst": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Wuyang/Stadium). Matchups : estimations (orbes d'eau de poke : appui à distance), voir data/style-matchups.json."
       }
     ]
   },
   "zarya": {
     "hero": "zarya",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -3388,8 +3963,16 @@
           "zarya-graviton-anomaly",
           "zarya-pre-workout"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Zarya/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "melee": 0.02,
+          "dive": 0.02,
+          "barrier": 0.01,
+          "burst": 0.015,
+          "cc": 0.005,
+          "longRange": -0.015,
+          "flying": -0.02
+        },
+        "sources": "Build d'exemple Blizzard (wiki Zarya/Stadium). Matchups : estimations (bulles qui blessent : domine le contact, rien contre les volants), voir data/style-matchups.json."
       },
       {
         "id": "limit-breaker",
@@ -3412,8 +3995,15 @@
           "zarya-no-limits",
           "zarya-containment-shield"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Zarya/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "melee": 0.015,
+          "dive": 0.01,
+          "healer": 0.005,
+          "armor": -0.01,
+          "longRange": -0.02,
+          "flying": -0.02
+        },
+        "sources": "Build d'exemple Blizzard (wiki Zarya/Stadium). Matchups : estimations (rayon d'énergie et lifesteal : fort de près, sans portée), voir data/style-matchups.json."
       },
       {
         "id": "projected-projector",
@@ -3436,14 +4026,21 @@
           "zarya-containment-shield",
           "zarya-barrier-benefits"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Zarya/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "burst": 0.02,
+          "longRange": 0.01,
+          "dive": 0.015,
+          "melee": 0.005,
+          "flying": -0.01,
+          "cc": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Zarya/Stadium). Matchups : estimations (bulles de protection d'équipe : annule le burst), voir data/style-matchups.json."
       }
     ]
   },
   "zenyatta": {
     "hero": "zenyatta",
-    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+    "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
     "reviewed": false,
     "stats": {
       "weaponPower": 0.52,
@@ -3504,8 +4101,16 @@
           "zenyatta-enlightenment",
           "zenyatta-inner-peace"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Zenyatta/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "flying": 0.015,
+          "longRange": 0.015,
+          "healer": 0.01,
+          "dive": -0.025,
+          "melee": -0.02,
+          "burst": -0.015,
+          "barrier": -0.01
+        },
+        "sources": "Build d'exemple Blizzard (wiki Zenyatta/Stadium). Matchups : estimations (orbes d'arme : tue à distance et en l'air, fragile au contact), voir data/style-matchups.json."
       },
       {
         "id": "the-iris-consumes",
@@ -3529,8 +4134,15 @@
           "zenyatta-soul-control",
           "zenyatta-discord-inferno"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Zenyatta/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "armor": 0.02,
+          "selfSustain": 0.01,
+          "barrier": 0.01,
+          "dive": -0.01,
+          "melee": -0.01,
+          "cc": -0.02
+        },
+        "sources": "Build d'exemple Blizzard (wiki Zenyatta/Stadium). Matchups : estimations (Discord de capacité : amplifie les gros tanks, Suzu le purge), voir data/style-matchups.json."
       },
       {
         "id": "golden-monk",
@@ -3554,8 +4166,15 @@
           "zenyatta-inner-peace",
           "zenyatta-enlightenment"
         ],
-        "matchups": {},
-        "sources": "Build d'exemple Blizzard (wiki Zenyatta/Stadium). Pas de matchups : génération automatique, à compléter."
+        "matchups": {
+          "dive": 0.015,
+          "melee": 0.015,
+          "burst": 0.01,
+          "cc": 0.005,
+          "longRange": -0.005,
+          "flying": -0.005
+        },
+        "sources": "Build d'exemple Blizzard (wiki Zenyatta/Stadium). Matchups : estimations (Flying Kick en armure : gère le plongeon et le contact), voir data/style-matchups.json."
       }
     ]
   }

@@ -1,6 +1,6 @@
 {
   "hero": "kiriko",
-  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
   "reviewed": false,
   "stats": {
     "weaponPower": 0.51,
@@ -53,8 +53,14 @@
         "kiriko-cleansing-charge",
         "kiriko-our-bikes"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Kiriko/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "cc": 0.015,
+        "burst": 0.01,
+        "dive": 0.01,
+        "flying": -0.005,
+        "longRange": -0.005
+      },
+      "sources": "Build d'exemple Blizzard (wiki Kiriko/Stadium). Matchups : estimations (capacités et ultime renforcés : Suzu purge les debuffs, protège du burst), voir data/style-matchups.json."
     },
     {
       "id": "shrine-maiden",
@@ -70,8 +76,14 @@
         "kiriko-self-care",
         "kiriko-clone-conjuration"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Kiriko/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "burst": 0.015,
+        "melee": 0.005,
+        "cc": 0.005,
+        "longRange": -0.01,
+        "dive": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Kiriko/Stadium). Matchups : estimations (Ofuda renforcés : tient les équipes sous le burst, peu de menace), voir data/style-matchups.json."
     },
     {
       "id": "kanezaka-kunoichi",
@@ -88,8 +100,16 @@
         "kiriko-clone-conjuration",
         "kiriko-keen-kunai"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Kiriko/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "longRange": 0.015,
+        "flying": 0.015,
+        "healer": 0.01,
+        "armor": -0.01,
+        "dive": -0.02,
+        "melee": -0.015,
+        "burst": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Kiriko/Stadium). Matchups : estimations (kunai explosifs : élimine à distance, sans soin ni défense de près), voir data/style-matchups.json."
     }
   ]
 }

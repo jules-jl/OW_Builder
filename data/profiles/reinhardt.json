@@ -1,6 +1,6 @@
 {
   "hero": "reinhardt",
-  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
   "reviewed": false,
   "stats": {
     "weaponPower": 0.52,
@@ -59,8 +59,15 @@
         "reinhardt-barrier-reconstruction",
         "reinhardt-to-me-my-friends"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Reinhardt/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "longRange": 0.02,
+        "burst": 0.015,
+        "crit": 0.01,
+        "flying": -0.015,
+        "melee": -0.01,
+        "cc": -0.015
+      },
+      "sources": "Build d'exemple Blizzard (wiki Reinhardt/Stadium). Matchups : estimations (grande barrière : encaisse le poke et le burst, mal contre les volants), voir data/style-matchups.json."
     },
     {
       "id": "berserkerhardt",
@@ -83,8 +90,14 @@
         "reinhardt-to-me-my-friends",
         "reinhardt-barrier-reconstruction"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Reinhardt/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "melee": 0.015,
+        "dive": 0.015,
+        "burst": -0.01,
+        "longRange": -0.02,
+        "flying": -0.02
+      },
+      "sources": "Build d'exemple Blizzard (wiki Reinhardt/Stadium). Matchups : estimations (marteau rapide : domine la mêlée, rien à distance ni en l'air), voir data/style-matchups.json."
     },
     {
       "id": "flame-of-justice",
@@ -107,8 +120,16 @@
         "reinhardt-blazing-blitz",
         "reinhardt-vroom-boom-boom"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Reinhardt/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "flying": 0.02,
+        "longRange": 0.015,
+        "barrier": 0.015,
+        "deployables": 0.01,
+        "melee": -0.01,
+        "dive": -0.005,
+        "cc": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Reinhardt/Stadium). Matchups : estimations (Fire Strike de portée : touche les volants et les cibles derrière les barrières), voir data/style-matchups.json."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "hero": "reaper",
-  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
   "reviewed": false,
   "stats": {
     "weaponPower": 0.53,
@@ -55,8 +55,16 @@
         "reaper-spirited-to-slay",
         "reaper-wraith-renewal"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "barrier": 0.015,
+        "dive": 0.015,
+        "melee": 0.01,
+        "flying": -0.02,
+        "longRange": -0.02,
+        "cc": -0.015,
+        "burst": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Matchups : estimations (Death Blossom après Shadow Step : zone de choc, vulnérable au contrôle), voir data/style-matchups.json."
     },
     {
       "id": "shotgun-reaping",
@@ -73,8 +81,15 @@
         "reaper-harvest-fest",
         "reaper-trigger-finger"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "melee": 0.02,
+        "dive": 0.02,
+        "armor": -0.015,
+        "barrier": -0.01,
+        "flying": -0.02,
+        "longRange": -0.025
+      },
+      "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Matchups : estimations (fusils à puissance d'arme : domine de près, faible contre l'armure), voir data/style-matchups.json."
     },
     {
       "id": "death-never-dies",
@@ -91,8 +106,14 @@
         "reaper-spirited-to-slay",
         "reaper-wall-of-life-and-death"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "burst": 0.02,
+        "cc": 0.015,
+        "dive": 0.01,
+        "flying": -0.015,
+        "longRange": -0.015
+      },
+      "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Matchups : estimations (Wraith Form renforcée : soin et immunité au contrôle), voir data/style-matchups.json."
     }
   ]
 }

@@ -116,7 +116,7 @@ function Builder({ data, meta, planner }: Loaded) {
         <section class="output" aria-live="polite">
           {profile?.reviewed === false && (
             <p class="warning">
-              Profil généré automatiquement pour {data.hero(profile.hero).name} : les poids viennent du rôle et des builds d'exemple, sans matchups. Les conseils sont moins fiables que pour Junkrat.
+              Profil généré automatiquement pour {data.hero(profile.hero).name} : les poids viennent du rôle et des builds d'exemple, les matchups des styles sont des estimations. Les conseils sont moins fiables que pour Junkrat.
             </p>
           )}
           {stale.length > 0 && (

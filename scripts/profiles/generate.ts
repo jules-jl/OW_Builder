@@ -3,7 +3,7 @@
  * abilities the wiki says each stat applies to, styles from Blizzard's example builds.
  * They are a starting point (`reviewed: false`), not a judgement: matchups are left empty.
  */
-import type { Hero, Item, Profile, Role, Style } from "../../src/data/schema";
+import type { Hero, Item, Profile, Role, Style, StyleMatchupsFile } from "../../src/data/schema";
 import { slugify } from "../wiki/stadium";
 
 type Stats = Record<string, number>;
@@ -148,15 +148,20 @@ export function styleFromBuild(hero: Hero, build: ExampleBuild, base: Profile, i
 }
 
 export const GENERATED_NOTE =
-  "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.";
+  "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.";
 
 /** `powerIds`: the powers that exist; an example build may still name one the patches removed. */
-export function generateProfile(hero: Hero, role: Role, items: Item[], powerIds?: Set<string>): Profile {
+export function generateProfile(hero: Hero, role: Role, items: Item[], powerIds?: Set<string>, styleMatchups?: StyleMatchupsFile): Profile {
   const shares = abilityShares(hero.statInteractions);
   const buyable = items.filter((i) => i.hero === null || i.hero === hero.id);
   const buyableStats = [...new Set(buyable.flatMap((i) => i.buffs.filter((b) => !b.ability).map((b) => b.stat)))];
   const base: Profile = { hero: hero.id, notes: GENERATED_NOTE, reviewed: false, stats: statWeights(hero, role, shares, buyableStats), abilities: shares, styles: [] };
   const byId = new Map(items.map((i) => [i.id, i]));
-  const styles = hero.exampleBuilds.map((b) => styleFromBuild(hero, { ...b, powers: powerIds ? b.powers.filter((id) => powerIds.has(id)) : b.powers }, base, byId));
+  const styles = hero.exampleBuilds.map((b) => {
+    const style = styleFromBuild(hero, { ...b, powers: powerIds ? b.powers.filter((id) => powerIds.has(id)) : b.powers }, base, byId);
+    const written = styleMatchups?.styles[hero.id]?.[style.id];
+    if (!written) return style;
+    return { ...style, matchups: written.matchups, sources: `Build d'exemple Blizzard (wiki ${hero.wikiPage}). Matchups : estimations (${written.why}), voir data/style-matchups.json.` };
+  });
   return { ...base, styles };
 }

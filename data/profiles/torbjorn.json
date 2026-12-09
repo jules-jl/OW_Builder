@@ -1,6 +1,6 @@
 {
   "hero": "torbjorn",
-  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
   "reviewed": false,
   "stats": {
     "weaponPower": 0.53,
@@ -61,8 +61,16 @@
         "torbjorn-hammer-throw",
         "torbjorn-magmini"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Torbjörn/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "melee": 0.02,
+        "dive": 0.02,
+        "mobile": 0.005,
+        "barrier": 0.01,
+        "flying": -0.02,
+        "longRange": -0.01,
+        "burst": -0.005
+      },
+      "sources": "Build d'exemple Blizzard (wiki Torbjörn/Stadium). Matchups : estimations (tourelle de capacité : verrouille le contact et le plongeon), voir data/style-matchups.json."
     },
     {
       "id": "hammer-time",
@@ -86,8 +94,14 @@
         "torbjorn-blacksmith",
         "torbjorn-come-get-yer-armor"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Torbjörn/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "melee": 0.015,
+        "dive": 0.01,
+        "barrier": -0.015,
+        "flying": -0.02,
+        "longRange": -0.025
+      },
+      "sources": "Build d'exemple Blizzard (wiki Torbjörn/Stadium). Matchups : estimations (marteau en Overload : domine de près, rien de loin), voir data/style-matchups.json."
     },
     {
       "id": "nailed-it",
@@ -111,8 +125,16 @@
         "torbjorn-clocked",
         "torbjorn-dwarlord"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Torbjörn/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "longRange": 0.015,
+        "flying": 0.015,
+        "healer": 0.01,
+        "barrier": -0.015,
+        "dive": -0.015,
+        "melee": -0.01,
+        "armor": -0.005
+      },
+      "sources": "Build d'exemple Blizzard (wiki Torbjörn/Stadium). Matchups : estimations (rivets d'arme : pression à distance et sur les volants), voir data/style-matchups.json."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "hero": "orisa",
-  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
   "reviewed": false,
   "stats": {
     "weaponPower": 0.53,
@@ -52,8 +52,14 @@
         "orisa-restortify",
         "orisa-supercharger"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Orisa/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "burst": 0.02,
+        "cc": 0.015,
+        "dive": 0.015,
+        "longRange": -0.01,
+        "flying": -0.015
+      },
+      "sources": "Build d'exemple Blizzard (wiki Orisa/Stadium). Matchups : estimations (Fortify de soutien : immunisé au contrôle, solide contre le burst), voir data/style-matchups.json."
     },
     {
       "id": "overclocked-guardian",
@@ -70,8 +76,14 @@
         "orisa-hooves-of-steel",
         "orisa-restortify"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Orisa/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "melee": 0.02,
+        "dive": 0.015,
+        "cc": 0.01,
+        "longRange": -0.02,
+        "flying": -0.02
+      },
+      "sources": "Build d'exemple Blizzard (wiki Orisa/Stadium). Matchups : estimations (Overheat qui brûle : punit le contact, faible à distance), voir data/style-matchups.json."
     },
     {
       "id": "spin-to-win",
@@ -88,8 +100,15 @@
         "orisa-spynstem-update",
         "orisa-oladele-copter-blades"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Orisa/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "longRange": 0.02,
+        "flying": 0.01,
+        "dive": 0.01,
+        "burst": 0.015,
+        "melee": 0.005,
+        "cc": -0.02
+      },
+      "sources": "Build d'exemple Blizzard (wiki Orisa/Stadium). Matchups : estimations (Javelin Spin qui renvoie les projectiles : mal contre un contrôle qui l'interrompt), voir data/style-matchups.json."
     }
   ]
 }

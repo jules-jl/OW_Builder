@@ -59,8 +59,16 @@
         "soldier-76-on-me",
         "soldier-76-chaingun"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Soldier: 76/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "flying": 0.015,
+        "mobile": 0.015,
+        "longRange": 0.01,
+        "dive": 0.01,
+        "barrier": -0.015,
+        "melee": -0.01,
+        "cc": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Soldier: 76/Stadium). Matchups : estimations (Visor en continu : touche les cibles mobiles et volantes), voir data/style-matchups.json."
     },
     {
       "id": "rocketeer",
@@ -77,8 +85,15 @@
         "soldier-76-hunker-down",
         "soldier-76-aura-cloud"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Soldier: 76/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "barrier": 0.02,
+        "deployables": 0.015,
+        "flying": 0.01,
+        "dive": 0.01,
+        "longRange": -0.005,
+        "mobile": -0.005
+      },
+      "sources": "Build d'exemple Blizzard (wiki Soldier: 76/Stadium). Matchups : estimations (Helix Rockets de capacité : explose sur les barrières et le contact), voir data/style-matchups.json."
     },
     {
       "id": "doctor-76",
@@ -101,8 +116,13 @@
         "soldier-76-track-and-field",
         "soldier-76-frontliners"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Soldier: 76/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "burst": 0.015,
+        "cc": -0.01,
+        "flying": -0.005,
+        "longRange": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Soldier: 76/Stadium). Matchups : estimations (Biotic Field renforcé : tient son équipe, peu de menace), voir data/style-matchups.json."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "hero": "cassidy",
-  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
   "reviewed": false,
   "stats": {
     "weaponPower": 0.52,
@@ -59,8 +59,14 @@
         "cassidy-silver-bullet",
         "cassidy-bullseye"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Cassidy/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "longRange": 0.01,
+        "flying": 0.015,
+        "melee": 0.01,
+        "barrier": -0.015,
+        "burst": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Cassidy/Stadium). Matchups : estimations (duel au revolver : bon contre les volants et à distance moyenne), voir data/style-matchups.json."
     },
     {
       "id": "what-time-is-it",
@@ -83,8 +89,16 @@
         "cassidy-hot-potato",
         "cassidy-think-flasht"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Cassidy/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "dive": 0.025,
+        "melee": 0.02,
+        "mobile": 0.01,
+        "burst": 0.01,
+        "flying": -0.02,
+        "longRange": -0.015,
+        "cc": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Cassidy/Stadium). Matchups : estimations (Flashbang et Deadeye : stoppe le plongeon, faible face aux volants et aux tireurs), voir data/style-matchups.json."
     },
     {
       "id": "bullet-train",
@@ -107,8 +121,15 @@
         "cassidy-buck-wild",
         "cassidy-bullseye"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Cassidy/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "melee": 0.02,
+        "dive": 0.02,
+        "armor": -0.01,
+        "flying": -0.015,
+        "longRange": -0.025,
+        "barrier": -0.02
+      },
+      "sources": "Build d'exemple Blizzard (wiki Cassidy/Stadium). Matchups : estimations (Fan the Hammer à puissance d'arme : dissuade le corps à corps, aucune portée), voir data/style-matchups.json."
     }
   ]
 }

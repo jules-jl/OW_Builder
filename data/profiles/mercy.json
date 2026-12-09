@@ -1,6 +1,6 @@
 {
   "hero": "mercy",
-  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
   "reviewed": false,
   "stats": {
     "weaponPower": 0.51,
@@ -64,8 +64,14 @@
         "mercy-double-dose",
         "mercy-supply-surge"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Mercy/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "burst": 0.02,
+        "dive": 0.01,
+        "flying": 0.01,
+        "longRange": 0.005,
+        "cc": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Mercy/Stadium). Matchups : estimations (Guardian Angel de capacité : fuit le burst, mal contre le contrôle), voir data/style-matchups.json."
     },
     {
       "id": "angelic-healer",
@@ -90,8 +96,14 @@
         "mercy-angelic-acrobatics",
         "mercy-serenity"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Mercy/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "dive": -0.015,
+        "burst": -0.01,
+        "longRange": -0.01,
+        "flying": -0.01,
+        "cc": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Mercy/Stadium). Matchups : estimations (soin d'arme au maximum : sans mobilité supplémentaire), voir data/style-matchups.json."
     },
     {
       "id": "pocket-angel",
@@ -116,8 +128,14 @@
         "mercy-distortion",
         "mercy-first-responder"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Mercy/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "burst": 0.01,
+        "flying": 0.005,
+        "longRange": 0.005,
+        "dive": -0.01,
+        "melee": -0.005
+      },
+      "sources": "Build d'exemple Blizzard (wiki Mercy/Stadium). Matchups : estimations (boost de dégâts : accentue les alliés qui tuent), voir data/style-matchups.json."
     }
   ]
 }

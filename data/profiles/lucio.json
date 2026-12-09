@@ -1,6 +1,6 @@
 {
   "hero": "lucio",
-  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple ; matchups des styles dans data/style-matchups.json. À relire : passer reviewed à true une fois ajusté.",
   "reviewed": false,
   "stats": {
     "weaponPower": 0.53,
@@ -58,8 +58,15 @@
         "lucio-crowd-pleaser",
         "lucio-fast-forward"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Lúcio/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "dive": 0.015,
+        "melee": 0.02,
+        "flying": -0.015,
+        "longRange": -0.02,
+        "cc": -0.01,
+        "deployables": -0.005
+      },
+      "sources": "Build d'exemple Blizzard (wiki Lúcio/Stadium). Matchups : estimations (Soundwave de capacité : repousse le contact, aucune portée), voir data/style-matchups.json."
     },
     {
       "id": "speed-demon",
@@ -75,8 +82,17 @@
         "lucio-vivace",
         "lucio-reverb"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Lúcio/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "longRange": 0.015,
+        "healer": 0.01,
+        "mobile": 0.01,
+        "flying": 0.005,
+        "dive": -0.01,
+        "melee": -0.01,
+        "burst": -0.015,
+        "barrier": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Lúcio/Stadium). Matchups : estimations (mobilité et burst d'arme : prend les flancs, fragile en retour), voir data/style-matchups.json."
     },
     {
       "id": "audio-medic",
@@ -99,8 +115,14 @@
         "lucio-megaphone",
         "lucio-hip-hop"
       ],
-      "matchups": {},
-      "sources": "Build d'exemple Blizzard (wiki Lúcio/Stadium). Pas de matchups : génération automatique, à compléter."
+      "matchups": {
+        "burst": 0.02,
+        "dive": 0.01,
+        "cc": 0.005,
+        "longRange": -0.015,
+        "flying": -0.01
+      },
+      "sources": "Build d'exemple Blizzard (wiki Lúcio/Stadium). Matchups : estimations (soins et mini-barrières : encaisse le burst, peu de pression), voir data/style-matchups.json."
     }
   ]
 }
