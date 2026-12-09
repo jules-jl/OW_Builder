@@ -1,0 +1,114 @@
+{
+  "hero": "ashe",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "reviewed": false,
+  "stats": {
+    "weaponPower": 0.52,
+    "attackSpeed": 0.47,
+    "maxAmmo": 0.09,
+    "reloadSpeed": 0.12,
+    "weaponLifesteal": 0.1,
+    "meleeDamage": 0,
+    "abilityPower": 0.38,
+    "cooldownReduction": 0.33,
+    "abilityLifesteal": 0.08,
+    "negativeEffectDuration": -0.02,
+    "incomingNegativeEffectDuration": -0.02,
+    "health": 0.12,
+    "armor": 0.14,
+    "shields": 0.13,
+    "healthArmorShields": 0.35,
+    "moveSpeed": 0.12,
+    "abilityDamageReduction": 0.3,
+    "weaponDamageReduction": 0.3,
+    "criticalDamage": 0.1,
+    "criticalDamageReduction": 0.03,
+    "knockbackResist": 0.01,
+    "slowResist": 0.02,
+    "ultimateCostReduction": 0.2,
+    "startingUltimateCharge": 0.06,
+    "gadgetCooldownReduction": 0.03,
+    "increasedDamageToBarriersAndDeployables": 0.01
+  },
+  "abilities": {
+    "The Viper": 0.46,
+    "Take Aim (ADS)": 0.15,
+    "Coach Gun": 0.15,
+    "Dynamite": 0.15,
+    "B.O.B.": 0.08
+  },
+  "styles": [
+    {
+      "id": "hot-dynamite",
+      "name": "Hot Dynamite",
+      "description": "Burn the world down with Dynamites upgraded by Ability Power.",
+      "stats": {
+        "weaponPower": 0.21,
+        "abilityPower": 0.61
+      },
+      "abilities": {
+        "The Viper": 0.33,
+        "Take Aim (ADS)": 0.11,
+        "Coach Gun": 0.18,
+        "Dynamite": 0.32,
+        "B.O.B.": 0.06
+      },
+      "powers": [
+        "ashe-controlled-boom",
+        "ashe-out-with-a-bang",
+        "ashe-stacked-sticks",
+        "ashe-my-business-my-rules"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Ashe/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "full-bore",
+      "name": "Full Bore",
+      "description": "With Weapon Power and Ammo aplenty, The Viper bites badder than ever. If that don't do the trick, finish with this suped up Coach Gun's killer kick.",
+      "stats": {
+        "weaponPower": 0.83,
+        "abilityPower": 0.15
+      },
+      "abilities": {
+        "The Viper": 0.47,
+        "Take Aim (ADS)": 0.11,
+        "Coach Gun": 0.25,
+        "Dynamite": 0.11,
+        "B.O.B.": 0.06
+      },
+      "powers": [
+        "ashe-calamity",
+        "ashe-what-in-tarnation",
+        "ashe-double-barreled",
+        "ashe-reload-therapy"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Ashe/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "b-o-b-operator",
+      "name": "B.O.B. Operator",
+      "description": "Have B.O.B. and Dynamites handle your dirty work, and imbue them with Ability Power!",
+      "stats": {
+        "weaponPower": 0.22,
+        "abilityPower": 0.6
+      },
+      "abilities": {
+        "The Viper": 0.33,
+        "Take Aim (ADS)": 0.11,
+        "Coach Gun": 0.18,
+        "Dynamite": 0.25,
+        "B.O.B.": 0.13
+      },
+      "powers": [
+        "ashe-b-o-b-jr",
+        "ashe-pinb-o-b",
+        "ashe-out-with-a-bang",
+        "ashe-my-business-my-rules"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Ashe/Stadium). Pas de matchups : génération automatique, à compléter."
+    }
+  ]
+}

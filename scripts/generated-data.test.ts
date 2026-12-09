@@ -25,6 +25,16 @@ describe("public/data", () => {
     }
   });
 
+  it("has a profile for every hero, with a weight for the main stats", () => {
+    const profiles = ProfilesFile.parse(profilesJson);
+    for (const hero of heroes) {
+      const p = profiles[hero.id];
+      expect(p, hero.id).toBeDefined();
+      expect(p!.stats.health, hero.id).toBeGreaterThan(0);
+      expect(Object.values(p!.abilities).reduce((a, b) => a + b, 0), hero.id).toBeCloseTo(1, 0);
+    }
+  });
+
   it("only references known ids", () => {
     const heroIds = new Set(heroes.map((h) => h.id));
     const ids = new Set([...items, ...powers].map((e) => e.id));
@@ -51,9 +61,9 @@ describe("public/data hand-written parts", () => {
     for (const i of items) expect(tags.items[i.id], i.id).toBeDefined();
   });
 
-  it("has valid rules and the Junkrat and Soldier: 76 profiles", () => {
+  it("has valid rules, and Junkrat and Soldier: 76 are hand-written profiles", () => {
     expect(Rules.parse(rulesJson).maxItems).toBe(6);
-    expect(Object.keys(profiles).sort()).toEqual(["junkrat", "soldier-76"]);
+    for (const id of ["junkrat", "soldier-76"]) expect(profiles[id]?.reviewed, id).not.toBe(false);
   });
 
   it("only counters with item tags that some item has", () => {

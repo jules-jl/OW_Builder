@@ -1,0 +1,122 @@
+{
+  "hero": "brigitte",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "reviewed": false,
+  "stats": {
+    "weaponPower": 0.52,
+    "attackSpeed": 0.47,
+    "maxAmmo": 0,
+    "reloadSpeed": 0,
+    "weaponLifesteal": 0.1,
+    "meleeDamage": 0.02,
+    "abilityPower": 0.38,
+    "cooldownReduction": 0.33,
+    "abilityLifesteal": 0.08,
+    "negativeEffectDuration": -0.02,
+    "incomingNegativeEffectDuration": -0.02,
+    "health": 0.14,
+    "armor": 0.12,
+    "shields": 0.12,
+    "healthArmorShields": 0.35,
+    "moveSpeed": 0.12,
+    "abilityDamageReduction": 0.3,
+    "weaponDamageReduction": 0.3,
+    "criticalDamage": 0.03,
+    "criticalDamageReduction": 0.03,
+    "knockbackResist": 0.01,
+    "slowResist": 0.02,
+    "ultimateCostReduction": 0.25,
+    "startingUltimateCharge": 0.08,
+    "gadgetCooldownReduction": 0.03,
+    "increasedDamageToBarriersAndDeployables": 0
+  },
+  "abilities": {
+    "Rocket Flail": 0.61,
+    "Shield Bash": 0.08,
+    "Whip Shot": 0.08,
+    "Repair Pack": 0.08,
+    "Rally": 0.08,
+    "Inspire": 0.04,
+    "Barrier Shield": 0.02
+  },
+  "styles": [
+    {
+      "id": "crusader-of-retribution",
+      "name": "Crusader of retribution",
+      "description": "Sustain in the midst of battle with your Flail sharpened by Weapon Power!",
+      "stats": {
+        "weaponPower": 0.78,
+        "abilityPower": 0.19
+      },
+      "abilities": {
+        "Rocket Flail": 0.51,
+        "Shield Bash": 0.15,
+        "Whip Shot": 0.07,
+        "Repair Pack": 0.15,
+        "Rally": 0.07,
+        "Inspire": 0.03,
+        "Barrier Shield": 0.02
+      },
+      "powers": [
+        "brigitte-whirlwhip",
+        "brigitte-righteous-cleave",
+        "brigitte-burst-aid",
+        "brigitte-aura-farming"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Brigitte/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "lash-and-bash",
+      "name": "Lash and bash",
+      "description": "Condemn your enemies with long range Whip Shots, hardened with Ability Power!",
+      "stats": {
+        "weaponPower": 0.21,
+        "abilityPower": 0.61
+      },
+      "abilities": {
+        "Rocket Flail": 0.51,
+        "Shield Bash": 0.07,
+        "Whip Shot": 0.15,
+        "Repair Pack": 0.07,
+        "Rally": 0.15,
+        "Inspire": 0.03,
+        "Barrier Shield": 0.02
+      },
+      "powers": [
+        "brigitte-god-ray",
+        "brigitte-maces-to-faces",
+        "brigitte-skoldkastning",
+        "brigitte-packstacker"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Brigitte/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "first-responder",
+      "name": "First responder",
+      "description": "Manage your Ability Power empowered Repair Packs across many allies!",
+      "stats": {
+        "weaponPower": 0.21,
+        "abilityPower": 0.61
+      },
+      "abilities": {
+        "Rocket Flail": 0.47,
+        "Shield Bash": 0.06,
+        "Whip Shot": 0.06,
+        "Repair Pack": 0.29,
+        "Rally": 0.06,
+        "Inspire": 0.03,
+        "Barrier Shield": 0.02
+      },
+      "powers": [
+        "brigitte-packstacker",
+        "brigitte-optimizer",
+        "brigitte-skoldkastning",
+        "brigitte-aura-farming"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Brigitte/Stadium). Pas de matchups : génération automatique, à compléter."
+    }
+  ]
+}

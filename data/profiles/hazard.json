@@ -1,0 +1,115 @@
+{
+  "hero": "hazard",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "reviewed": false,
+  "stats": {
+    "weaponPower": 0.53,
+    "attackSpeed": 0.47,
+    "maxAmmo": 0.09,
+    "reloadSpeed": 0.12,
+    "weaponLifesteal": 0.1,
+    "meleeDamage": 0,
+    "abilityPower": 0.37,
+    "cooldownReduction": 0.32,
+    "abilityLifesteal": 0.08,
+    "negativeEffectDuration": -0.02,
+    "incomingNegativeEffectDuration": -0.02,
+    "health": 0.2,
+    "armor": 0.22,
+    "shields": 0.2,
+    "healthArmorShields": 0.55,
+    "moveSpeed": 0.08,
+    "abilityDamageReduction": 0.4,
+    "weaponDamageReduction": 0.4,
+    "criticalDamage": 0.03,
+    "criticalDamageReduction": 0.05,
+    "knockbackResist": 0.05,
+    "slowResist": 0.04,
+    "ultimateCostReduction": 0.2,
+    "startingUltimateCharge": 0.06,
+    "gadgetCooldownReduction": 0.03,
+    "increasedDamageToBarriersAndDeployables": 0.03,
+    "extraSpikeGuardResource": 0
+  },
+  "abilities": {
+    "Bonespur": 0.62,
+    "Spike Guard": 0.11,
+    "Violent Leap": 0.11,
+    "Jagged Wall": 0.11,
+    "Downpour": 0.05
+  },
+  "styles": [
+    {
+      "id": "double-fire",
+      "name": "Double Fire",
+      "description": "Leap in and blast away from your Bonespur. Weapon Power build with high mobility.",
+      "stats": {
+        "weaponPower": 0.85,
+        "abilityPower": 0.15
+      },
+      "abilities": {
+        "Bonespur": 0.59,
+        "Spike Guard": 0.15,
+        "Violent Leap": 0.08,
+        "Jagged Wall": 0.15,
+        "Downpour": 0.04
+      },
+      "powers": [
+        "hazard-barbed-shot",
+        "hazard-bonerot",
+        "hazard-twin-fang",
+        "hazard-juiced"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Hazard/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "wall-of-pain",
+      "name": "Wall of Pain",
+      "description": "Build large walls with extra area and knockback damage, strengthened by Ability Power.",
+      "stats": {
+        "weaponPower": 0.21,
+        "abilityPower": 0.59
+      },
+      "abilities": {
+        "Bonespur": 0.48,
+        "Spike Guard": 0.08,
+        "Violent Leap": 0.08,
+        "Jagged Wall": 0.32,
+        "Downpour": 0.04
+      },
+      "powers": [
+        "hazard-off-the-wall",
+        "hazard-fortress",
+        "hazard-juiced",
+        "hazard-bunny-hop"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Hazard/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "needle-business",
+      "name": "Needle Business",
+      "description": "Become a walking cactus of doom, shred anything that gets close, and sharpen your spikes with Ability Power.",
+      "stats": {
+        "weaponPower": 0.21,
+        "abilityPower": 0.59
+      },
+      "abilities": {
+        "Bonespur": 0.52,
+        "Spike Guard": 0.09,
+        "Violent Leap": 0.18,
+        "Jagged Wall": 0.18,
+        "Downpour": 0.04
+      },
+      "powers": [
+        "hazard-boomslang-s-blaster",
+        "hazard-woof-woof",
+        "hazard-needle-storm",
+        "hazard-off-the-wall"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Hazard/Stadium). Pas de matchups : génération automatique, à compléter."
+    }
+  ]
+}

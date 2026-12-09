@@ -1,0 +1,98 @@
+{
+  "hero": "reaper",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "reviewed": false,
+  "stats": {
+    "weaponPower": 0.53,
+    "attackSpeed": 0.47,
+    "maxAmmo": 0.09,
+    "reloadSpeed": 0.12,
+    "weaponLifesteal": 0.1,
+    "meleeDamage": 0,
+    "abilityPower": 0.37,
+    "cooldownReduction": 0.32,
+    "abilityLifesteal": 0.08,
+    "negativeEffectDuration": -0.02,
+    "incomingNegativeEffectDuration": -0.02,
+    "health": 0.12,
+    "armor": 0.14,
+    "shields": 0.13,
+    "healthArmorShields": 0.35,
+    "moveSpeed": 0.12,
+    "abilityDamageReduction": 0.3,
+    "weaponDamageReduction": 0.3,
+    "criticalDamage": 0.1,
+    "criticalDamageReduction": 0.03,
+    "knockbackResist": 0.01,
+    "slowResist": 0.02,
+    "ultimateCostReduction": 0.2,
+    "startingUltimateCharge": 0.06,
+    "gadgetCooldownReduction": 0.03,
+    "increasedDamageToBarriersAndDeployables": 0.01,
+    "moveSpeedDuringDeathBlossom": 0,
+    "moveSpeedDuringWraithForm": 0
+  },
+  "abilities": {
+    "Hellfire Shotguns": 0.62,
+    "Dire Triggers": 0.11,
+    "Wraith Form": 0.11,
+    "Shadow Step": 0.11,
+    "Death Blossom": 0.05
+  },
+  "styles": [
+    {
+      "id": "die-die-die",
+      "name": "Die... Die... Die!",
+      "description": "Eliminate your foes with [Death Blossom] after your [Shadow Step]. Sustain yourself with Lifesteal.",
+      "stats": {
+        "weaponPower": 0.21,
+        "abilityPower": 0.59
+      },
+      "abilities": {},
+      "powers": [
+        "reaper-death-step",
+        "reaper-strangle-step",
+        "reaper-spirited-to-slay",
+        "reaper-wraith-renewal"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "shotgun-reaping",
+      "name": "Shotgun Reaping",
+      "description": "Excel in close quarters with Weapon Power enhanced Shotguns, ramping up power as the fight goes on.",
+      "stats": {
+        "weaponPower": 0.85,
+        "abilityPower": 0.15
+      },
+      "abilities": {},
+      "powers": [
+        "reaper-revolving-ruin",
+        "reaper-shrouded-shrapnel",
+        "reaper-harvest-fest",
+        "reaper-trigger-finger"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "death-never-dies",
+      "name": "Death Never Dies",
+      "description": "Enhance the power of [Wraith Form], increasing your self healing and disrupting your enemies on the battlefield.",
+      "stats": {
+        "weaponPower": 0.8,
+        "abilityPower": 0.19
+      },
+      "abilities": {},
+      "powers": [
+        "reaper-wraith-renewal",
+        "reaper-hellshroud",
+        "reaper-spirited-to-slay",
+        "reaper-wall-of-life-and-death"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Reaper/Stadium). Pas de matchups : génération automatique, à compléter."
+    }
+  ]
+}

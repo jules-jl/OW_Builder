@@ -578,7 +578,7 @@
     "ana-pinpoint-prescription": {
       "counters": [],
       "adds": {
-        "crit": 1
+        "healer": 1
       }
     },
     "ana-comfy-cloud": {
@@ -655,13 +655,8 @@
       "adds": {}
     },
     "ashe-what-in-tarnation": {
-      "counters": [
-        "antiAir",
-        "crowdControl"
-      ],
-      "adds": {
-        "cc": 1
-      }
+      "counters": [],
+      "adds": {}
     },
     "ashe-controlled-boom": {
       "counters": [],
@@ -906,9 +901,7 @@
       }
     },
     "doomfist-slam-wham": {
-      "counters": [
-        "antiAir"
-      ],
+      "counters": [],
       "adds": {}
     },
     "doomfist-boomfist": {
@@ -929,9 +922,7 @@
       "counters": [
         "antiAir"
       ],
-      "adds": {
-        "flying": 1
-      }
+      "adds": {}
     },
     "doomfist-block-party": {
       "counters": [],
@@ -991,9 +982,7 @@
       "adds": {}
     },
     "freja-lille-f-lde": {
-      "counters": [
-        "antiAir"
-      ],
+      "counters": [],
       "adds": {
         "flying": 1,
         "cc": 1
@@ -1026,8 +1015,7 @@
     "genji-hanamura-healing": {
       "counters": [],
       "adds": {
-        "overhealth": 1,
-        "crit": 1
+        "overhealth": 1
       }
     },
     "genji-laceration": {
@@ -1042,9 +1030,7 @@
     },
     "genji-deflect-o-bot": {
       "counters": [],
-      "adds": {
-        "crit": 1
-      }
+      "adds": {}
     },
     "genji-forged-under-fire": {
       "counters": [],
@@ -1067,9 +1053,7 @@
       }
     },
     "genji-dragon-s-breath": {
-      "counters": [
-        "antiAir"
-      ],
+      "counters": [],
       "adds": {
         "burst": 1
       }
@@ -1409,9 +1393,7 @@
     },
     "kiriko-keen-kunai": {
       "counters": [],
-      "adds": {
-        "crit": 1
-      }
+      "adds": {}
     },
     "kiriko-cash-cow": {
       "counters": [],
@@ -1494,16 +1476,13 @@
     "lucio-radio-edit": {
       "counters": [],
       "adds": {
-        "overhealth": 1,
-        "barrier": 1
+        "overhealth": 1
       }
     },
     "lucio-hip-hop": {
-      "counters": [
-        "antiAir"
-      ],
+      "counters": [],
       "adds": {
-        "flying": 1
+        "mobile": 1
       }
     },
     "lucio-vivace": {
@@ -1525,7 +1504,6 @@
     "lucio-beat-drop": {
       "counters": [],
       "adds": {
-        "barrier": 1,
         "burst": 1
       }
     },
@@ -1794,13 +1772,13 @@
     "pharah-blitz-barrage": {
       "counters": [],
       "adds": {
-        "mobile": 1
+        "burst": 1
       }
     },
     "pharah-carpet-bomb": {
       "counters": [],
       "adds": {
-        "mobile": 1
+        "burst": 1
       }
     },
     "pharah-recursion-battery": {
@@ -1828,11 +1806,8 @@
       }
     },
     "pharah-nosedive": {
-      "counters": [
-        "antiAir"
-      ],
+      "counters": [],
       "adds": {
-        "flying": 1,
         "mobile": 1
       }
     },
@@ -1964,9 +1939,7 @@
       }
     },
     "reaper-wretched-wings": {
-      "counters": [
-        "antiAir"
-      ],
+      "counters": [],
       "adds": {
         "flying": 1
       }
@@ -2205,9 +2178,7 @@
     },
     "soldier-76-biotic-bullseye": {
       "counters": [],
-      "adds": {
-        "crit": 1
-      }
+      "adds": {}
     },
     "soldier-76-frontliners": {
       "counters": [],
@@ -2297,11 +2268,8 @@
       "adds": {}
     },
     "tracer-blink-hop": {
-      "counters": [
-        "antiAir"
-      ],
+      "counters": [],
       "adds": {
-        "flying": 1,
         "mobile": 1
       }
     },
@@ -2392,9 +2360,7 @@
       }
     },
     "vendetta-overloaded-strike": {
-      "counters": [
-        "antiAir"
-      ],
+      "counters": [],
       "adds": {
         "burst": 1
       }
@@ -2482,12 +2448,8 @@
       }
     },
     "winston-lucheng-launchers": {
-      "counters": [
-        "antiAir"
-      ],
-      "adds": {
-        "flying": 1
-      }
+      "counters": [],
+      "adds": {}
     },
     "winston-primal-slam": {
       "counters": [],
@@ -2537,12 +2499,8 @@
       "adds": {}
     },
     "wuyang-splash-strike": {
-      "counters": [
-        "antiAir"
-      ],
-      "adds": {
-        "flying": 1
-      }
+      "counters": [],
+      "adds": {}
     },
     "wuyang-tidal-save": {
       "counters": [],
@@ -2627,12 +2585,8 @@
       "adds": {}
     },
     "zenyatta-flying-kick": {
-      "counters": [
-        "antiAir",
-        "crowdControl"
-      ],
+      "counters": [],
       "adds": {
-        "flying": 1,
         "mobile": 1,
         "burst": 1
       }

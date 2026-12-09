@@ -1,0 +1,96 @@
+{
+  "hero": "wuyang",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "reviewed": false,
+  "stats": {
+    "weaponPower": 0.52,
+    "attackSpeed": 0.47,
+    "maxAmmo": 0,
+    "reloadSpeed": 0.12,
+    "weaponLifesteal": 0.1,
+    "meleeDamage": 0,
+    "abilityPower": 0.38,
+    "cooldownReduction": 0.33,
+    "abilityLifesteal": 0.08,
+    "negativeEffectDuration": -0.02,
+    "incomingNegativeEffectDuration": -0.02,
+    "health": 0.14,
+    "armor": 0.12,
+    "shields": 0.12,
+    "healthArmorShields": 0.35,
+    "moveSpeed": 0.12,
+    "abilityDamageReduction": 0.3,
+    "weaponDamageReduction": 0.3,
+    "criticalDamage": 0.03,
+    "criticalDamageReduction": 0.03,
+    "knockbackResist": 0.01,
+    "slowResist": 0.02,
+    "ultimateCostReduction": 0.25,
+    "startingUltimateCharge": 0.08,
+    "gadgetCooldownReduction": 0.03,
+    "increasedDamageToBarriersAndDeployables": 0
+  },
+  "abilities": {
+    "Xuanwu Staff": 0.46,
+    "Restorative Stream": 0.15,
+    "Rushing Torrent": 0.15,
+    "Guardian Wave": 0.15,
+    "Tidal Blast": 0.08
+  },
+  "styles": [
+    {
+      "id": "water-machine-gun",
+      "name": "Water Machine Gun",
+      "description": "Blast away your primary fire using Weapon Power while sliding around on your [Rushing Torrent].",
+      "stats": {
+        "weaponPower": 0.83,
+        "abilityPower": 0.15
+      },
+      "abilities": {},
+      "powers": [
+        "wuyang-paindrops",
+        "wuyang-undertow",
+        "wuyang-ripple-sense",
+        "wuyang-current-confluence"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Wuyang/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "guardian-of-the-tides",
+      "name": "Guardian of the Tides",
+      "description": "Heal your team with powerful waves that can mend their wounds instantly, using Ability Power.",
+      "stats": {
+        "weaponPower": 0.21,
+        "abilityPower": 0.61
+      },
+      "abilities": {},
+      "powers": [
+        "wuyang-waveshatter",
+        "wuyang-splash-strike",
+        "wuyang-ebb-and-flow",
+        "wuyang-tidal-save"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Wuyang/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "water-bending-master",
+      "name": "Water Bending Master",
+      "description": "Poke your enemies from far and keep the backline safe. Surf around and heal your allies with Weapon Power while shooting empowered water orbs.",
+      "stats": {
+        "weaponPower": 0.82,
+        "abilityPower": 0.16
+      },
+      "abilities": {},
+      "powers": [
+        "wuyang-bifurcation",
+        "wuyang-tidal-save",
+        "wuyang-undertow",
+        "wuyang-current-confluence"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Wuyang/Stadium). Pas de matchups : génération automatique, à compléter."
+    }
+  ]
+}

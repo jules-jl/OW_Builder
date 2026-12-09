@@ -1,0 +1,41 @@
+{
+  "hero": "jetpack-cat",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "reviewed": false,
+  "stats": {
+    "weaponPower": 0.52,
+    "attackSpeed": 0.47,
+    "maxAmmo": 0.09,
+    "reloadSpeed": 0.12,
+    "weaponLifesteal": 0.1,
+    "meleeDamage": 0,
+    "abilityPower": 0.38,
+    "cooldownReduction": 0.33,
+    "abilityLifesteal": 0.08,
+    "negativeEffectDuration": -0.02,
+    "incomingNegativeEffectDuration": -0.02,
+    "health": 0.14,
+    "armor": 0.12,
+    "shields": 0.12,
+    "healthArmorShields": 0.35,
+    "moveSpeed": 0.12,
+    "abilityDamageReduction": 0.3,
+    "weaponDamageReduction": 0.3,
+    "criticalDamage": 0.03,
+    "criticalDamageReduction": 0.03,
+    "knockbackResist": 0.01,
+    "slowResist": 0.02,
+    "ultimateCostReduction": 0.25,
+    "startingUltimateCharge": 0.08,
+    "gadgetCooldownReduction": 0.03,
+    "increasedDamageToBarriersAndDeployables": 0
+  },
+  "abilities": {
+    "Biotic Pawjectiles": 0.61,
+    "Lifeline": 0.15,
+    "Purr": 0.15,
+    "Catnapper": 0.07,
+    "Frenetic Flight": 0.02
+  },
+  "styles": []
+}

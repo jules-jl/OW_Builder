@@ -132,7 +132,7 @@ describe("planMatch: scenarios", () => {
   });
 
   it("refuses a hero without a profile", () => {
-    expect(() => planMatch(data, { hero: "ana", mode: "quickplay", enemies: ["moira"] })).toThrow(/No profile for hero "ana"/);
+    expect(() => planMatch(data, { hero: "nobody", mode: "quickplay", enemies: ["moira"] })).toThrow(/No profile for hero "nobody"/);
   });
 });
 
@@ -183,7 +183,9 @@ describe("planMatch: Junkrat's styles", () => {
   });
 
   it("has no style for a hero whose profile has none", () => {
-    expect(soldierQuickplay.style).toBeNull();
-    expect(soldierQuickplay.styles).toEqual([]);
+    // Jetpack Cat has no example build on the wiki, so its generated profile has no style.
+    const plan = planMatch(data, { hero: "jetpack-cat", mode: "quickplay", enemies: ["ana"] });
+    expect(plan.style).toBeNull();
+    expect(plan.styles).toEqual([]);
   });
 });

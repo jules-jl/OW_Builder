@@ -115,6 +115,6 @@ describe("committed hand-written data", () => {
   it("is valid", async () => {
     const data = await loadManualData();
     expect(data.rules.modes.competitive.powerRounds).toEqual([1, 2, 4, 6]);
-    expect(data.profiles.map((p) => p.hero)).toEqual(["junkrat", "soldier-76"]);
+    expect(data.profiles.map((p) => p.hero)).toEqual(expect.arrayContaining(["junkrat", "soldier-76"]));
   });
 });

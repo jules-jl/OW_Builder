@@ -1,0 +1,95 @@
+{
+  "hero": "orisa",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "reviewed": false,
+  "stats": {
+    "weaponPower": 0.53,
+    "attackSpeed": 0.47,
+    "maxAmmo": 0,
+    "reloadSpeed": 0,
+    "weaponLifesteal": 0.1,
+    "meleeDamage": 0,
+    "abilityPower": 0.37,
+    "cooldownReduction": 0.32,
+    "abilityLifesteal": 0.08,
+    "negativeEffectDuration": -0.02,
+    "incomingNegativeEffectDuration": -0.02,
+    "health": 0.2,
+    "armor": 0.22,
+    "shields": 0.2,
+    "healthArmorShields": 0.55,
+    "moveSpeed": 0.08,
+    "abilityDamageReduction": 0.4,
+    "weaponDamageReduction": 0.4,
+    "criticalDamage": 0.03,
+    "criticalDamageReduction": 0.05,
+    "knockbackResist": 0.05,
+    "slowResist": 0.04,
+    "ultimateCostReduction": 0.2,
+    "startingUltimateCharge": 0.06,
+    "gadgetCooldownReduction": 0.03,
+    "increasedDamageToBarriersAndDeployables": 0.03
+  },
+  "abilities": {
+    "Augmented Fusion Driver": 0.62,
+    "Energy Javelin": 0.11,
+    "Fortify": 0.11,
+    "Javelin Spin": 0.11,
+    "Terra Surge": 0.05
+  },
+  "styles": [
+    {
+      "id": "fortified-colossus",
+      "name": "Fortified Colossus",
+      "description": "Protect your team with supportive Fortifies, while looking for a huge Ultimate moment!",
+      "stats": {
+        "weaponPower": 0.76,
+        "abilityPower": 0.21
+      },
+      "abilities": {},
+      "powers": [
+        "orisa-hooves-of-steel",
+        "orisa-restortify",
+        "orisa-supercharger"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Orisa/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "overclocked-guardian",
+      "name": "Overclocked Guardian",
+      "description": "Use Overheat to your advantage, burning nearby enemies and protecting your team.",
+      "stats": {
+        "weaponPower": 0.82,
+        "abilityPower": 0.16
+      },
+      "abilities": {},
+      "powers": [
+        "orisa-shield-divergence",
+        "orisa-scorched-earth",
+        "orisa-hooves-of-steel",
+        "orisa-restortify"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Orisa/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "spin-to-win",
+      "name": "Spin To Win",
+      "description": "Update Javelin Spin to deflect and launch projectiles for maximum disruption, enhanced with Ability Power.",
+      "stats": {
+        "weaponPower": 0.21,
+        "abilityPower": 0.59
+      },
+      "abilities": {},
+      "powers": [
+        "orisa-critical-charger",
+        "orisa-advanced-throwbotics",
+        "orisa-spynstem-update",
+        "orisa-oladele-copter-blades"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Orisa/Stadium). Pas de matchups : génération automatique, à compléter."
+    }
+  ]
+}

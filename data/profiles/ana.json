@@ -1,0 +1,115 @@
+{
+  "hero": "ana",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "reviewed": false,
+  "stats": {
+    "weaponPower": 0.52,
+    "attackSpeed": 0.47,
+    "maxAmmo": 0.09,
+    "reloadSpeed": 0.12,
+    "weaponLifesteal": 0.1,
+    "meleeDamage": 0,
+    "abilityPower": 0.38,
+    "cooldownReduction": 0.33,
+    "abilityLifesteal": 0.08,
+    "negativeEffectDuration": -0.02,
+    "incomingNegativeEffectDuration": -0.02,
+    "health": 0.14,
+    "armor": 0.12,
+    "shields": 0.12,
+    "healthArmorShields": 0.35,
+    "moveSpeed": 0.12,
+    "abilityDamageReduction": 0.3,
+    "weaponDamageReduction": 0.3,
+    "criticalDamage": 0.03,
+    "criticalDamageReduction": 0.03,
+    "knockbackResist": 0.01,
+    "slowResist": 0.02,
+    "ultimateCostReduction": 0.25,
+    "startingUltimateCharge": 0.08,
+    "gadgetCooldownReduction": 0.03,
+    "increasedDamageToBarriersAndDeployables": 0,
+    "fasterScopeSpeed": 0
+  },
+  "abilities": {
+    "Biotic Rifle": 0.46,
+    "Zoom (ADS)": 0.15,
+    "Sleep Dart": 0.15,
+    "Biotic Grenade": 0.15,
+    "Nano Boost": 0.08
+  },
+  "styles": [
+    {
+      "id": "battlefield-medic",
+      "name": "Battlefield Medic",
+      "description": "Use your arsenal of abilities to heal and protect your allies with Ability Power.",
+      "stats": {
+        "weaponPower": 0.28,
+        "abilityPower": 0.55
+      },
+      "abilities": {
+        "Biotic Rifle": 0.39,
+        "Zoom (ADS)": 0.13,
+        "Sleep Dart": 0.13,
+        "Biotic Grenade": 0.29,
+        "Nano Boost": 0.07
+      },
+      "powers": [
+        "ana-fountain-of-soothe",
+        "ana-nanonade",
+        "ana-home-remedy",
+        "ana-venomous"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Ana/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "no-scopes-no-problem",
+      "name": "No Scopes, No Problem",
+      "description": "Rush in with your team, swiftly taking down enemies and healing your allies with quick unscoped shots.",
+      "stats": {
+        "weaponPower": 0.83,
+        "abilityPower": 0.15
+      },
+      "abilities": {
+        "Biotic Rifle": 0.55,
+        "Zoom (ADS)": 0.13,
+        "Sleep Dart": 0.13,
+        "Biotic Grenade": 0.13,
+        "Nano Boost": 0.07
+      },
+      "powers": [
+        "ana-no-scope-needed",
+        "ana-nanonade",
+        "ana-falconer",
+        "ana-fountain-of-soothe"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Ana/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "veteran-sniper",
+      "name": "Veteran Sniper",
+      "description": "Aim down sights and snipe foes and allies with Weapon Power enhanced shots from the backline!",
+      "stats": {
+        "weaponPower": 0.83,
+        "abilityPower": 0.15
+      },
+      "abilities": {
+        "Biotic Rifle": 0.55,
+        "Zoom (ADS)": 0.13,
+        "Sleep Dart": 0.13,
+        "Biotic Grenade": 0.13,
+        "Nano Boost": 0.07
+      },
+      "powers": [
+        "ana-pinpoint-prescription",
+        "ana-artsy-dartsy",
+        "ana-my-turn",
+        "ana-our-turn"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Ana/Stadium). Pas de matchups : génération automatique, à compléter."
+    }
+  ]
+}

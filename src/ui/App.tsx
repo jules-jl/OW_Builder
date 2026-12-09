@@ -99,6 +99,8 @@ function Builder({ data, meta, planner }: Loaded) {
     .map((id) => data.hero(id))
     .filter((h) => h.staleSince);
 
+  const profile = state.hero ? data.profiles[state.hero] : undefined;
+
   return (
     <main>
       <header class="top">
@@ -112,6 +114,11 @@ function Builder({ data, meta, planner }: Loaded) {
         <Form data={data} state={state} update={update} />
 
         <section class="output" aria-live="polite">
+          {profile?.reviewed === false && (
+            <p class="warning">
+              Profil généré automatiquement pour {data.hero(profile.hero).name} : les poids viennent du rôle et des builds d'exemple, sans matchups. Les conseils sont moins fiables que pour Junkrat.
+            </p>
+          )}
           {stale.length > 0 && (
             <p class="warning">
               Données peut-être en retard sur les derniers patchs pour {stale.map((h) => `${h.name} (depuis le ${h.staleSince})`).join(", ")}.

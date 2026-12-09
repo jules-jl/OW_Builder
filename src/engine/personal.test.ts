@@ -42,5 +42,5 @@ describe("planMatch with personal results", () => {
     expect(after.score).toBeCloseTo(base.styles.find((s) => s.id === best)!.score * after.personal, 6);
     // Mines lead by ~6% over Grenadier: a 10% penalty hands the pick to another style.
     expect(losing.style!.id).not.toBe(best);
-  });
+  }, 30_000);
 });

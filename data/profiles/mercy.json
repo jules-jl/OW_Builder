@@ -1,0 +1,123 @@
+{
+  "hero": "mercy",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "reviewed": false,
+  "stats": {
+    "weaponPower": 0.51,
+    "attackSpeed": 0.46,
+    "maxAmmo": 0.08,
+    "reloadSpeed": 0.12,
+    "weaponLifesteal": 0.1,
+    "meleeDamage": 0,
+    "abilityPower": 0.39,
+    "cooldownReduction": 0.33,
+    "abilityLifesteal": 0,
+    "negativeEffectDuration": -0.02,
+    "incomingNegativeEffectDuration": -0.02,
+    "health": 0.14,
+    "armor": 0.12,
+    "shields": 0.12,
+    "healthArmorShields": 0.35,
+    "moveSpeed": 0.12,
+    "abilityDamageReduction": 0.3,
+    "weaponDamageReduction": 0.3,
+    "criticalDamage": 0.03,
+    "criticalDamageReduction": 0.03,
+    "knockbackResist": 0.01,
+    "slowResist": 0.02,
+    "ultimateCostReduction": 0.25,
+    "startingUltimateCharge": 0.08,
+    "gadgetCooldownReduction": 0.03,
+    "increasedDamageToBarriersAndDeployables": 0,
+    "ultimateChargeFromDamageBoost": 0
+  },
+  "abilities": {
+    "Caduceus Staff": 0.45,
+    "Caduceus Blaster": 0.15,
+    "Guardian Angel": 0.15,
+    "Resurrect": 0.15,
+    "Flash Heal": 0.07,
+    "Caduceus Staff Alt Fire": 0.02,
+    "Valkyrie": 0.02
+  },
+  "styles": [
+    {
+      "id": "the-guardian",
+      "name": "The Guardian",
+      "description": "Empower your [Guardian Angel] with Ability Power to save your allies and move around the battle quickly.",
+      "stats": {
+        "weaponPower": 0.28,
+        "abilityPower": 0.57
+      },
+      "abilities": {
+        "Caduceus Staff": 0.32,
+        "Caduceus Blaster": 0.11,
+        "Guardian Angel": 0.25,
+        "Resurrect": 0.18,
+        "Flash Heal": 0.05,
+        "Caduceus Staff Alt Fire": 0.01,
+        "Valkyrie": 0.09
+      },
+      "powers": [
+        "mercy-the-whambulance",
+        "mercy-angelic-acrobatics",
+        "mercy-double-dose",
+        "mercy-supply-surge"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Mercy/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "angelic-healer",
+      "name": "Angelic Healer",
+      "description": "Enhance your staff to increase your healing capabilities to the maximum with Weapon Power.",
+      "stats": {
+        "weaponPower": 0.74,
+        "abilityPower": 0.21
+      },
+      "abilities": {
+        "Caduceus Staff": 0.42,
+        "Caduceus Blaster": 0.11,
+        "Guardian Angel": 0.11,
+        "Resurrect": 0.19,
+        "Flash Heal": 0.05,
+        "Caduceus Staff Alt Fire": 0.02,
+        "Valkyrie": 0.09
+      },
+      "powers": [
+        "mercy-threads-of-fate",
+        "mercy-renaissance",
+        "mercy-angelic-acrobatics",
+        "mercy-serenity"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Mercy/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "pocket-angel",
+      "name": "Pocket Angel",
+      "description": "Enhance your allies capabilities while boosting their damage.",
+      "stats": {
+        "weaponPower": 0.68,
+        "abilityPower": 0.26
+      },
+      "abilities": {
+        "Caduceus Staff": 0.5,
+        "Caduceus Blaster": 0.14,
+        "Guardian Angel": 0.14,
+        "Resurrect": 0.14,
+        "Flash Heal": 0.06,
+        "Caduceus Staff Alt Fire": 0.02,
+        "Valkyrie": 0.02
+      },
+      "powers": [
+        "mercy-supply-surge",
+        "mercy-double-dose",
+        "mercy-distortion",
+        "mercy-first-responder"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Mercy/Stadium). Pas de matchups : génération automatique, à compléter."
+    }
+  ]
+}

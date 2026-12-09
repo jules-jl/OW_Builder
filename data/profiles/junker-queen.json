@@ -1,0 +1,114 @@
+{
+  "hero": "junker-queen",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "reviewed": false,
+  "stats": {
+    "weaponPower": 0.53,
+    "attackSpeed": 0.47,
+    "maxAmmo": 0.09,
+    "reloadSpeed": 0.12,
+    "weaponLifesteal": 0.1,
+    "meleeDamage": 0,
+    "abilityPower": 0.37,
+    "cooldownReduction": 0.32,
+    "abilityLifesteal": 0.08,
+    "negativeEffectDuration": -0.02,
+    "incomingNegativeEffectDuration": -0.02,
+    "health": 0.2,
+    "armor": 0.22,
+    "shields": 0.2,
+    "healthArmorShields": 0.55,
+    "moveSpeed": 0.08,
+    "abilityDamageReduction": 0.4,
+    "weaponDamageReduction": 0.4,
+    "criticalDamage": 0.03,
+    "criticalDamageReduction": 0.05,
+    "knockbackResist": 0.05,
+    "slowResist": 0.04,
+    "ultimateCostReduction": 0.2,
+    "startingUltimateCharge": 0.06,
+    "gadgetCooldownReduction": 0.03,
+    "increasedDamageToBarriersAndDeployables": 0.03
+  },
+  "abilities": {
+    "Scattergun": 0.62,
+    "Jagged Blade": 0.11,
+    "Commanding Shout": 0.11,
+    "Carnage": 0.11,
+    "Rampage": 0.05
+  },
+  "styles": [
+    {
+      "id": "wasteland-berserker",
+      "name": "Wasteland Berserker",
+      "description": "Leap into the fray, bursting and sustaining with tons of Carnages sharpened with Ability Power!",
+      "stats": {
+        "weaponPower": 0.21,
+        "abilityPower": 0.59
+      },
+      "abilities": {
+        "Scattergun": 0.52,
+        "Jagged Blade": 0.09,
+        "Commanding Shout": 0.09,
+        "Carnage": 0.26,
+        "Rampage": 0.04
+      },
+      "powers": [
+        "junker-queen-chop-chop",
+        "junker-queen-soaring-stone",
+        "junker-queen-reckoner-s-roar",
+        "junker-queen-bloodcrazed"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Junker Queen/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "shrapnel-shotgunner",
+      "name": "Shrapnel Shotgunner",
+      "description": "Inflict deep wounds and tons of damage at close range with your Weapon Power enhanced Shotgun.",
+      "stats": {
+        "weaponPower": 0.85,
+        "abilityPower": 0.15
+      },
+      "abilities": {
+        "Scattergun": 0.63,
+        "Jagged Blade": 0.08,
+        "Commanding Shout": 0.16,
+        "Carnage": 0.08,
+        "Rampage": 0.04
+      },
+      "powers": [
+        "junker-queen-royal-bullets",
+        "junker-queen-twist-the-knife",
+        "junker-queen-thrill-of-battle",
+        "junker-queen-bow-down"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Junker Queen/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "throw-and-pull",
+      "name": "Throw and Pull",
+      "description": "Land the powerful Knife and pull the enemy to you, feeding the enemy to your team. Repeat.",
+      "stats": {
+        "weaponPower": 0.21,
+        "abilityPower": 0.59
+      },
+      "abilities": {
+        "Scattergun": 0.52,
+        "Jagged Blade": 0.09,
+        "Commanding Shout": 0.26,
+        "Carnage": 0.09,
+        "Rampage": 0.04
+      },
+      "powers": [
+        "junker-queen-blade-parade",
+        "junker-queen-merciless-magnetism",
+        "junker-queen-cut-em-gracie",
+        "junker-queen-let-s-go-win"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Junker Queen/Stadium). Pas de matchups : génération automatique, à compléter."
+    }
+  ]
+}

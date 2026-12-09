@@ -1,0 +1,43 @@
+{
+  "hero": "ramattra",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "reviewed": false,
+  "stats": {
+    "weaponPower": 0.52,
+    "attackSpeed": 0.47,
+    "maxAmmo": 0.09,
+    "reloadSpeed": 0.12,
+    "weaponLifesteal": 0.1,
+    "meleeDamage": 0.02,
+    "abilityPower": 0.38,
+    "cooldownReduction": 0.33,
+    "abilityLifesteal": 0.08,
+    "negativeEffectDuration": -0.02,
+    "incomingNegativeEffectDuration": -0.02,
+    "health": 0.2,
+    "armor": 0.22,
+    "shields": 0.2,
+    "healthArmorShields": 0.55,
+    "moveSpeed": 0.08,
+    "abilityDamageReduction": 0.4,
+    "weaponDamageReduction": 0.4,
+    "criticalDamage": 0.03,
+    "criticalDamageReduction": 0.05,
+    "knockbackResist": 0.05,
+    "slowResist": 0.04,
+    "ultimateCostReduction": 0.2,
+    "startingUltimateCharge": 0.06,
+    "gadgetCooldownReduction": 0.03,
+    "increasedDamageToBarriersAndDeployables": 0.03
+  },
+  "abilities": {
+    "Void Accelerator": 0.46,
+    "Pummel": 0.15,
+    "Void Barrier": 0.08,
+    "Block": 0.08,
+    "Nemesis Form": 0.08,
+    "Ravenous Vortex": 0.08,
+    "Annihilation": 0.04
+  },
+  "styles": []
+}

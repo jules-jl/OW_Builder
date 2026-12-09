@@ -1,0 +1,95 @@
+{
+  "hero": "tracer",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "reviewed": false,
+  "stats": {
+    "weaponPower": 0.53,
+    "attackSpeed": 0.47,
+    "maxAmmo": 0.09,
+    "reloadSpeed": 0.12,
+    "weaponLifesteal": 0.1,
+    "meleeDamage": 0,
+    "abilityPower": 0.37,
+    "cooldownReduction": 0.32,
+    "abilityLifesteal": 0.08,
+    "negativeEffectDuration": -0.02,
+    "incomingNegativeEffectDuration": -0.02,
+    "health": 0.12,
+    "armor": 0.14,
+    "shields": 0.13,
+    "healthArmorShields": 0.35,
+    "moveSpeed": 0.12,
+    "abilityDamageReduction": 0.3,
+    "weaponDamageReduction": 0.3,
+    "criticalDamage": 0.1,
+    "criticalDamageReduction": 0.03,
+    "knockbackResist": 0.01,
+    "slowResist": 0.02,
+    "ultimateCostReduction": 0.2,
+    "startingUltimateCharge": 0.06,
+    "gadgetCooldownReduction": 0.03,
+    "increasedDamageToBarriersAndDeployables": 0.01
+  },
+  "abilities": {
+    "Pulse Pistols": 0.62,
+    "Blink": 0.15,
+    "Recall": 0.15,
+    "Pulse Bomb": 0.08
+  },
+  "styles": [
+    {
+      "id": "powered-up-pistols",
+      "name": "Powered-Up Pistols",
+      "description": "Utilize Max Ammo and well timed [Blinks] to keep the pressure on your opponents with your [Pulse Pistols].",
+      "stats": {
+        "weaponPower": 0.85,
+        "abilityPower": 0.15
+      },
+      "abilities": {},
+      "powers": [
+        "tracer-quantum-reload",
+        "tracer-timelapse",
+        "tracer-quantum-clip",
+        "tracer-temportal"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Tracer/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "back-to-the-past",
+      "name": "Back To The Past!",
+      "description": "Support your team by utilizing [Recall] to heal nearby allies and leave Temporal Portals on the battlefield.",
+      "stats": {
+        "weaponPower": 0.45,
+        "abilityPower": 0.42
+      },
+      "abilities": {},
+      "powers": [
+        "tracer-alternate-ending",
+        "tracer-temportal",
+        "tracer-bullet-time",
+        "tracer-auto-recall"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Tracer/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "bomb-s-tickin",
+      "name": "Bomb's Tickin'!",
+      "description": "Build Ability Power and use [Recall] to toss a mini [Pulse Bomb]. Flex into hybrid items for more sustained damage.",
+      "stats": {
+        "weaponPower": 0.31,
+        "abilityPower": 0.52
+      },
+      "abilities": {},
+      "powers": [
+        "tracer-impulsive",
+        "tracer-temportal",
+        "tracer-auto-recall",
+        "tracer-flash-fist"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Tracer/Stadium). Pas de matchups : génération automatique, à compléter."
+    }
+  ]
+}

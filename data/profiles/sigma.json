@@ -1,0 +1,114 @@
+{
+  "hero": "sigma",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "reviewed": false,
+  "stats": {
+    "weaponPower": 0.52,
+    "attackSpeed": 0.47,
+    "maxAmmo": 0,
+    "reloadSpeed": 0,
+    "weaponLifesteal": 0.1,
+    "meleeDamage": 0,
+    "abilityPower": 0.38,
+    "cooldownReduction": 0.33,
+    "abilityLifesteal": 0.08,
+    "negativeEffectDuration": -0.02,
+    "incomingNegativeEffectDuration": -0.02,
+    "health": 0.2,
+    "armor": 0.22,
+    "shields": 0.2,
+    "healthArmorShields": 0.55,
+    "moveSpeed": 0.08,
+    "abilityDamageReduction": 0.4,
+    "weaponDamageReduction": 0.4,
+    "criticalDamage": 0.03,
+    "criticalDamageReduction": 0.05,
+    "knockbackResist": 0.05,
+    "slowResist": 0.04,
+    "ultimateCostReduction": 0.2,
+    "startingUltimateCharge": 0.06,
+    "gadgetCooldownReduction": 0.03,
+    "increasedDamageToBarriersAndDeployables": 0.03
+  },
+  "abilities": {
+    "Hyperspheres": 0.61,
+    "Kinetic Grasp": 0.15,
+    "Accretion": 0.15,
+    "Gravitic Flux": 0.07,
+    "Experimental Barrier": 0.02
+  },
+  "styles": [
+    {
+      "id": "infinispheres",
+      "name": "Infinispheres",
+      "description": "Blast your enemies to bits with a never-ending barrage of Weapon Power Hyperspheres.",
+      "stats": {
+        "weaponPower": 0.81,
+        "abilityPower": 0.17
+      },
+      "abilities": {
+        "Hyperspheres": 0.58,
+        "Kinetic Grasp": 0.25,
+        "Accretion": 0.11,
+        "Gravitic Flux": 0.05,
+        "Experimental Barrier": 0.01
+      },
+      "powers": [
+        "sigma-trinisphere",
+        "sigma-symphonic-syzygy",
+        "sigma-apogee-alignment",
+        "sigma-zero-gravity"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Sigma/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "perfected-barrier",
+      "name": "Perfected Barrier",
+      "description": "Craft the ultimate Experimental Barrier with enhanced defenses and extra buffs for you and your team!",
+      "stats": {
+        "weaponPower": 0.35,
+        "abilityPower": 0.51
+      },
+      "abilities": {
+        "Hyperspheres": 0.44,
+        "Kinetic Grasp": 0.25,
+        "Accretion": 0.11,
+        "Gravitic Flux": 0.05,
+        "Experimental Barrier": 0.16
+      },
+      "powers": [
+        "sigma-philharmonic-fortitude",
+        "sigma-orbital-barrier",
+        "sigma-event-horizon",
+        "sigma-zero-gravity"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Sigma/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "orbital-bombardment",
+      "name": "Orbital Bombardment",
+      "description": "Maximize your burst damage and crowed controlling-potential with Ability Power-fueled Accretion Boulders.",
+      "stats": {
+        "weaponPower": 0.21,
+        "abilityPower": 0.61
+      },
+      "abilities": {
+        "Hyperspheres": 0.47,
+        "Kinetic Grasp": 0.19,
+        "Accretion": 0.27,
+        "Gravitic Flux": 0.05,
+        "Experimental Barrier": 0.02
+      },
+      "powers": [
+        "sigma-mass-driver",
+        "sigma-singularity",
+        "sigma-hyperloop",
+        "sigma-maestro"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Sigma/Stadium). Pas de matchups : génération automatique, à compléter."
+    }
+  ]
+}

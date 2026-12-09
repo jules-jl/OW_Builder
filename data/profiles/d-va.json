@@ -1,0 +1,103 @@
+{
+  "hero": "d-va",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "reviewed": false,
+  "stats": {
+    "weaponPower": 0.52,
+    "attackSpeed": 0.47,
+    "maxAmmo": 0.09,
+    "reloadSpeed": 0.12,
+    "weaponLifesteal": 0.1,
+    "meleeDamage": 0,
+    "abilityPower": 0.38,
+    "cooldownReduction": 0.33,
+    "abilityLifesteal": 0.08,
+    "negativeEffectDuration": -0.02,
+    "incomingNegativeEffectDuration": -0.02,
+    "health": 0.2,
+    "armor": 0.22,
+    "shields": 0.2,
+    "healthArmorShields": 0.55,
+    "moveSpeed": 0.08,
+    "abilityDamageReduction": 0.4,
+    "weaponDamageReduction": 0.4,
+    "criticalDamage": 0.03,
+    "criticalDamageReduction": 0.05,
+    "knockbackResist": 0.05,
+    "slowResist": 0.04,
+    "ultimateCostReduction": 0.2,
+    "startingUltimateCharge": 0.06,
+    "gadgetCooldownReduction": 0.03,
+    "increasedDamageToBarriersAndDeployables": 0.03
+  },
+  "abilities": {
+    "Fusion Cannons": 0.46,
+    "Light Gun": 0.15,
+    "Boosters": 0.11,
+    "Micro Missiles": 0.11,
+    "Self-Destruct": 0.11,
+    "Call Mech": 0.05
+  },
+  "styles": [
+    {
+      "id": "tokki-rush",
+      "name": "Tokki Rush",
+      "description": "Rush in, disrupt from above! Mobilize Tokki and land on enemies to show them who's boss.",
+      "stats": {
+        "weaponPower": 0.78,
+        "abilityPower": 0.19
+      },
+      "abilities": {},
+      "powers": [
+        "d-va-meka-punch",
+        "d-va-tokki-slam",
+        "d-va-ignition-burst"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki D.Va/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "ballistics-expert",
+      "name": "Ballistics Expert",
+      "description": "Upgrade your Mech's offensive capabilities to assault your enemies from a distance with Ability Power!",
+      "stats": {
+        "weaponPower": 0.21,
+        "abilityPower": 0.61
+      },
+      "abilities": {
+        "Fusion Cannons": 0.39,
+        "Light Gun": 0.13,
+        "Boosters": 0.09,
+        "Micro Missiles": 0.26,
+        "Self-Destruct": 0.09,
+        "Call Mech": 0.04
+      },
+      "powers": [
+        "d-va-legendary-loadout",
+        "d-va-overstocked",
+        "d-va-countermeasures",
+        "d-va-stat-boost"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki D.Va/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "protector-pilot",
+      "name": "Protector Pilot",
+      "description": "Defend and protect with an empowered Defense Matrix!",
+      "stats": {
+        "weaponPower": 0.76,
+        "abilityPower": 0.2
+      },
+      "abilities": {},
+      "powers": [
+        "d-va-focused-fusion",
+        "d-va-multi-task-mod",
+        "d-va-facetanking",
+        "d-va-stat-boost"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki D.Va/Stadium). Pas de matchups : génération automatique, à compléter."
+    }
+  ]
+}

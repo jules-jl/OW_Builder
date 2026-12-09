@@ -1,0 +1,118 @@
+{
+  "hero": "vendetta",
+  "notes": "Profil généré automatiquement (npm run profiles:generate) à partir du rôle, des capacités que le wiki associe à chaque stat et des builds d'exemple. À relire : passer reviewed à true une fois ajusté.",
+  "reviewed": false,
+  "stats": {
+    "weaponPower": 0.52,
+    "attackSpeed": 0.47,
+    "maxAmmo": 0,
+    "reloadSpeed": 0,
+    "weaponLifesteal": 0.1,
+    "meleeDamage": 0.02,
+    "abilityPower": 0.38,
+    "cooldownReduction": 0.33,
+    "abilityLifesteal": 0.08,
+    "negativeEffectDuration": -0.02,
+    "incomingNegativeEffectDuration": -0.02,
+    "health": 0.12,
+    "armor": 0.14,
+    "shields": 0.13,
+    "healthArmorShields": 0.35,
+    "moveSpeed": 0.12,
+    "abilityDamageReduction": 0.3,
+    "weaponDamageReduction": 0.3,
+    "criticalDamage": 0.1,
+    "criticalDamageReduction": 0.03,
+    "knockbackResist": 0.01,
+    "slowResist": 0.02,
+    "ultimateCostReduction": 0.2,
+    "startingUltimateCharge": 0.06,
+    "gadgetCooldownReduction": 0.03,
+    "increasedDamageToBarriersAndDeployables": 0.01
+  },
+  "abilities": {
+    "Palatine Fang": 0.61,
+    "Projected Edge": 0.11,
+    "Whirlwind Dash": 0.11,
+    "Soaring Slice": 0.11,
+    "Sundering Blade": 0.05,
+    "Warding Stance": 0.02
+  },
+  "styles": [
+    {
+      "id": "cyclone-engine",
+      "name": "Cyclone Engine",
+      "description": "Spin endlessly, dash twice, regain Overhealth, and reset cooldowns. Empowered by Ability Power.",
+      "stats": {
+        "weaponPower": 0.26,
+        "abilityPower": 0.57
+      },
+      "abilities": {
+        "Palatine Fang": 0.5,
+        "Projected Edge": 0.09,
+        "Whirlwind Dash": 0.26,
+        "Soaring Slice": 0.09,
+        "Sundering Blade": 0.04,
+        "Warding Stance": 0.02
+      },
+      "powers": [
+        "vendetta-cyclone-charge",
+        "vendetta-double-dash",
+        "vendetta-apex-bloodlust",
+        "vendetta-defiance-core"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Vendetta/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "detonation-edge",
+      "name": "Detonation Edge",
+      "description": "Block, swing overhead, and unleash a nonstop cascade of exploding edges using Ability Power.",
+      "stats": {
+        "weaponPower": 0.21,
+        "abilityPower": 0.61
+      },
+      "abilities": {
+        "Palatine Fang": 0.5,
+        "Projected Edge": 0.17,
+        "Whirlwind Dash": 0.09,
+        "Soaring Slice": 0.09,
+        "Sundering Blade": 0.04,
+        "Warding Stance": 0.1
+      },
+      "powers": [
+        "vendetta-cataclisma",
+        "vendetta-furious-friction",
+        "vendetta-skycut",
+        "vendetta-riposte"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Vendetta/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "unyielding-berserker",
+      "name": "Unyielding Berserker",
+      "description": "Overhead swing focused pressure that scales through eliminations and refuses to die quietly.",
+      "stats": {
+        "weaponPower": 0.69,
+        "abilityPower": 0.25
+      },
+      "abilities": {
+        "Palatine Fang": 0.59,
+        "Projected Edge": 0.09,
+        "Whirlwind Dash": 0.09,
+        "Soaring Slice": 0.09,
+        "Sundering Blade": 0.12,
+        "Warding Stance": 0.02
+      },
+      "powers": [
+        "vendetta-rampant-onslaught",
+        "vendetta-undying-fury",
+        "vendetta-riposte",
+        "vendetta-exalted-empress"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Vendetta/Stadium). Pas de matchups : génération automatique, à compléter."
+    }
+  ]
+}

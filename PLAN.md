@@ -107,9 +107,10 @@ Chaque étape se termine par quelque chose de vérifiable et un commit.
 - Ces données alimentent le moteur (point 7) : le winrate de chaque style du héros, lissé comme si 10 parties à 50 % précédaient, multiplie le score du style (de 0,9 à 1,1, `TUNING.personal`).
 
 ### Étape 7 — Généralisation
-- Profils et styles de tous les héros, avec des profils de base générés puis ajustés.
-- Relecture des tags des pouvoirs (seuls ceux de Junkrat et de 5 héros adverses sont relus).
-- Ajustement des poids à partir de mes données.
+- **Fait.** `npm run profiles:generate` écrit un profil par héros dans `data/profiles/` (`reviewed: false`) : poids des stats selon le rôle et selon les capacités que le wiki associe à chaque stat, parts de capacités, et un style par build d'exemple de Blizzard (poids arme/capacité selon les objets achetés). Les matchups des styles générés sont vides : seul Junkrat a des matchups sourcés. Un profil sans `reviewed: false` n'est jamais réécrit (Junkrat, Soldat: 76). L'interface prévient quand le profil est généré.
+- **Fait.** Tags des pouvoirs : les 162 suggestions non vides ont été relues (21 corrigées, surtout des `antiAir` ou `flying` à tort), soit 234 relus sur 395. Les 161 sans tag restent « suggérés » (vides).
+- **Reste à faire, avec des données :** ajuster les poids. Il faut d'abord des parties enregistrées (étape 6) ; l'ajustement par style est déjà branché, l'ajustement des poids eux-mêmes se fera à la main d'après le bilan.
+- **Reste à faire :** matchups des styles de chaque héros (les profils générés n'en ont pas), `heroTags` à relire pour les héros adverses, et ajuster les profils générés un par un (`reviewed: true`).
 
 ## Points ouverts
 

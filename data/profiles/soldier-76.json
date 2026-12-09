@@ -36,5 +36,73 @@
     "Biotic Field": 0.08,
     "Sprint": 0.05,
     "Tactical Visor": 0.02
-  }
+  },
+  "styles": [
+    {
+      "id": "visor-super-soldier",
+      "name": "Visor Super Soldier",
+      "description": "Remove your need to aim by consistently activating Tactical Visor, enhanced with Weapon Power!",
+      "stats": {
+        "weaponPower": 0.8,
+        "abilityPower": 0.16
+      },
+      "abilities": {
+        "Heavy Pulse Rifle": 0.5,
+        "Helix Rockets": 0.37,
+        "Biotic Field": 0.1,
+        "Sprint": 0.02,
+        "Tactical Visor": 0.02
+      },
+      "powers": [
+        "soldier-76-super-visor",
+        "soldier-76-peripheral-pulse",
+        "soldier-76-on-me",
+        "soldier-76-chaingun"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Soldier: 76/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "rocketeer",
+      "name": "Rocketeer",
+      "description": "Blow up critical targets with homing Helix Rockets enhanced with Ability Power!",
+      "stats": {
+        "weaponPower": 0.2,
+        "abilityPower": 0.64
+      },
+      "abilities": {},
+      "powers": [
+        "soldier-76-double-helix",
+        "soldier-76-cratered",
+        "soldier-76-hunker-down",
+        "soldier-76-aura-cloud"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Soldier: 76/Stadium). Pas de matchups : génération automatique, à compléter."
+    },
+    {
+      "id": "doctor-76",
+      "name": "Doctor 76",
+      "description": "Create the ultimate Biotic Field, healing allies and afflicting enemies with debuffs and damage, all infused with Ability Power!",
+      "stats": {
+        "weaponPower": 0.2,
+        "abilityPower": 0.64
+      },
+      "abilities": {
+        "Heavy Pulse Rifle": 0.46,
+        "Helix Rockets": 0.19,
+        "Biotic Field": 0.25,
+        "Sprint": 0.09,
+        "Tactical Visor": 0.02
+      },
+      "powers": [
+        "soldier-76-on-me",
+        "soldier-76-aura-cloud",
+        "soldier-76-track-and-field",
+        "soldier-76-frontliners"
+      ],
+      "matchups": {},
+      "sources": "Build d'exemple Blizzard (wiki Soldier: 76/Stadium). Pas de matchups : génération automatique, à compléter."
+    }
+  ]
 }
