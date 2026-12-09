@@ -2,7 +2,7 @@ import { useState } from "preact/hooks";
 import type { Indexed } from "../../engine/data";
 import { explain, formatMatchup } from "../../engine/explain";
 import type { Pick, Plan, RoundPlan, StyleSummary } from "../../engine/plan";
-import { ItemIcon, PowerIcon, Portrait } from "./icons";
+import { CATEGORY_ORDER, CategoryTag, ItemIcon, Portrait, PowerIcon } from "./icons";
 
 const credits = (n: number) => `${Math.round(n).toLocaleString("fr-FR")} crédits`;
 const percent = (p: number) => `${Math.round(p * 100)} %`;
@@ -90,6 +90,7 @@ function Round({ data, round }: { data: Indexed; round: RoundPlan }) {
             <span class="owned-item static" key={id}>
               <ItemIcon item={data.item(id)} />
               <span>{data.item(id).name}</span>
+              <CategoryTag category={data.item(id).category} />
             </span>
           ))}
         </p>
@@ -103,7 +104,7 @@ function Round({ data, round }: { data: Indexed; round: RoundPlan }) {
               <li key={b.id}>
                 <ItemIcon item={item} />
                 <div>
-                  <strong>{item.name}</strong> <small class="cost">{credits(item.cost)}</small>
+                  <strong>{item.name}</strong> <CategoryTag category={item.category} /> <small class="cost">{credits(item.cost)}</small>
                   {item.description && <p class="desc">{item.description}</p>}
                   <Reasons data={data} pick={b} />
                 </div>
@@ -117,11 +118,18 @@ function Round({ data, round }: { data: Indexed; round: RoundPlan }) {
 
       <footer>
         <span>Build :</span>
-        <span class="build-icons">
-          {round.items.map((id) => (
-            <ItemIcon key={id} item={data.item(id)} />
-          ))}
-        </span>
+        {CATEGORY_ORDER.map((category) => {
+          const items = round.items.map((id) => data.item(id)).filter((i) => i.category === category);
+          if (!items.length) return null;
+          return (
+            <span class="build-group" key={category}>
+              <CategoryTag category={category} />
+              {items.map((item) => (
+                <ItemIcon key={item.id} item={item} />
+              ))}
+            </span>
+          );
+        })}
         {round.cashLeft > 0 && <span class="left">reste {credits(round.cashLeft)}</span>}
       </footer>
     </section>

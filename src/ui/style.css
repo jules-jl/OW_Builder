@@ -775,3 +775,41 @@ img.icon.epic {
 .duel.bad {
   border-color: #8a4040;
 }
+
+/* Item categories */
+.cat {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  padding: 0.05rem 0.35rem;
+  vertical-align: middle;
+  border: 1px solid;
+}
+.cat.weapon {
+  color: #f0a060;
+  border-color: #8a5a30;
+}
+.cat.ability {
+  color: #7cc4f0;
+  border-color: #3f6f8f;
+}
+.cat.survival {
+  color: #8fd68f;
+  border-color: #4a7a4a;
+}
+.cat.gadget {
+  color: #d0a0f0;
+  border-color: #6f4a8f;
+}
+.build-group {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  padding: 0.15rem 0.4rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}

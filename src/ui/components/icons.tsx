@@ -6,6 +6,13 @@ const CATEGORY: Record<Item["category"], [string, string]> = {
   survival: ["S", "Survie"],
   gadget: ["G", "Gadget"],
 };
+export const CATEGORY_ORDER: Item["category"][] = ["weapon", "ability", "survival", "gadget"];
+
+/** Category of an item as a small coloured label. */
+export function CategoryTag({ category }: { category: Item["category"] }) {
+  return <span class={`cat ${category}`}>{CATEGORY[category][1]}</span>;
+}
+
 const RARITY: Record<Item["rarity"], string> = { common: "commun", rare: "rare", epic: "épique" };
 
 /** Wiki icon (downloaded to /icons); items without one get a badge: rarity colour, category letter. */
