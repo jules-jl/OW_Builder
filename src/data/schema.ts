@@ -222,6 +222,8 @@ export const Style = z.object({
    * Damage stats weigh more, survival and lifesteal weigh less (see TUNING.burst).
    */
   burst: z.number().min(0).max(1).optional(),
+  /** Items of the build the style is played with: the planner favours them, ordered by what the build says. */
+  build: z.object({ early: z.array(z.string()), late: z.array(z.string()), flex: z.array(z.string()) }).optional(),
   /** Where the matchups come from. */
   sources: z.string(),
 });

@@ -185,7 +185,7 @@ function planStyle(data: Indexed, input: PlanInput, style: Style | null): Omit<P
   let beam: BeamState[] = [{ items: [...start.items].sort(), cash: start.cash, expected: 0, rounds: [] }];
   for (const round of rounds) {
     const p = probabilities.get(round)!;
-    const ev = new BuildEvaluator(ctx, powersAt(round));
+    const ev = new BuildEvaluator({ ...ctx, timing: { round, rounds: rules.modes[input.mode].maxRounds } }, powersAt(round));
     // Value of a credit kept for later rounds: average value per credit of a full build.
     const later = rounds.filter((r) => r > round).reduce((a, r) => a + probabilities.get(r)!, 0);
     const pick = picks.find((x) => x.round === round);
@@ -231,7 +231,15 @@ function planStyle(data: Indexed, input: PlanInput, style: Style | null): Omit<P
   }
 
   const best = [...beam].sort((a, b) => b.expected - a.expected)[0]!;
-  return { hero: input.hero, mode: input.mode, rounds: best.rounds, expectedValue: best.expected };
+  // Styles are compared on the value of what they buy, without the bonus a style build gives its own items.
+  const plain = style?.build ? { ...ctx, style: { ...style, build: undefined } } : ctx;
+  const expectedValue = style?.build
+    ? best.rounds.reduce((sum, r) => {
+        const ev = new BuildEvaluator({ ...plain, timing: { round: r.round, rounds: mode.maxRounds } }, powersAt(r.round));
+        return sum + r.probability * ev.value(r.items);
+      }, 0)
+    : best.expected;
+  return { hero: input.hero, mode: input.mode, rounds: best.rounds, expectedValue };
 }
 
 const rates = new WeakMap<BuildEvaluator, number>();
@@ -241,7 +249,11 @@ function referenceRate(ev: BuildEvaluator, maxItems: number): number {
   let rate = rates.get(ev);
   if (rate === undefined) {
     const top = ev.candidates
-      .map((i) => ({ value: ev.baseOf(i.id).points, cost: i.cost }))
+      // The style build's bonus steers what to buy; it says nothing about what a saved credit is worth.
+      .map((i) => {
+        const base = ev.baseOf(i.id);
+        return { value: base.points - base.reasons.reduce((a, r) => a + (r.kind === "styleBuild" ? r.points : 0), 0), cost: i.cost };
+      })
       .sort((a, b) => b.value - a.value)
       .slice(0, maxItems);
     const cost = top.reduce((a, t) => a + t.cost, 0);

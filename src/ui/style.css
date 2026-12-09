@@ -813,3 +813,15 @@ img.icon.epic {
   border: 1px solid var(--border);
   border-radius: 8px;
 }
+
+.style-build {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+  margin: 0.4rem 0;
+}
+.build-phase {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}

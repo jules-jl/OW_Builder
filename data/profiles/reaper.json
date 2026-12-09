@@ -150,6 +150,60 @@
       },
       "burst": 0.6,
       "sources": "Style écrit à la main d'après un build populaire cité par le joueur (Shrouded Shrapnel, Wraith Renewal, Spirited to Slay ; quatrième pouvoir : Bloodletters, pour la portée, à vérifier). Matchups : estimations ; il vise l'arrière-garde quand la barrière bloque le front."
+    },
+    {
+      "id": "sniper-reaper",
+      "name": "Sniper Reaper",
+      "description": "Dire Triggers à distance : Trigger Finger relance la capacité, Bloodletters blesse les cibles lointaines et les volants. Tu trades avec l'arrière-garde sans avoir à entrer dans la mêlée.",
+      "stats": {
+        "weaponPower": 0.55,
+        "abilityPower": 0.45,
+        "cooldownReduction": 0.35,
+        "attackSpeed": 0.2
+      },
+      "abilities": {
+        "Dire Triggers": 0.5,
+        "Hellfire Shotguns": 0.3,
+        "Shadow Step": 0.1,
+        "Wraith Form": 0.1
+      },
+      "powers": [
+        "reaper-trigger-finger",
+        "reaper-bloodletters",
+        "reaper-spirited-to-slay",
+        "reaper-wraith-renewal"
+      ],
+      "matchups": {
+        "longRange": 0.02,
+        "healer": 0.015,
+        "flying": 0.01,
+        "barrier": -0.005,
+        "cc": -0.01,
+        "dive": -0.01,
+        "melee": -0.01
+      },
+      "burst": 0.5,
+      "build": {
+        "early": [
+          "field-support",
+          "custom-stock",
+          "jet-skates",
+          "phantasmic-flux"
+        ],
+        "late": [
+          "lumerico-fusion-drive",
+          "reaper-wreath-of-ruin",
+          "rustung-von-wilhelm",
+          "champion-s-kit"
+        ],
+        "flex": [
+          "skyline-nanites",
+          "nano-cola",
+          "iron-eyes",
+          "codebreaker"
+        ]
+      },
+      "sources": "Build populaire cité par le joueur (pouvoirs, objets early / late / flex). Poids du style et matchups : estimations (Dire Triggers à distance, Bloodletters contre les volants et les cibles à plus de 8 m)."
     }
   ]
 }

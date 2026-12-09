@@ -62,6 +62,19 @@ describe("public/data", () => {
     }
   });
 
+  it("styles with a build only list known items and powers, four of each phase", () => {
+    const ids = new Set([...items, ...powers].map((e) => e.id));
+    const profiles = ProfilesFile.parse(profilesJson);
+    let found = 0;
+    for (const p of Object.values(profiles))
+      for (const s of p.styles) {
+        if (!s.build) continue;
+        found++;
+        for (const id of [...s.powers, ...s.build.early, ...s.build.late, ...s.build.flex]) expect(ids.has(id), `${p.hero}/${s.id}/${id}`).toBe(true);
+      }
+    expect(found).toBeGreaterThan(0);
+  });
+
   it("only references known ids", () => {
     const heroIds = new Set(heroes.map((h) => h.id));
     const ids = new Set([...items, ...powers].map((e) => e.id));

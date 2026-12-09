@@ -14,7 +14,7 @@ export function powerValue(ctx: Context, power: Power): Valued {
     { kind: "ability", ability: power.affectedAbility ?? "?", share, points: share * TUNING.powerAbilityPoints },
   ];
   if (ctx.style?.powers.includes(power.id)) {
-    reasons.push({ kind: "style", style: ctx.style.name, points: TUNING.stylePowerPoints });
+    reasons.push({ kind: "style", style: ctx.style.name, points: TUNING.stylePowerPoints * (ctx.style.build ? TUNING.buildStylePowerFactor : 1) });
   }
   for (const build of ctx.data.hero(ctx.hero).exampleBuilds) {
     if (build.powers.includes(power.id)) reasons.push({ kind: "example", build: build.name, points: TUNING.examplePowerPoints });

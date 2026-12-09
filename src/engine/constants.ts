@@ -29,6 +29,8 @@ export const TUNING = {
   examplePowerPoints: 2,
   /** Powers: bonus for a power that defines the style being played. */
   stylePowerPoints: 4,
+  /** A style that comes with a full build (items and powers) is prescriptive: its powers count this many times more. */
+  buildStylePowerFactor: 3,
   /** Powers: points per unit of enemy need the power counters (like an epic item). */
   powerCounterPoints: 1,
   /** A style's matchup multiplier stays within this range. */
@@ -45,6 +47,10 @@ export const TUNING = {
   personal: { priorGames: 10, gain: 0.5, range: [0.9, 1.1] },
   /** A style with `burst` 1 weighs damage stats this much more, and survival and lifesteal this much less. */
   burst: { damageGain: 0.4, sustainLoss: 0.4 },
+  /** An item of the style's build is worth this many extra points per 1000 credits (a common main-stat item gives about 3). */
+  styleBuild: { early: 9, late: 9, flex: 3 },
+  /** The build's late items only count from this share of the rounds played (0.5: second half of the game). */
+  lateFrom: 0.5,
   /** Chance to win each round when nothing else is known. */
   roundWinChance: 0.5,
   /** Plans kept at each round of the beam search. */

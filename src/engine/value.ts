@@ -11,7 +11,8 @@ export type Reason =
   | { kind: "synergy"; power: string; ability: string; points: number }
   | { kind: "ability"; ability: string; share: number; points: number }
   | { kind: "example"; build: string; points: number }
-  | { kind: "style"; style: string; points: number };
+  | { kind: "style"; style: string; points: number }
+  | { kind: "styleBuild"; style: string; phase: "early" | "late" | "flex"; points: number };
 
 export interface Valued {
   points: number;
@@ -27,6 +28,8 @@ export interface Context {
   needs: Needs;
   /** The hero heals allies (needed by "requiresHealing" items). */
   healsAllies: boolean;
+  /** Round being planned and the game's length: the late items of a style's build count only late. */
+  timing?: { round: number; rounds: number };
 }
 
 export function abilityShare(profile: Profile, ability: string | undefined): number {
@@ -65,6 +68,12 @@ export function itemBaseValue(ctx: Context, item: Item, powers: Power[]): Valued
     if (power.affectedAbility && touched.has(power.affectedAbility)) {
       reasons.push({ kind: "synergy", power: power.id, ability: power.affectedAbility, points: TUNING.powerSynergyPoints });
     }
+  }
+  const build = ctx.style?.build;
+  const phase = build && (["early", "late", "flex"] as const).find((p) => build[p].includes(item.id));
+  const tooSoon = phase === "late" && ctx.timing !== undefined && ctx.timing.round / ctx.timing.rounds < TUNING.lateFrom;
+  if (ctx.style && phase && !tooSoon) {
+    reasons.push({ kind: "styleBuild", style: ctx.style.name, phase, points: (item.cost / 1000) * TUNING.styleBuild[phase] });
   }
   return { points: sum(reasons), reasons };
 }

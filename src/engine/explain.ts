@@ -37,6 +37,8 @@ const TAG_LABELS: Record<ItemTag, string> = {
   requiresHealing: "soins alliés",
 };
 
+const PHASE_LABELS = { early: "début de partie", late: "fin de partie", flex: "au choix" };
+
 export function tagLabel(tag: ItemTag): string {
   return TAG_LABELS[tag];
 }
@@ -72,6 +74,8 @@ export function formatReason(data: Indexed, reason: Reason): string {
       return `utilisé dans le build d'exemple « ${reason.build} »`;
     case "style":
       return `pouvoir clé du style ${reason.style}`;
+    case "styleBuild":
+      return `dans le build ${reason.style} (${PHASE_LABELS[reason.phase]})`;
   }
 }
 

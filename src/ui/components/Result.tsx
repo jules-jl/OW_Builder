@@ -12,6 +12,32 @@ function Reasons({ data, pick }: { data: Indexed; pick: Pick }) {
   return lines.length ? <span class="reasons">{lines.join(" · ")}</span> : null;
 }
 
+const PHASES = [
+  ["early", "Début"],
+  ["late", "Fin"],
+  ["flex", "Au choix"],
+] as const;
+
+/** The items of a style that comes with a build, by phase. */
+function StyleBuild({ data, plan, styleId }: { data: Indexed; plan: Plan; styleId: string }) {
+  const build = data.profiles[plan.hero]?.styles.find((s) => s.id === styleId)?.build;
+  if (!build) return null;
+  return (
+    <div class="style-build">
+      {PHASES.map(([phase, label]) => (
+        <div class="build-phase" key={phase}>
+          <small>{label}</small>
+          <span class="build-icons">
+            {build[phase].map((id) => (
+              <ItemIcon key={id} item={data.item(id)} />
+            ))}
+          </span>
+        </div>
+      ))}
+    </div>
+  );
+}
+
 function Styles({ data, plan, forced, onForce }: { data: Indexed; plan: Plan; forced: string | null; onForce: (id: string | null) => void }) {
   if (!plan.style) return null;
   const chosen = plan.style;
@@ -47,6 +73,7 @@ function Styles({ data, plan, forced, onForce }: { data: Indexed; plan: Plan; fo
         </span>
       </h2>
       <p>{chosen.description}</p>
+      <StyleBuild data={data} plan={plan} styleId={chosen.id} />
       {plan.styles.length > 1 && <ol>{plan.styles.map(row)}</ol>}
       <div class="style-buttons">
         {forced ? (

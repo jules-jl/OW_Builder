@@ -30,6 +30,37 @@ describe("computeNeeds", () => {
   });
 });
 
+describe("itemBaseValue with a style build", () => {
+  const style = {
+    id: "s",
+    name: "S",
+    description: "",
+    stats: {},
+    abilities: {},
+    powers: [],
+    matchups: {},
+    build: { early: ["a"], late: ["b"], flex: ["c"] },
+    sources: "",
+  };
+  const base = context(fixture());
+  const bonus = (id: string, ctx = { ...base, style }) =>
+    itemBaseValue(ctx, item(id, { cost: 4000 }), []).reasons.filter((r) => r.kind === "styleBuild");
+
+  it("adds points per 1000 credits to the items of the build, by phase", () => {
+    expect(bonus("a")).toEqual([{ kind: "styleBuild", style: "S", phase: "early", points: 4 * TUNING.styleBuild.early }]);
+    expect(bonus("c")).toEqual([{ kind: "styleBuild", style: "S", phase: "flex", points: 4 * TUNING.styleBuild.flex }]);
+    expect(bonus("other")).toEqual([]);
+    expect(bonus("a", { ...base, style: null as never })).toEqual([]);
+  });
+
+  it("counts the late items only from the second half of the game", () => {
+    const at = (round: number) => ({ ...base, style, timing: { round, rounds: 7 } });
+    expect(bonus("b", at(3))).toEqual([]);
+    expect(bonus("b", at(4))).toHaveLength(1);
+    expect(bonus("a", at(1))).toHaveLength(1);
+  });
+});
+
 describe("itemBaseValue", () => {
   it("weights stats with the profile, scoped buffs with the ability share", () => {
     const ctx = context(fixture());
